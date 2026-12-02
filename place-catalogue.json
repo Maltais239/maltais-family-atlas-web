@@ -1,0 +1,612 @@
+[
+  {
+    "label": "Beaumont, Alberta",
+    "aliases": [
+      "Beaumont",
+      "Beaumont, Alberta",
+      "Beaumont district"
+    ],
+    "query": "Beaumont Alberta Canada",
+    "context_note": "The Alberta town and surrounding family district in the book, marriage indexes and censuses; do not confuse with Beaumont, Québec. A town search does not locate an individual historical farm."
+  },
+  {
+    "label": "Black Mud / Blackmud, Alberta",
+    "aliases": [
+      "Black Mud",
+      "the Black Mud",
+      "Blackmud",
+      "Blackmud municipality"
+    ],
+    "query": "Blackmud Creek Beaumont Alberta",
+    "context_note": "The book uses Black Mud for the local creek / crossing; 1926 census uses Blackmud for a municipality. The query gives regional orientation, not the historical municipal boundary, crossing or family farm. Do not merge these historical meanings into an exact point."
+  },
+  {
+    "label": "Plante district, near Beaumont",
+    "aliases": [
+      "Plante district",
+      "the Plante district"
+    ],
+    "query": "Plante district Beaumont Alberta",
+    "context_note": "Historical district in Adélard’s family story. Exact historical extent is unresolved; broad text search only, with no modern street or precise farm claimed."
+  },
+  {
+    "label": "Leduc, Alberta",
+    "aliases": [
+      "Leduc"
+    ],
+    "query": "Leduc Alberta Canada",
+    "context_note": "Albert Lavigne’s family waited here before crossing the Black Mud in the family account."
+  },
+  {
+    "label": "Edmonton, Alberta",
+    "aliases": [
+      "Edmonton",
+      "Edmonton market"
+    ],
+    "query": "Edmonton Alberta Canada",
+    "context_note": "City named for Albert’s market trips and Frédéric’s death. No particular historic market premises are identified; Edmonton market should not resolve automatically to a modern business."
+  },
+  {
+    "label": "Ellerslie, Alberta",
+    "aliases": [
+      "Ellerslie"
+    ],
+    "query": "Ellerslie Edmonton Alberta",
+    "context_note": "Mail-collection locality in the LeBlanc story; query is the Edmonton-area locality, not a particular post-office building."
+  },
+  {
+    "label": "Viking, Alberta",
+    "aliases": [
+      "Viking"
+    ],
+    "query": "Viking Alberta Canada",
+    "context_note": "Raymond and Anna Marie’s wedding-trip destination in the book."
+  },
+  {
+    "label": "Lac la Biche Mission, Alberta",
+    "aliases": [
+      "Lac la Biche Mission",
+      "Lac La Biche Mission"
+    ],
+    "query": "Lac La Biche Mission Alberta Canada",
+    "context_note": "Institution / mission named in Amanda’s schooling account; exact attendance building is not established by the app data."
+  },
+  {
+    "label": "Morinville Convent, Alberta",
+    "aliases": [
+      "Morinville Convent"
+    ],
+    "query": "Morinville Alberta historic convent",
+    "context_note": "Institution named in Amanda’s schooling account. Use a historic-institution text search rather than assert a current street address or a specific surviving building."
+  },
+  {
+    "label": "Youville Convent, St. Albert",
+    "aliases": [
+      "Youville Convent",
+      "Youville convent"
+    ],
+    "query": "Youville Convent St Albert Alberta",
+    "context_note": "Anna Marie’s schooling institution in the book. Official St. Albert material confirms the historic convent name. Query is historical; do not silently substitute the current Youville Home or claim that a particular modern building was her classroom."
+  },
+  {
+    "label": "St. Albert, Alberta",
+    "aliases": [
+      "St. Albert",
+      "Saint-Albert"
+    ],
+    "query": "St Albert Alberta Canada",
+    "context_note": "Town explicitly named for Anna Marie’s Youville Convent years. Not a Québec Saint-Albert."
+  },
+  {
+    "label": "Charest, Beaumont district",
+    "aliases": [
+      "Charest",
+      "Charest school",
+      "Charest School"
+    ],
+    "query": "Charest school Beaumont Alberta",
+    "context_note": "Local school / district name in Anna Marie’s account. Exact location is unresolved in the current app sources; do not map it to the better-known Québec surname, street or school without qualification."
+  },
+  {
+    "label": "Beaumont School, Alberta",
+    "aliases": [
+      "Beaumont School"
+    ],
+    "query": "historic Beaumont School Beaumont Alberta",
+    "context_note": "Amanda’s school in the family account. Historical building identity is unverified; search is deliberately broad."
+  },
+  {
+    "label": "Saint-Vital parish, Beaumont",
+    "aliases": [
+      "Saint-Vital parish",
+      "Saint-Vital",
+      "Saint Vital parish"
+    ],
+    "query": "Saint Vital parish Beaumont Alberta",
+    "context_note": "Parish named as a marriage-record target. A modern parish map is orientation and does not prove where a historical ceremony took place. St. Vital Senior Citizens’ Club is a book sponsor, not the parish itself; do not link the sponsor’s name as a church location."
+  },
+  {
+    "label": "Saint-Vital cemetery, Beaumont",
+    "aliases": [
+      "Saint-Vital cemetery",
+      "Beaumont Saint-Vital cemetery"
+    ],
+    "query": "Saint Vital Cemetery Beaumont Alberta",
+    "context_note": "Cemetery research target for Thomas’s unresolved death year; query is not a verified individual grave position."
+  },
+  {
+    "label": "Wetaskiwin district, Alberta",
+    "aliases": [
+      "Wetaskiwin",
+      "Wetaskiwin district",
+      "district 54 Wetaskiwin"
+    ],
+    "query": "Wetaskiwin Alberta Canada",
+    "context_note": "In the 1926 census citations Wetaskiwin names a large electoral district, including the Beaumont area. Maps search opens the modern city for regional orientation; it must not imply that these households lived in the city."
+  },
+  {
+    "label": "Bagotville, Québec",
+    "aliases": [
+      "Bagotville",
+      "Bagotville, Québec"
+    ],
+    "query": "Bagotville Saguenay Quebec Canada",
+    "context_note": "Thomas’s baptism and Adélard/Alice’s marriage locality. Historic Bagotville is in today’s Saguenay / La Baie area."
+  },
+  {
+    "label": "Saint-Alphonse-de-Liguori, Bagotville",
+    "aliases": [
+      "Saint-Alphonse-de-Liguori",
+      "Saint-Alphonse-de-Liguori, Bagotville"
+    ],
+    "query": "Saint Alphonse de Liguori Bagotville Saguenay Quebec",
+    "context_note": "Specific historical parish of the 1895 / 1899 originals. The modern parish / church search is not an asserted event address."
+  },
+  {
+    "label": "Chicoutimi, Québec",
+    "aliases": [
+      "Chicoutimi"
+    ],
+    "query": "Chicoutimi Saguenay Quebec Canada",
+    "context_note": "Gobeil/Pépin marriage-abstract locality and parish-record research target; now a Saguenay borough."
+  },
+  {
+    "label": "Saint-François-Xavier, Chicoutimi",
+    "aliases": [
+      "Saint-François-Xavier",
+      "Saint-François-Xavier, Chicoutimi"
+    ],
+    "query": "Saint Francois Xavier Chicoutimi Saguenay Quebec",
+    "context_note": "Q14 explicitly identifies the Chicoutimi parish. Keep separate from Saint-François-de-la-Rivière-du-Sud and other Saint-François / Saint-François-Xavier parishes."
+  },
+  {
+    "label": "Baie-Saint-Paul, Québec",
+    "aliases": [
+      "Baie-Saint-Paul"
+    ],
+    "query": "Baie Saint Paul Quebec Canada",
+    "context_note": "Reported 1845 Joseph Maltais / Luce marriage locality; the identity bridge is still a research question."
+  },
+  {
+    "label": "La Malbaie, Québec",
+    "aliases": [
+      "La Malbaie"
+    ],
+    "query": "La Malbaie Quebec Canada",
+    "context_note": "1814 Maltais marriage and 1827 Gobeil marriage leads."
+  },
+  {
+    "label": "Les Éboulements, Québec",
+    "aliases": [
+      "Les Éboulements",
+      "Les Eboulements"
+    ],
+    "query": "Les Eboulements Quebec Canada",
+    "context_note": "1753 pioneer marriage and later Bouchard / Pépin marriage leads."
+  },
+  {
+    "label": "Isle-aux-Coudres, Québec",
+    "aliases": [
+      "Isle-aux-Coudres",
+      "Île aux Coudres",
+      "Île-aux-Coudres"
+    ],
+    "query": "Isle aux Coudres Quebec Canada",
+    "context_note": "1783 Maltais-generation marriage target in Q20. The app supplies no particular parish / building within the island."
+  },
+  {
+    "label": "Saint-Joachim, Montmorency / Côte-de-Beaupré",
+    "aliases": [
+      "Saint-Joachim",
+      "Saint-Joachim, Québec",
+      "Saint-Joachim, Montmorency"
+    ],
+    "query": "Saint Joachim Cote de Beaupre Quebec Canada",
+    "context_note": "Marie-Louise Lessard’s original baptism and Lessard/Filion/Paré records. Q18 explicitly says Montmorency; this is the Côte-de-Beaupré parish, not another Saint-Joachim."
+  },
+  {
+    "label": "Saint-Ferréol, Québec",
+    "aliases": [
+      "Saint-Ferréol",
+      "Saint-Ferreol"
+    ],
+    "query": "Saint Ferreol les Neiges Quebec Canada",
+    "context_note": "Joseph Paré’s 1813 baptism lead in the Côte-de-Beaupré family context. Modern municipality name Saint-Ferréol-les-Neiges is used for orientation, not an exact event address."
+  },
+  {
+    "label": "Sainte-Anne-de-Beaupré, Québec",
+    "aliases": [
+      "Sainte-Anne-de-Beaupré",
+      "Sainte Anne de Beaupré"
+    ],
+    "query": "Sainte Anne de Beaupre Quebec Canada",
+    "context_note": "Poulin / Paré / Simard parish events. Do not assume a historical event took place inside the current basilica building."
+  },
+  {
+    "label": "Château-Richer, Québec",
+    "aliases": [
+      "Château-Richer",
+      "Chateau-Richer"
+    ],
+    "query": "Chateau Richer Quebec Canada",
+    "context_note": "1663 Royer / Targer marriage locality in Fichier Origine; intervening ancestral links remain provisional."
+  },
+  {
+    "label": "Saint-Jean, Île d’Orléans",
+    "aliases": [
+      "Saint-Jean, Île d’Orléans",
+      "Saint-Jean, Île d'Orléans",
+      "Saint-Jean",
+      "Saint-Jean-de-l'Île-d'Orléans"
+    ],
+    "query": "Saint Jean de l Ile d Orleans Quebec Canada",
+    "context_note": "S25 / S78 and Q19 explicitly identify Île d’Orléans. Plain Saint-Jean is safe only within this present dataset context; do not silently resolve future unrelated Saint-Jean records here."
+  },
+  {
+    "label": "Saint-Charles-de-Bellechasse, Québec",
+    "aliases": [
+      "Saint-Charles-de-Bellechasse",
+      "Saint-Charles",
+      "St-Charles"
+    ],
+    "query": "Saint Charles de Bellechasse Quebec Canada",
+    "context_note": "Royer / Brochu / Baucher family context; S17 and Q04 / Q17 explicitly identify Bellechasse. Plain Saint-Charles should use this mapping only for that context."
+  },
+  {
+    "label": "Saint-Michel-de-Bellechasse, Québec",
+    "aliases": [
+      "Saint-Michel",
+      "St-Michel",
+      "Saint-Michel-de-Bellechasse"
+    ],
+    "query": "Saint Michel de Bellechasse Quebec Canada",
+    "context_note": "Pépin / Tanguay / Brochu records in the Saint-Vallier / Saint-Charles context. Historical Saint-Michel is inferred to be Bellechasse from this family geography; do not map to Saint-Michel in Montérégie. Québec toponymy confirms the former Saint-Michel municipality became Saint-Michel-de-Bellechasse."
+  },
+  {
+    "label": "Saint-Vallier, Québec",
+    "aliases": [
+      "Saint-Vallier"
+    ],
+    "query": "Saint Vallier Bellechasse Quebec Canada",
+    "context_note": "Brochu / Pépin / Élie parish events; Bellechasse regional context is supplied by the adjacent family records."
+  },
+  {
+    "label": "Saint-François-de-la-Rivière-du-Sud, Québec",
+    "aliases": [
+      "Saint-François-de-la-Rivière-du-Sud"
+    ],
+    "query": "Saint Francois de la Riviere du Sud Quebec Canada",
+    "context_note": "Jacques Baucher’s 1772 birth / baptism lead. Keep the complete name; no generic Saint-François alias because it would collide with other parishes."
+  },
+  {
+    "label": "Cap-Saint-Ignace, Québec",
+    "aliases": [
+      "Cap-Saint-Ignace",
+      "Cap Saint-Ignace"
+    ],
+    "query": "Cap Saint Ignace Quebec Canada",
+    "context_note": "Louis Picard / Hermine Dion reported 1862 marriage locality; the Évangéline parentage bridge remains provisional."
+  },
+  {
+    "label": "Saint-Thomas-de-Montmagny, Québec",
+    "aliases": [
+      "St-Thomas-de-Montmagny",
+      "Saint-Thomas-de-Montmagny",
+      "St-Thomas",
+      "Montmagny"
+    ],
+    "query": "Saint Thomas Montmagny Quebec Canada",
+    "context_note": "Dion / Fournier parish events in S91 / S92; St-Thomas is explicitly linked to Montmagny elsewhere in the same source trail."
+  },
+  {
+    "label": "Saint-Roch-des-Aulnaies, Québec",
+    "aliases": [
+      "Saint-Roch-des-Aulnaies"
+    ],
+    "query": "Saint Roch des Aulnaies Quebec Canada",
+    "context_note": "François-Édouard Dion’s 1803 baptism lead."
+  },
+  {
+    "label": "Sainte-Scholastique, Québec",
+    "aliases": [
+      "Sainte-Scholastique",
+      "Ste-Scholastique"
+    ],
+    "query": "Sainte Scholastique Mirabel Quebec Canada",
+    "context_note": "Joseph St-Jacques’s reported origin and baptism search area. Modern Mirabel context; the original baptism has not been found."
+  },
+  {
+    "label": "Saint-Hermas, Québec",
+    "aliases": [
+      "Saint-Hermas"
+    ],
+    "query": "Saint Hermas Mirabel Quebec Canada",
+    "context_note": "Neighbouring Mirabel parish proposed for Joseph’s baptism search. A research target, not a proven birth locality."
+  },
+  {
+    "label": "Saint-Benoît, Québec",
+    "aliases": [
+      "Saint-Benoît",
+      "Saint-Benoit"
+    ],
+    "query": "Saint Benoit Mirabel Quebec Canada",
+    "context_note": "Labrosse / Sabourin family events near Saint-Eustache. Modern Mirabel context. One Amable marriage source instead reports Saint-Eustache; the map must not resolve that documentary conflict."
+  },
+  {
+    "label": "Saint-Eustache, Québec",
+    "aliases": [
+      "Saint-Eustache"
+    ],
+    "query": "Saint Eustache Quebec Canada",
+    "context_note": "St-Jacques / Cheval / Charbonneau / Labrosse event locality and the competing Amable marriage location."
+  },
+  {
+    "label": "Saint-Augustin, Québec — regional identity uncertain",
+    "aliases": [
+      "Saint-Augustin"
+    ],
+    "query": "Saint-Augustin Quebec Canada",
+    "context_note": "AMBIGUOUS: only Victoire Charbonneau’s1870 burial lead supplies the bare parish name. Mirabel / former Deux-Montagnes is plausible from neighbouring Saint-Eustache family events; Saint-Augustin-de-Desmaures and other namesakes must not be excluded without the original. Query remains broad intentionally. Do not display an exact point or silently choose the first Maps result."
+  },
+  {
+    "label": "Mirabel, Québec",
+    "aliases": [
+      "Mirabel"
+    ],
+    "query": "Mirabel Quebec Canada",
+    "context_note": "Current regional frame for Sainte-Scholastique, Saint-Hermas and Saint-Benoît; appears in the baptism search plan."
+  },
+  {
+    "label": "Vaudreuil, Québec",
+    "aliases": [
+      "Vaudreuil"
+    ],
+    "query": "Vaudreuil Quebec Canada",
+    "context_note": "Amable Sabourin’s1778 baptism lead. Historical parish query; exact modern boundary / parish site is not established by the app."
+  },
+  {
+    "label": "Sainte-Anne-de-Bellevue, Québec",
+    "aliases": [
+      "Sainte-Anne-de-Bellevue",
+      "Ste-Anne-de-Bellevue"
+    ],
+    "query": "Sainte Anne de Bellevue Quebec Canada",
+    "context_note": "Sabourin / Sauvé1802 marriage lead."
+  },
+  {
+    "label": "Saint-Casimir, Québec",
+    "aliases": [
+      "Saint-Casimir"
+    ],
+    "query": "Saint Casimir Portneuf Quebec Canada",
+    "context_note": "Vallée origin / baptism locality in the family account. Modern Portneuf context provides search disambiguation."
+  },
+  {
+    "label": "Saint-Alban, Québec",
+    "aliases": [
+      "Saint-Alban",
+      "Saint-Alban, Québec"
+    ],
+    "query": "Saint Alban Portneuf Quebec Canada",
+    "context_note": "Edmond Vallée’s origin in the story. Modern Portneuf context; not the same name as a French Saint-Alban."
+  },
+  {
+    "label": "Grondines, Québec",
+    "aliases": [
+      "Grondines"
+    ],
+    "query": "Grondines Deschambault Grondines Quebec Canada",
+    "context_note": "Vallée / Arcand event leads; use the historical Grondines locality within today’s Deschambault-Grondines."
+  },
+  {
+    "label": "Gentilly, Saint-Édouard parish, Québec",
+    "aliases": [
+      "Gentilly",
+      "Gentilly Saint-Édouard",
+      "Saint-Édouard"
+    ],
+    "query": "Gentilly Becancour Quebec Canada",
+    "context_note": "Rivard dit Lavigne / Poisson record trail explicitly identifies Gentilly Saint-Édouard. The parish / Gentilly area is now within Bécancour. Saint-Édouard alone should map here only in this source context."
+  },
+  {
+    "label": "Bécancour, Québec",
+    "aliases": [
+      "Bécancour",
+      "Becancour",
+      "Bécancour La Nativité",
+      "La Nativité, Bécancour"
+    ],
+    "query": "Becancour Quebec Canada",
+    "context_note": "Dubois / Provencher / LeBlanc / Rocheleau events; La Nativité is the parish specified for the1827 marriage. Do not assume every Bécancour event belongs to Gentilly."
+  },
+  {
+    "label": "Saint-Joseph-de-Lévy, Québec",
+    "aliases": [
+      "Saint-Joseph-de-Lévy",
+      "Saint-Joseph-de-Lévis",
+      "Saint-Joseph-de-la-Pointe-de-Lévy"
+    ],
+    "query": "Saint Joseph de la Pointe de Levy Levis Quebec Canada",
+    "context_note": "Marie-Éléonore Roberge’s1823 baptism lead. Historical parish spelling; Québec heritage material associates Saint-Joseph-de-la-Pointe-de-Lévy with Saint-Joseph-de-Lévis. Not Saint-Joseph-de-Beauce."
+  },
+  {
+    "label": "Saint-Christophe-d’Arthabaska, Québec",
+    "aliases": [
+      "Saint-Christophe-d’Arthabaska",
+      "Saint-Christophe-d'Arthabaska"
+    ],
+    "query": "Saint Christophe d Arthabaska Quebec Canada",
+    "context_note": "LeBlanc / Roberge and Gagnon / Desrochers marriage leads. Modern place query, not a claimed historical building address."
+  },
+  {
+    "label": "Saint-Paul-de-Chester / Chesterville, Québec",
+    "aliases": [
+      "Saint-Paul-de-Chester",
+      "Chesterville"
+    ],
+    "query": "Chesterville Quebec Canada",
+    "context_note": "Frédéric LeBlanc / Amanda Gagnon marriage trail. Q16 and S23 explicitly connect these names; official Québec heritage references also identify Saint-Paul-de-Chester as Chesterville."
+  },
+  {
+    "label": "Plessisville, Québec",
+    "aliases": [
+      "Plessisville"
+    ],
+    "query": "Plessisville Quebec Canada",
+    "context_note": "Albert Lavigne’s origin named in archive-extra.js story place field."
+  },
+  {
+    "label": "New Richmond, Wisconsin",
+    "aliases": [
+      "New Richmond",
+      "New Richmond, Wisconsin"
+    ],
+    "query": "New Richmond Wisconsin United States",
+    "context_note": "Specific community-genealogy lead for Nellie’s birth, not yet an independently verified birth locality. St. Croix County distinguishes it from other New Richmonds."
+  },
+  {
+    "label": "Shell Lake, Wisconsin",
+    "aliases": [
+      "Shell Lake",
+      "Shell Lake, Washburn County"
+    ],
+    "query": "Shell Lake Washburn County Wisconsin United States",
+    "context_note": "Q07 marriage research target for Edmond / Évangéline, explicitly marked possible. Maps orientation must retain that uncertainty."
+  },
+  {
+    "label": "St. Croix County, Wisconsin",
+    "aliases": [
+      "St. Croix County",
+      "Saint Croix County"
+    ],
+    "query": "St Croix County Wisconsin United States",
+    "context_note": "County named in Nellie’s New Richmond birth-record research target; regional link only."
+  },
+  {
+    "label": "Washburn County, Wisconsin",
+    "aliases": [
+      "Washburn County"
+    ],
+    "query": "Washburn County Wisconsin United States",
+    "context_note": "County named in the possible Shell Lake marriage target. Not the city of Washburn in Bayfield County."
+  },
+  {
+    "label": "Wisconsin, United States",
+    "aliases": [
+      "Wisconsin"
+    ],
+    "query": "Wisconsin United States",
+    "context_note": "Only a state-level location where the story / census lead is broad; do not narrow every Wisconsin mention to New Richmond."
+  },
+  {
+    "label": "Minnesota, United States",
+    "aliases": [
+      "Minnesota"
+    ],
+    "query": "Minnesota United States",
+    "context_note": "State-level location in the Albert Lavigne and LeBlanc migration stories. The specified app files do not name a Minnesota town, so no town is inferred."
+  },
+  {
+    "label": "Combourg, France",
+    "aliases": [
+      "Combourg"
+    ],
+    "query": "Combourg Ille et Vilaine France",
+    "context_note": "Jean-Baptiste Malteste’s researched pioneer origin. Intervening links to this family remain provisional."
+  },
+  {
+    "label": "La Rochelle, France",
+    "aliases": [
+      "La Rochelle"
+    ],
+    "query": "La Rochelle Charente Maritime France",
+    "context_note": "Marie Targer’s Fichier Origine locality; retain the provisional connecting-family status."
+  },
+  {
+    "label": "Saint-Cosme-en-Vairais, France",
+    "aliases": [
+      "Saint-Cosme-en-Vairais",
+      "Saint-Cosme-en-Vairais, Sarthe"
+    ],
+    "query": "Saint Cosme en Vairais Sarthe France",
+    "context_note": "Jean Royer’s Fichier Origine baptism locality. Search uses the modern commune; it does not identify a particular1634 church or parish boundary."
+  },
+  {
+    "label": "Sarthe, France",
+    "aliases": [
+      "Sarthe"
+    ],
+    "query": "Sarthe France",
+    "context_note": "Department named in Jean Royer’s origin and departmental-archive research plan; regional context only."
+  },
+  {
+    "label": "Charente-Maritime, France",
+    "aliases": [
+      "Charente-Maritime"
+    ],
+    "query": "Charente Maritime France",
+    "context_note": "Departmental-archive target associated with the La Rochelle trail; not another asserted ancestral town."
+  },
+  {
+    "label": "Ille-et-Vilaine, France",
+    "aliases": [
+      "Ille-et-Vilaine"
+    ],
+    "query": "Ille et Vilaine France",
+    "context_note": "Departmental-archive target associated with Combourg; not an exact historical address."
+  },
+  {
+    "label": "Vienne department, France",
+    "aliases": [
+      "Vienne"
+    ],
+    "query": "departement de la Vienne France",
+    "context_note": "Q23 names the French department as an archive target. Do not map this to the city of Vienne in Isère; no particular ancestral locality is established here."
+  },
+  {
+    "label": "Alberta, Canada",
+    "aliases": [
+      "Alberta"
+    ],
+    "query": "Alberta Canada",
+    "context_note": "Province-level region. CONTEXT REQUIRED: Alberta is also the given name of one of Albert / Hélène’s children; do not link that person’s name as a location.",
+    "auto_link": false
+  },
+  {
+    "label": "Québec province, Canada",
+    "aliases": [
+      "Québec",
+      "Quebec"
+    ],
+    "query": "Quebec province Canada",
+    "context_note": "Usually a province or regional qualifier in these files. Do not infer Québec City from the bare word. Publisher / organization names may contain Québec without expressing an event locality."
+  },
+  {
+    "label": "Sainte-Croix, Québec — regional identity unconfirmed",
+    "aliases": [
+      "Sainte-Croix"
+    ],
+    "query": "Sainte-Croix Quebec Canada",
+    "context_note": "New paternal generation8 file: Jean-Charles Houde / Desrochers baptism1762 and marriage1783 reference a Sainte-Croix register. The extracted evidence does not explicitly name a county. Sainte-Croix de Lotbinière is plausible, but leave the search broad and mark regional identity unconfirmed until the register or explicit catalogue is checked."
+  }
+]

@@ -1,0 +1,239 @@
+[
+  {
+    "id": "IMG01",
+    "title": "Albert and Hélène Lavigne with their children",
+    "branch": "Lavigne",
+    "person_ids": [
+      "P11",
+      "P12",
+      "P04"
+    ],
+    "caption_note": "Caption identifies Albert, Hélène and Amanda among the family.",
+    "printed_page": 379,
+    "excerpt_page": 3,
+    "source_id": "S01",
+    "file": "beaumont-379-01.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 383,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG02",
+    "title": "Albert Lavigne’s first home",
+    "branch": "Lavigne",
+    "person_ids": [
+      "P11"
+    ],
+    "caption_note": "Caption dates the improvements to 1910.",
+    "printed_page": 380,
+    "excerpt_page": 4,
+    "source_id": "S01",
+    "file": "beaumont-380-02.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 384,
+    "kind": "Homes & farms"
+  },
+  {
+    "id": "IMG03",
+    "title": "Frédéric and Amanda LeBlanc family",
+    "branch": "Lavigne",
+    "person_ids": [
+      "P27",
+      "P28",
+      "P12"
+    ],
+    "caption_note": "Caption names Amanda, Hélène and Frédéric.",
+    "printed_page": 386,
+    "excerpt_page": 6,
+    "source_id": "S01",
+    "file": "beaumont-386-03.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 390,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG04",
+    "title": "Adélard and Alice Maltais family",
+    "branch": "Maltais",
+    "person_ids": [
+      "P09",
+      "P10",
+      "P03"
+    ],
+    "caption_note": "Caption names Thomas, Adélard and Alice among the family.",
+    "printed_page": 431,
+    "excerpt_page": 9,
+    "source_id": "S01",
+    "file": "beaumont-431-04.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 435,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG05",
+    "title": "Adélard Maltais farm",
+    "branch": "Maltais",
+    "person_ids": [
+      "P09"
+    ],
+    "caption_note": "Family farm caption.",
+    "printed_page": 431,
+    "excerpt_page": 9,
+    "source_id": "S01",
+    "file": "beaumont-431-05.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 435,
+    "kind": "Homes & farms"
+  },
+  {
+    "id": "IMG06",
+    "title": "Thomas Maltais family, 1937",
+    "branch": "Maltais",
+    "person_ids": [
+      "P03",
+      "P04"
+    ],
+    "caption_note": "Family photograph captioned 1937; Amanda is the spouse in the accompanying account.",
+    "printed_page": 435,
+    "excerpt_page": 11,
+    "source_id": "S01",
+    "file": "beaumont-435-06.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 439,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG07",
+    "title": "Thomas Maltais farmhouse, 1942",
+    "branch": "Maltais",
+    "person_ids": [
+      "P03",
+      "P04"
+    ],
+    "caption_note": "Caption identifies the farmhouse.",
+    "printed_page": 435,
+    "excerpt_page": 11,
+    "source_id": "S01",
+    "file": "beaumont-435-07.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 439,
+    "kind": "Homes & farms"
+  },
+  {
+    "id": "IMG08",
+    "title": "Marie-Louise and Alphonse Royer",
+    "branch": "Royer",
+    "person_ids": [
+      "P07",
+      "P08"
+    ],
+    "caption_note": "Two portraits identified by the caption.",
+    "printed_page": 470,
+    "excerpt_page": 13,
+    "source_id": "S01",
+    "file": "beaumont-470-08.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 474,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG09",
+    "title": "Joseph and Nellie St. Jacques, 1910",
+    "branch": "St. Jacques",
+    "person_ids": [
+      "P05",
+      "P06"
+    ],
+    "caption_note": "Couple identified by caption.",
+    "printed_page": 484,
+    "excerpt_page": 14,
+    "source_id": "S01",
+    "file": "beaumont-484-09.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 488,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG10",
+    "title": "Raymond and Anna Marie: wedding portrait and family collage",
+    "branch": "St. Jacques",
+    "person_ids": [
+      "P01",
+      "P02"
+    ],
+    "caption_note": "The caption dates the central wedding portrait to 1937 and names the children shown in separate inset portraits. The children’s portraits were added later; 1937 does not date the entire collage.",
+    "printed_page": 485,
+    "excerpt_page": 15,
+    "source_id": "S01",
+    "file": "beaumont-485-10.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 489,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG11",
+    "title": "Edmond and Eugénie Vallée wedding, 1899",
+    "branch": "St. Jacques",
+    "person_ids": [
+      "P15"
+    ],
+    "caption_note": "Edmond Vallée with his second wife, Eugénie Gendron, at their 1899 wedding. Eugénie is not Nellie’s biological mother Évangéline Picard.",
+    "printed_page": 509,
+    "excerpt_page": 17,
+    "source_id": "S01",
+    "file": "beaumont-509-11.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 513,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG12",
+    "title": "Vallée family group, 1933",
+    "branch": "St. Jacques",
+    "person_ids": [
+      "P15"
+    ],
+    "caption_note": "Caption includes Edmond and Eugénie Vallée.",
+    "printed_page": 510,
+    "excerpt_page": 18,
+    "source_id": "S01",
+    "file": "beaumont-510-12.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 514,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG13",
+    "title": "François and Angèle Vallée",
+    "branch": "St. Jacques",
+    "person_ids": [
+      "P33",
+      "P34"
+    ],
+    "caption_note": "Couple identified by caption.",
+    "printed_page": 511,
+    "excerpt_page": 19,
+    "source_id": "S01",
+    "file": "beaumont-511-13.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 515,
+    "kind": "People & families"
+  },
+  {
+    "id": "IMG14",
+    "title": "Five generations of the Vallée family",
+    "branch": "St. Jacques",
+    "person_ids": [
+      "P33",
+      "P15"
+    ],
+    "caption_note": "Caption identifies François and Edmond, along with Wilfrid, Léon and André.",
+    "printed_page": 511,
+    "excerpt_page": 19,
+    "source_id": "S01",
+    "file": "beaumont-511-14.jpg",
+    "rights": "1985 Beaumont History Book Committee; private research copy. Check permission before public redistribution.",
+    "pdf_page": 515,
+    "kind": "People & families"
+  }
+]
