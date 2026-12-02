@@ -1,0 +1,156 @@
+{
+  "as_of": "2026-12-02",
+  "scope": "Bounded search for earlier Maltais/Gobeil original Quebec parish marriages and supporting vital acts",
+  "result": "No new original record reviewed or preserved. New exact archive targets and existing transcription leads only. No ancestry confidence upgrades are warranted.",
+  "sources_checked": [
+    {
+      "title": "NosOrigines Joseph Maltais53348 and Marie-Luce Gauthier53349",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Maltais_Joseph&pid=53348",
+      "source_class": "Community genealogy and links to originals",
+      "web_ref": "turn682304944view0",
+      "evaluation": "Reports marriage22October1845,Baie-Saint-Paul. Calls spouseGauthier/Larouche. Fourcameraicons are outgoinglinks, notrecordphotographs hostedbyNosOrigines. No marriagecamera-link ispresent. It namescandidateparents JeanGauthier andAdelaideOtis, but originalmarriage/baptism remainunreviewed."
+    },
+    {
+      "title": "NosOrigines Quebec parish guide",
+      "url": "https://www.nosorigines.qc.ca/genealogie-paroisses-Quebec.aspx",
+      "web_ref": "turn116879370search27",
+      "source_class": "Finding aid",
+      "evaluation": "Provides exact BAnQ registerrootURLs and FamilySearch collection waypoints; itdoesnotitselfprove genealogical relationships."
+    },
+    {
+      "title": "SHLSJ Genaise Mathilde Lachance,reference7656",
+      "url": "https://www.shlsj.org/genaise/fiches-completes?lastName=lachance&page=55",
+      "web_ref": "turn141250279search2",
+      "source_class": "Parishregister abstract",
+      "evaluation": "Marriage5February1855,ChicoutimiSaint-Francois-Xavier,p03. Listsfatherofhusband asEucherGobeil,whileSaguenayensiaabstractusesEugene. Originalneeded toresolve recordedname."
+    },
+    {
+      "title": "SHLSJ Genaise Francois Maltais,reference21130",
+      "url": "https://www.shlsj.org/genaise/fiches-completes?lastName=maltais&page=49",
+      "web_ref": "turn141250279search0",
+      "source_class": "Parishregister abstract",
+      "evaluation": "Marriage8February1814,LaMalbaie; reportsparentsJeanMarieMaltais/MarieCharlotteDallaire. Not anoriginalimage."
+    },
+    {
+      "title": "SHLSJ Genaise Luce Larouche",
+      "url": "https://www.shlsj.org/genaise/fiches-completes?lastName=larouche&page=257",
+      "web_ref": "turn920672463search3",
+      "source_class": "Parishregister abstract",
+      "evaluation": "Reports14June1897asbothdeathandburial; NosOrigines saysdeathdate notstated. Preserve14Juneasreportedburialonlypendingoriginal. Abstractp11,Bagotville1897."
+    }
+  ],
+  "queue": [
+    {
+      "priority": 1,
+      "people": [
+        "P21",
+        "P22"
+      ],
+      "event": "Joseph Maltais and Marie-Luce Gauthier/Larouche marriage",
+      "date_lead": "1845-10-22",
+      "place": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul,Quebec",
+      "archive_register_root": "https://numerique.banq.qc.ca/patrimoine/details/52327/3945108",
+      "familysearch_parish_waypoint": "https://www.familysearch.org/fr/search/image/index?owc=HCMG-C68%3A13625901%3Fcc%3D1321742&cc=1321742",
+      "familysearch_target_range_lead": "Baptêmes,mariages,sépultures1830–1847. Exactimage/folio notlocated.",
+      "purpose": "ResolveGauthierditLarouche identityandnamebothparents. Do notconnectLucecandidateparentsJeanGauthier/AdelaideOtisfromcompiledtreesbeforeoriginalmatched."
+    },
+    {
+      "priority": 2,
+      "people": [
+        "P23",
+        "P24"
+      ],
+      "event": "Alexandre Gobeil and Marie-Mathilde Pepin dite Lachance marriage",
+      "date_lead": "1855-02-05",
+      "place": "Saint-Francois-Xavier,Chicoutimi,Quebec",
+      "archive_register_root": "https://numerique.banq.qc.ca/patrimoine/details/52327/3984605",
+      "familysearch_parish_waypoint": "https://www.familysearch.org/fr/search/image/index?owc=HC7K-7M9%3A13637701%3Fcc%3D1321742&cc=1321742",
+      "locator_lead": "1855registerp03 accordingtoSHLSJreference7656; FamilySearchreligiousregisterrange1845–1858. Exactimageunlocated.",
+      "purpose": "ReadbothparentsandactualfathernameEugene/Eucher; confirmPepinditeLachancealias. PublishedabstractnamesbrideparentsJean-BaptistePepinditLachanceandMarie-AnneBouchard."
+    },
+    {
+      "priority": 3,
+      "event": "Francois Maltais and Marguerite Harvey marriage",
+      "date_lead": "1814-02-08",
+      "place": "Saint-Etienne,LaMalbaie,Quebec",
+      "archive_register_root": "https://numerique.banq.qc.ca/patrimoine/details/52327/3946166",
+      "familysearch_parish_waypoint": "https://www.familysearch.org/fr/search/image/index?owc=HCQ6-N38%3A15004701%3Fcc%3D1321742&cc=1321742",
+      "locator_lead": "Exact1814folioorimageunlocated. Do notmisuseNosOrigines1830secondmarriageM7f169image534asthis1814marriage.",
+      "purpose": "VerifyearlyMaltaisbranchagainstoriginalmarriage,includingparentsandwitnesses."
+    },
+    {
+      "priority": 4,
+      "people": [
+        "P21"
+      ],
+      "event": "Joseph Maltais baptism",
+      "date_lead": "1821-02-08",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-39QJ-H?i=101&wc=HCQ6-VZ9%3A15004701%2C15004702%2C15004703&cc=1321742",
+      "locator_lead": "URLi=101. Displayedimage/folioandactualbirthdateunreviewed.",
+      "purpose": "Readparentsandbirthversusbaptismdates; camera-linkisalogicalpointeronly."
+    },
+    {
+      "priority": 5,
+      "people": [
+        "P22"
+      ],
+      "event": "Candidate Marie-Luce Gauthier baptism",
+      "date_lead": "1825-10-22",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-3C9N?i=489&wc=HCQ6-2NL%3A13625901%2C13625902%2C15019301&cc=1321742",
+      "locator_lead": "URLi=489. Exactbirthdateandidentityunreviewed.",
+      "purpose": "Candidateidentityverificationonly.Do notattachcandidateparentsorupgradebasedonlinkalone."
+    },
+    {
+      "priority": 6,
+      "people": [
+        "P22",
+        "P21"
+      ],
+      "event": "Luce Larouche burial",
+      "date_lead": "1897-06-14",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899S-X7VD?i=428&wc=HCGB-W38%3A14993301%2C16419401%2C14639801&cc=1321742",
+      "locator_lead": "Bagotville,Saint-Alphonse-de-Liguori,1897,p11accordingtoSHLSJ; URLi=428.",
+      "purpose": "Inspectwhetherdeathdate isabsentandage74recorded. NosOriginesquotesLuceLarouchespouseJosephMaltais,deceasedinparishage74; readingremainsunverified."
+    },
+    {
+      "priority": 7,
+      "people": [
+        "P21"
+      ],
+      "event": "Joseph Maltais burial",
+      "date_lead": "1902-05-01",
+      "url": "https://numerique.banq.qc.ca/patrimoine/details/52327/3985723?docref=RevWxDbxHPqktiPJjMCypw",
+      "locator_lead": "CommunityprofilecitesS12,1May1902,Saint-Alphonse-de-Liguori,death29April1902.",
+      "native_image_url_from_profile_docref": "https://collections.banq.qc.ca/document/RevWxDbxHPqktiPJjMCypw",
+      "purpose": "Verifydeath29Aprilversusburial1May; do notclaimread."
+    }
+  ],
+  "blocked_routes": [
+    {
+      "url": "https://numerique.banq.qc.ca/patrimoine/details/52327/3984605",
+      "method": "OrdinarypublicHTTPdownload",
+      "outcome": "HTTP200withRadwareBotManagerBlockHTML; stopped, nooriginalimage."
+    },
+    {
+      "url": "https://numerique.banq.qc.ca/patrimoine/details/52327/3985723",
+      "method": "OrdinarypublicHTTPdownload",
+      "outcome": "HTTP200withRadwareBotManagerBlockHTML; stopped."
+    },
+    {
+      "url": "https://collections.banq.qc.ca/document/RevWxDbxHPqktiPJjMCypw",
+      "method": "OrdinarypublicHTTPdownloadofdirectlylinkedpublicdocument",
+      "outcome": "HTTP200text/htmlRadwareBotManagerBlock,33410bytes; savedasblocked-joseph-1902-image-response.htmlNOTjpeg."
+    },
+    {
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-39QJ-H?i=101&cc=1321742",
+      "method": "Websearchopen",
+      "outcome": "Toolcannotaccessimageviewer; noimageortranscriptionreviewed."
+    },
+    {
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899S-X7VD?i=428&cc=1321742",
+      "method": "Websearchopen",
+      "outcome": "Toolcannotaccessimageviewer; noimageortranscriptionreviewed."
+    }
+  ],
+  "local_files_note": "HTMLfilesarefinding-aidcopiesorblockresponses. NOnewphotograph/recordimageexistsinthisfolder. banq-example.htmlisexisting1895registermetadataonly; notanewfind."
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-02",
+  "researcher": "Primary census research pass",
+  "records": [
+    {
+      "id": "census1881-alexandre-gobeil",
+      "year": 1881,
+      "title": "Alice Gobeil with Alexandre and Mathilde, 1881",
+      "person_ids": [
+        "P10",
+        "P23",
+        "P24"
+      ],
+      "original_url": "https://data2.collectionscanada.ca/e/e327/e008152788.jpg",
+      "local_image": "/workspace/scratch/c7aa575aff0a/work/primary-census/e008152788.jpg",
+      "page_image": "/workspace/scratch/c7aa575aff0a/work/primary-census/1881-Gobeil-page42.jpg",
+      "detail_image": "/workspace/scratch/c7aa575aff0a/work/primary-census/1881-Gobeil-household.jpg",
+      "locator": {
+        "province": "Quebec",
+        "district_number": "76",
+        "district_name": "Chicoutimi and Saguenay",
+        "subdistrict": "O — St. Alphonse",
+        "page": "42 (lower leaf of scan; upper leaf is page36)",
+        "lines": "13–25",
+        "dwelling": "127",
+        "family": "150",
+        "microfilm": "C-13208",
+        "reference": "RG31 — Statistics Canada",
+        "digital_image": "e008152788"
+      },
+      "transcription": [
+        {
+          "line": 13,
+          "name": "Gobeil Alexandre",
+          "sex": "M",
+          "age": "47",
+          "occupation": "cultivateur",
+          "marital_status": "M"
+        },
+        {
+          "line": 14,
+          "name": "[Gobeil] Mathilde",
+          "sex": "F",
+          "age": "43",
+          "marital_status": "M"
+        },
+        {
+          "line": 15,
+          "name": "[Gobeil] Johnny",
+          "sex": "M",
+          "age": "25?",
+          "occupation": "cultivateur"
+        },
+        {
+          "line": 16,
+          "name": "[Gobeil] Alexandre",
+          "sex": "M",
+          "age": "19"
+        },
+        {
+          "line": 17,
+          "name": "[Gobeil] Hyppolite",
+          "sex": "M",
+          "age": "17"
+        },
+        {
+          "line": 18,
+          "name": "[Gobeil] Emma",
+          "sex": "F",
+          "age": "13"
+        },
+        {
+          "line": 19,
+          "name": "[Gobeil] Ernest",
+          "sex": "M",
+          "age": "11"
+        },
+        {
+          "line": 20,
+          "name": "[Gobeil] Joseph",
+          "sex": "M",
+          "age": "9 (brace shared with Marie)"
+        },
+        {
+          "line": 21,
+          "name": "[Gobeil] Marie",
+          "sex": "F",
+          "age": "9 (brace shared with Joseph)"
+        },
+        {
+          "line": 22,
+          "name": "[Gobeil] Arthur",
+          "sex": "M",
+          "age": "6"
+        },
+        {
+          "line": 23,
+          "name": "[Gobeil] Alice",
+          "sex": "F",
+          "age": "5"
+        },
+        {
+          "line": 24,
+          "name": "[Gobeil] Louise",
+          "sex": "F",
+          "age": "3"
+        },
+        {
+          "line": 25,
+          "name": "[Gobeil] Eugene",
+          "sex": "M",
+          "age": "1"
+        }
+      ],
+      "reading": "In 1881 the St. Alphonse census records Alexandre Gobeil, 47, a married farmer, and Mathilde, 43, followed by eleven younger Gobeils, including Alice, age 5, at line 23. They share family 150, dwelling 127. This is consistent with the Bagotville Gobeil household independently named in the 1895 Adélard Maltais–Alice Gobeil marriage. The 1881 form does not state relationships to the head or Mathilde’s maiden surname; co-residence is corroboration rather than a substitute for that marriage record. The recorded adult ages should remain as recorded and do not establish exact birth dates.",
+      "proof_scope": [
+        "Alice, 5, co-resided in the Alexandre/Mathilde Gobeil family in St. Alphonse in 1881.",
+        "Alexandre was enumerated as a married cultivateur (farmer), 47; Mathilde was enumerated as married, 43.",
+        "This supports location and household continuity alongside the existing 1895 parish marriage."
+      ],
+      "limits": [
+        "The 1881 form has no explicit parent-child relationship column.",
+        "Mathilde’s maiden name is absent.",
+        "Do not replace the working 1832 birth date with about 1834 solely from age 47.",
+        "Johnny’s age is tentatively 25; it is not used for family reconstruction.",
+        "The scan combines nonconsecutive leaves 36 and 42; cite printed page 42 for the Gobeil household."
+      ],
+      "evidence_status": "Original census household reviewed; relationship interpreted with existing parish marriage",
+      "citation": "Library and Archives Canada, Census of Canada, 1881, Quebec, district 76, Chicoutimi and Saguenay, subdistrict O, St. Alphonse, p. 42, lines 13–25, dwelling 127, family 150; RG31, microfilm C-13208; digital image e008152788, lower leaf. Native image accessed 2 December 2026.",
+      "source_refs": [
+        "turn439984857view0",
+        "turn355510545search12"
+      ],
+      "rights_note": "Government census image, Library and Archives Canada. Retain archival credit and original image identifier.",
+      "image_sha256": {
+        "local_image": "5b3574ae5fdbe6953ae0677f0d088e788f61feb88fc42be256245cadd32a3f97",
+        "page_image": "fffaa10ad557b3f4167df5dc6809fd75506fd9f4657c0b75ee9410c3725a68a1",
+        "detail_image": "459d7e1b7b716b19533e1dc219db2a248a4559bb46ff7f3acf8f5c39a68e4190"
+      }
+    }
+  ],
+  "blocked_or_negative_routes": [
+    {
+      "route": "LAC Census Search at https://recherche-collection-search.bac-lac.gc.ca/eng/Census/Index",
+      "result": "HTTP403 from document fetch and inaccessible via web search open; native census images remain accessible."
+    },
+    {
+      "route": "1881 St.Alphonse O scan images e008152771–e008152791 andBagotvilleNe008152760–e008152769",
+      "result": "Alexandre/Mathilde/Alice located; Joseph/Luce Maltais not identified in this bounded visual search. Do not interpret as proof of absence."
+    },
+    {
+      "route": "e008152779, printedp19, family65",
+      "result": "Rejected same-name candidate: Adélard16 lives in a Perron household (Séraphin/Delphine), notJoseph/LuceMaltais."
+    }
+  ]
+}

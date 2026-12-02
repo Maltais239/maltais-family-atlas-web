@@ -26,7 +26,8 @@
         "S09",
         "S13",
         "S122",
-        "S125"
+        "S125",
+        "S263"
       ],
       "display_name": "Raymond St. Jacques dit Cheval",
       "name_variants": [
@@ -58,7 +59,14 @@
         "S09",
         "S13",
         "S14",
-        "S45"
+        "S45",
+        "S256",
+        "S257",
+        "S258",
+        "S259",
+        "S260",
+        "S261",
+        "S262"
       ]
     },
     {
@@ -126,7 +134,8 @@
         "S13",
         "S42",
         "S122",
-        "S125"
+        "S125",
+        "S263"
       ],
       "display_name": "Joseph St. Jacques dit Cheval",
       "name_variants": [
@@ -173,7 +182,15 @@
         "S02",
         "S11",
         "S14",
-        "S17"
+        "S17",
+        "S254",
+        "S255",
+        "S257",
+        "S258",
+        "S259",
+        "S260",
+        "S261",
+        "S262"
       ]
     },
     {
@@ -183,12 +200,14 @@
       "birth_display": "13 August 1881",
       "death_display": "5 November 1923, working",
       "aliases": "Marie Louise Lessard",
-      "notes": "Birth, baptism and parents checked in Saint-Joachim original.",
+      "notes": "Birth, baptism and parents checked in Saint-Joachim original. Photograph identification conflict: PAA A8397 is catalogued as Célestine Royer née Lessard. The Beaumont history reproduces the same portrait on printed p.470 as Marie-Louise Royer; Darren confirms the archival label is mistaken. The app follows the book/family identification and preserves the conflicting catalogue description.",
       "source_ids": [
         "S01",
         "S05",
         "S14",
-        "S18"
+        "S18",
+        "S256",
+        "S267"
       ]
     },
     {
@@ -215,14 +234,15 @@
       "birth_display": "30 October 1875, working",
       "death_display": "27 November 1961, cemetery-index lead",
       "aliases": "Alicia Gobeil",
-      "notes": "Original 1895 marriage names her parents. 1926 census, Wetaskiwin 54, subdistrict 50, page 6 — Adélard and Alice Maltais household: Very strong couple match: Adélard61 and Alice50 in Beaumont’s township match birth years1864/1875 and the Beaumont family. Their children Ernest, Irene, Laurent, Gerard, Raymond, Marcel also match independent index/book family leads. Thomas is not enumerated in this household; this page alone does not establish his parentage. Birthplace entries are overwritten; avoid exact province claims. Household continues on page7 with daughter Marcelle, age7.",
+      "notes": "Original 1895 marriage names her parents. 1926 census, Wetaskiwin 54, subdistrict 50, page 6 — Adélard and Alice Maltais household: Very strong couple match: Adélard61 and Alice50 in Beaumont’s township match birth years1864/1875 and the Beaumont family. Their children Ernest, Irene, Laurent, Gerard, Raymond, Marcel also match independent index/book family leads. Thomas is not enumerated in this household; this page alone does not establish his parentage. Birthplace entries are overwritten; avoid exact province claims. Household continues on page7 with daughter Marcelle, age7. 1881 census, St. Alphonse, p.42: Alexandre 47, Mathilde 43 and Alice 5 share family 150, dwelling 127. This corroborates the household named in the existing 1895 marriage; the census does not explicitly state relationships or Mathilde’s maiden name, and reported ages do not replace exact birth dates.",
       "source_ids": [
         "S01",
         "S03",
         "S04",
         "S30",
         "S31",
-        "S123"
+        "S123",
+        "S268"
       ]
     },
     {
@@ -370,7 +390,8 @@
         "S02",
         "S11",
         "S14",
-        "S17"
+        "S17",
+        "S255"
       ]
     },
     {
@@ -434,10 +455,11 @@
       "birth_display": "5 January 1832, community",
       "death_display": "9 January 1908, community",
       "aliases": "",
-      "notes": "Named as Alice’s father in 1895 marriage.",
+      "notes": "Named as Alice’s father in 1895 marriage. 1881 census, St. Alphonse, p.42: Alexandre 47, Mathilde 43 and Alice 5 share family 150, dwelling 127. This corroborates the household named in the existing 1895 marriage; the census does not explicitly state relationships or Mathilde’s maiden name, and reported ages do not replace exact birth dates.",
       "source_ids": [
         "S04",
-        "S31"
+        "S31",
+        "S268"
       ]
     },
     {
@@ -447,10 +469,11 @@
       "birth_display": "31 December 1837, community",
       "death_display": "29 December 1925, community",
       "aliases": "Marie-Mathilde Pépin dite Lachance",
-      "notes": "1895 original says Lachance. 1855 abstract supplies fuller surname.",
+      "notes": "1895 original says Lachance. 1855 abstract supplies fuller surname. 1881 census, St. Alphonse, p.42: Alexandre 47, Mathilde 43 and Alice 5 share family 150, dwelling 127. This corroborates the household named in the existing 1895 marriage; the census does not explicitly state relationships or Mathilde’s maiden name, and reported ages do not replace exact birth dates.",
       "source_ids": [
         "S04",
-        "S31"
+        "S31",
+        "S268"
       ]
     },
     {
@@ -7516,7 +7539,8 @@
       "aliases": "",
       "notes": "Brother of Alphonse Royer and Pierre Royer. The p. 474 narrative names his parents as Jean Royer and Zoé Brochu; linked to the existing Jean-Baptiste Royer and Zoé Brochu profiles by the spouse and children context. Married Élise Royer at Lambton in 1882. Their family came west in 1894. Distinct from his father Jean-Baptiste and older Royer ancestors of the same name.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S258"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7531,7 +7555,8 @@
       "aliases": "Elise Royer; Elizabeth Royer",
       "notes": "Wife of Jean Royer (1859), married at Lambton in 1882 according to the family account. Called Elizabeth in the p. 474 caption and Élise/Elise in the narrative. This profile preserves those source spellings without assigning an unverified parentage.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S258"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7546,7 +7571,10 @@
       "aliases": "",
       "notes": "Son of Jean and Élise Royer. The p. 468 account says born in Lambton; p. 475 says eldest son born in Bartlett, New Hampshire, after the 1882 marriage. Married Zélia Ouellette; the narrative gives 23 November 1915 but the p. 468 wedding caption says 1920. Their portrait has no date. Anna Marie was described as like a daughter, not a legal adoption.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S257",
+        "S258",
+        "S259"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7561,7 +7589,8 @@
       "aliases": "Zélia Ouellet; Zelia Ouellette",
       "notes": "Wife of Achille Royer. The book says they had no children, but Anna Marie was like a daughter and nieces and nephews loved visiting. Zélia’s brother Father Edouard Ouellette officiated at the wedding; narrative 1915 and photo-caption 1920 conflict.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S259"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7576,7 +7605,8 @@
       "aliases": "Adelard Royer",
       "notes": "Son of Jean and Élise Royer. His own account says 1890; his parents’ story says 1891. First married Alvina/Alida Fournier, then Marie-Anne Taillefer. The book also differs over the first wedding year 1918/1920; no exact year is resolved here.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S258"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7606,7 +7636,9 @@
       "aliases": "Andre Royer",
       "notes": "Son of Jean and Élise Royer. Married Lucille Bilodeau 25 November 1919. The book names nine children, describes hand-clearing his land and remembers his role on the Beaumont ball team.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S258",
+        "S260"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7621,7 +7653,8 @@
       "aliases": "",
       "notes": "Wife of André Royer, married 25 November 1919. The account names her father Georges Bilodeau. Their family portrait on p. 471 identifies both parents and nine children.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S260"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7636,7 +7669,10 @@
       "aliases": "Henri Royer; Joseph Honoré Royer",
       "notes": "Son of Jean and Élise Royer, usually called Henri. Married Colombe Gravel in 1912. The p. 476 English account gives 30 October but p. 474 gives 31 October; exact marriage day remains unresolved. The family account describes their original log house and 1936 replacement home.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S257",
+        "S258",
+        "S261"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7651,7 +7687,8 @@
       "aliases": "",
       "notes": "Wife of Henri Royer. The family account names her parents Ulric and Joséphine Gravel and says she came west with them in 1909. She and Henri married in 1912; the day differs 30/31 October within the book.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S261"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7666,7 +7703,10 @@
       "aliases": "",
       "notes": "Son of Jean and Élise Royer. Married Joséphine Beaudoin 25 October 1910. Their Beaumont home partly served as a grocery store before the family moved to Villeneuve in 1929. The narrative lists five children.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S257",
+        "S258",
+        "S261"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7681,7 +7721,8 @@
       "aliases": "Josephine Beaudoin; Joséphine Royer",
       "notes": "Wife of Omer Royer. The book says she arrived as a child from Rice Lake, Wisconsin with her aunt and uncle Mr. and Mrs. Charles Morneau, and describes her as their adopted daughter elsewhere. The specific legal status is not independently verified.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S261"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7696,7 +7737,9 @@
       "aliases": "",
       "notes": "Son of Jean and Élise Royer. Married Émilienne Villeneuve 17 October 1938 and farmed southeast of Beaumont. The book remembers his partnership with brother Wilfrid before his marriage.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S258",
+        "S262"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7726,7 +7769,8 @@
       "aliases": "",
       "notes": "Son of Jean and Élise Royer. Married Elizabeth Charbonneau in 1932. Her own account on pp. 482–483 says 21 November; p. 474 says 21 October. The 1932 photo caption does not resolve the month. He farmed with his brother Philippe and served as choir director.",
       "source_ids": [
-        "S01"
+        "S01",
+        "S258"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7836,6 +7880,22 @@
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
       "family_scope": "Wider family"
+    },
+    {
+      "id": "P513",
+      "name": "Pierre Royer",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Brother of Alphonse and Jean Royer. The Beaumont history, printed pp.469–470 and 474–476, names Pierre with their mother Zoé Brochu and father Jean Royer. PAA A8396 identifies the photographed man as Pierre Royer, a Beaumont pioneer. No birth date is assigned from the portrait.",
+      "source_ids": [
+        "S01",
+        "S255"
+      ],
+      "external_ids": [],
+      "family_scope": "Wider family",
+      "added_in": "primary-records-2026-12-02"
     }
   ],
   "relationships": [
@@ -14239,6 +14299,30 @@
       "evidence_status": "Local-history supported",
       "locator": "Beaumont history, printed pp.509, 511, 512.",
       "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R527",
+      "child_id": "P513",
+      "parent_id": "P17",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.469–470, 474–476.",
+      "caveat": "Family account supports sibling and parent context. The archive portrait establishes its catalogue identification, not parentage; original parish records are still needed."
+    },
+    {
+      "id": "R528",
+      "child_id": "P513",
+      "parent_id": "P18",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.469–470, 474–476.",
+      "caveat": "Family account supports sibling and parent context. The archive portrait establishes its catalogue identification, not parentage; original parish records are still needed."
     }
   ],
   "claims": [
@@ -17569,6 +17653,166 @@
       "local_files": "",
       "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
       "accessed": "2026-12-02"
+    },
+    {
+      "id": "S254",
+      "title": "PAA A8395 · Alphonse Royer, pioneer of Beaumont",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/alphonse-royer-beaumont-alberta",
+      "locator": "Provincial Archives of Alberta, PR1325, photograph A8395, accession PR1982.0317; [18-?]. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A8395.jpg",
+      "evaluation": "Photographic identity and date follow the archival description, with family context supplied separately by the Beaumont history. A portrait does not establish parentage or an exact birth date.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A8395."
+    },
+    {
+      "id": "S255",
+      "title": "PAA A8396 · Pierre Royer, pioneer of Beaumont",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/pierre-royer-beaumont-alberta",
+      "locator": "Provincial Archives of Alberta, PR1325, photograph A8396, accession PR1982.0317; [18-?]. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A8396.jpg",
+      "evaluation": "Photographic identity and date follow the archival description, with family context supplied separately by the Beaumont history. A portrait does not establish parentage or an exact birth date.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A8396."
+    },
+    {
+      "id": "S256",
+      "title": "PAA A8397 · Marie-Louise Lessard — conflicting archive label",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/celestine-royer-beaumont-alberta",
+      "locator": "Provincial Archives of Alberta, PR1325, photograph A8397, accession PR1982.0317; [18-?]. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A8397.jpg",
+      "evaluation": "Displayed as Marie-Louise Lessard following the Beaumont printed p.470 caption and Darren’s identification. PAA identifies the same portrait as Célestine Royer née Lessard. Both identifications are preserved; an archival clarification is still a research target. The photograph does not establish parentage or an exact birth date.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A8397."
+    },
+    {
+      "id": "S257",
+      "title": "PAA A8104 · Achille, Omer and Henri Royer with friends",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/royer-brothers-with-friends",
+      "locator": "Provincial Archives of Alberta, PR1307, photograph A8104, accession PR1982.0249; about 1912. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A8104.jpg",
+      "evaluation": "Photographic identity and date follow the archival description, with family context supplied separately by the Beaumont history. A portrait does not establish parentage or an exact birth date.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A8104."
+    },
+    {
+      "id": "S258",
+      "title": "PAA A8105 · Jean and Élise Royer’s family, about 1912",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/royer-family-beaumont-alberta",
+      "locator": "Provincial Archives of Alberta, PR1307, photograph A8105, accession PR1982.0232; about 1912. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A8105.jpg",
+      "evaluation": "Photographic identity and date follow the archival description, with family context supplied separately by the Beaumont history. A portrait does not establish parentage or an exact birth date. The item lists accession PR1982.0232; the fonds description lists PR1982.0249. Preserve both locators for an archivist to reconcile.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A8105."
+    },
+    {
+      "id": "S259",
+      "title": "PAA A8391 · Achille Royer’s wedding ceremony",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/achile-royer-wedding-beaumont-alberta",
+      "locator": "Provincial Archives of Alberta, PR1325, photograph A8391, accession PR1982.0317; before 1920. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A8391.jpg",
+      "evaluation": "Photographic identity and date follow the archival description, with family context supplied separately by the Beaumont history. A portrait does not establish parentage or an exact birth date.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A8391."
+    },
+    {
+      "id": "S260",
+      "title": "PAA A8712 · André and Lucille Royer’s family, about 1944",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/andre-royer-family-of-beaumont-alberta",
+      "locator": "Provincial Archives of Alberta, PR1325, photograph A8712, accession PR1982.0317; about 1944. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A8712.jpg",
+      "evaluation": "Photographic identity and date follow the archival description, with family context supplied separately by the Beaumont history. A portrait does not establish parentage or an exact birth date.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A8712."
+    },
+    {
+      "id": "S261",
+      "title": "PAA A6682 · Henri, Colombe, Omer and Joséphine Royer, 1915",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/royer-family-edmonton-alberta",
+      "locator": "Provincial Archives of Alberta, PR0968, photograph A6682, accession PR1981.0048; 1915. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A6682.jpg",
+      "evaluation": "Photographic identity and date follow the archival description, with family context supplied separately by the Beaumont history. A portrait does not establish parentage or an exact birth date.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A6682."
+    },
+    {
+      "id": "S262",
+      "title": "PAA A6729 · Philippe Royer on his farm, 1939",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/philippe-royer",
+      "locator": "Provincial Archives of Alberta, PR0968, photograph A6729, accession PR1981.0136; 1939. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A6729.jpg",
+      "evaluation": "Photographic identity and date follow the archival description, with family context supplied separately by the Beaumont history. A portrait does not establish parentage or an exact birth date.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A6729."
+    },
+    {
+      "id": "S263",
+      "title": "PAA A8702 · Joseph St. Jacques’s farm",
+      "type": "Original archival photograph · catalogue and access image reviewed",
+      "url": "https://searchprovincialarchives.alberta.ca/joseph-st-jacques-farm-beaumont-alberta",
+      "locator": "Provincial Archives of Alberta, PR1325, photograph A8702, accession PR1982.0317; after 1920. Catalogue reviewed 2 December 2026.",
+      "local_files": "dist/assets/PAA-A8702.jpg",
+      "evaluation": "Photographic identity and date follow the archival description, with family context supplied separately by the Beaumont history. A portrait does not establish parentage or an exact birth date.",
+      "accessed": "2026-12-02",
+      "rights": "PAA item catalogue: Copyright Status: Expired. Credit Provincial Archives of Alberta, A8702."
+    },
+    {
+      "id": "S264",
+      "title": "Jeannine Goudreau fonds",
+      "type": "Archival catalogue · research lead",
+      "url": "https://searchprovincialarchives.alberta.ca/jeannine-goudreau-fonds",
+      "locator": "Provincial Archives of Alberta, PR3378; 1883–2008. Includes 966 photographs, 17 negatives, three crayon portraits and family-history research.",
+      "local_files": "",
+      "evaluation": "Catalogue description reviewed; individual unscanned photographs and genealogies have not been examined. Access conditions: none. Use conditions: permission for use required, subject to Copyright Act.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S265",
+      "title": "Généalogie de la Famille Royer Genealogy · Tome I",
+      "type": "Archival catalogue · research lead",
+      "url": "https://searchprovincialarchives.alberta.ca/genealogie-de-la-famille-royer-genealogy-tome-i",
+      "locator": "Provincial Archives of Alberta, PR2010.0066/54; 1990; Box 2; Jeannine Goudreau fonds.",
+      "local_files": "",
+      "evaluation": "Undigitized book located in the catalogue; contents not reviewed. It is a future research target, not independent proof of the tree.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S266",
+      "title": "Généalogie de la Famille Royer Genealogy · Tome II",
+      "type": "Archival catalogue · research lead",
+      "url": "https://searchprovincialarchives.alberta.ca/genealogie-de-la-famille-royer-genealogy-tome-ii",
+      "locator": "Provincial Archives of Alberta, PR2010.0066/55; 1990; Box 2; Jeannine Goudreau fonds.",
+      "local_files": "",
+      "evaluation": "Undigitized book located in the catalogue; contents not reviewed. It is a future research target, not independent proof of the tree.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S267",
+      "title": "Darren Maltais · A8397 portrait identification",
+      "type": "Family information · conflicting photograph identification",
+      "url": "",
+      "locator": "Family identification supplied in this conversation, 2 December 2026, specifically identifying PAA A8397 as the mislabeled portrait.",
+      "local_files": "",
+      "evaluation": "Darren identifies the portrait as Marie-Louise Lessard. The same portrait is reproduced under Marie-Louise Royer on printed p.470 of the Beaumont history. PAA labels it Célestine Royer née Lessard; the discrepancy is retained for archival clarification.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S268",
+      "title": "1881 census · Alexandre, Mathilde and Alice Gobeil",
+      "type": "Original census · household image reviewed",
+      "url": "https://data2.collectionscanada.ca/e/e327/e008152788.jpg",
+      "locator": "Library and Archives Canada, Census of Canada, 1881, Quebec, district 76, Chicoutimi and Saguenay, subdistrict O, St. Alphonse, p. 42, lines 13–25, dwelling 127, family 150; RG31, microfilm C-13208; digital image e008152788, lower leaf. Native image accessed 2 December 2026.",
+      "local_files": "dist/assets/e008152788.jpg; dist/assets/1881-Gobeil-page42.jpg; dist/assets/1881-Gobeil-household.jpg",
+      "evaluation": "In 1881 the St. Alphonse census records Alexandre Gobeil, 47, a married farmer, and Mathilde, 43, followed by eleven younger Gobeils, including Alice, age 5, at line 23. They share family 150, dwelling 127. This is consistent with the Bagotville Gobeil household independently named in the 1895 Adélard Maltais–Alice Gobeil marriage. The 1881 form does not state relationships to the head or Mathilde’s maiden surname; co-residence is corroboration rather than a substitute for that marriage record. The recorded adult ages should remain as recorded and do not establish exact birth dates. The native image pairs nonconsecutive printed leaves 36 and 42; this household is on page 42.",
+      "accessed": "2026-12-02"
     }
   ],
   "research_queue": [
@@ -18012,6 +18256,20 @@
     {
       "person_id": "P357",
       "task": "Retrieve Barthélémy 1705 baptism and 1727 marriage, then Barthélémy 1668 baptism/1697 marriage; references in NosOrigines remain finding leads until reviewed."
+    },
+    {
+      "id": "Q-PAA-Royer",
+      "priority": "High",
+      "person_ids": [
+        "P07",
+        "P08",
+        "P513",
+        "P491"
+      ],
+      "record": "Royer archival photographs and family genealogies",
+      "target": "PAA PR3378; PR2010.0066/54–55, Box 2; photographs A8395–A8397.",
+      "current_status": "Ten online photograph reference copies saved. A8397 identification disputed. Two-volume 1990 genealogy located but not digitized or read.",
+      "purpose": "Clarify A8397 identity with the archivist; consult Royer genealogy and request larger scans using exact references. No archival correction request has been sent."
     }
   ],
   "patrilineal_lines": [

@@ -4,10 +4,10 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 2 December 2026
 
-- 512 people, 526 parent relationships and 253 cited sources.
+- 513 people, 528 parent relationships and 268 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
-- 34 preserved album photographs, including 20 new cousin / wider-family photographs with explicit connections.
-- 64 document images, including 29 original-record images (some are details or reproductions, not independent records).
+- 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
+- 67 document images, including 32 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -25,3 +25,11 @@ Research audits for this pass are in `research-log/2026-12-02-family-lines/`. Th
 ## Deeper fan — 2 December 2026
 
 The fan supports 2–12 ancestor rings, starts at eight on desktop and keeps the visitor’s chosen count. “Show all 12” reveals every currently researched ancestral depth. Twelve ancestor rings plus Darren in the centre represent thirteen generations. Outer rings are intentionally small; wheel and pinch zoom keep the selected area in place, up to 64×. Adjacent unresearched positions merge visually in the deep view to keep interaction responsive; each known chart position remains separately selectable. The pedigree retains its own generation count (up to eight).
+
+## Provincial Archives and original records — 2 December 2026
+
+Ten PAA online photograph reference copies retain exact catalogue references, provenance and the item-level expired-copyright descriptions. A8397 is displayed as Marie-Louise Lessard following the caption on Beaumont printed p.470 and Darren’s identification. The PAA title “Celestine Royer” and née Lessard description remain explicitly visible, with a comparison to the book and a research target for archival clarification. No correction has been submitted to PAA. Native online reference copies are small; do not describe them as archival master scans.
+
+One new independent census record adds Alice Gobeil, age five, in Alexandre and Mathilde’s 1881 St. Alphonse household. The native scan, full relevant leaf and household detail are three views of that one record. It corroborates the existing 1895 marriage, without changing birth dates or promoting census co-residence into explicit parentage.
+
+The Jeannine Goudreau fonds (PR3378), including the two 1990 Royer genealogies PR2010.0066/54–55, is recorded as an undigitized research lead. Precise parish-record targets and access failures are in `research-log/2026-12-02-primary-records/`; no blocked image was treated as reviewed evidence.

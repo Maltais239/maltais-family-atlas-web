@@ -1198,5 +1198,280 @@
     "height": 668,
     "sha256": "caf0e096ed7604688424c4f1f50054429a42776e053f426150d832299ecb4ebb",
     "crop_review": "Visually reviewed against complete printed page and caption."
+  },
+  {
+    "id": "PAA-A8395",
+    "title": "Alphonse Royer, pioneer of Beaumont",
+    "branch": "Royer",
+    "person_ids": [
+      "P07"
+    ],
+    "related_existing_person_ids": [],
+    "caption_note": "Portrait of Alphonse Royer, pioneer of Beaumont. The archive supplies an uncertain nineteenth-century date, not a birth date.",
+    "caption_transcription": "",
+    "source_id": "S254",
+    "file": "PAA-A8395.jpg",
+    "scope": "Ancestors",
+    "kind": "People & families",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A8395",
+    "source_group": "PAA",
+    "source_locator": "PAA A8395 · [18-?]",
+    "source_date": "[18-?]",
+    "citation": "Provincial Archives of Alberta, PR1325, photograph A8395, accession PR1982.0317; [18-?]. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A8395. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": null
+  },
+  {
+    "id": "PAA-A8396",
+    "title": "Pierre Royer, pioneer of Beaumont",
+    "branch": "Royer",
+    "person_ids": [
+      "P513"
+    ],
+    "related_existing_person_ids": [
+      "P07",
+      "P18"
+    ],
+    "caption_note": "The archive identifies Pierre Royer as a Beaumont pioneer. The Beaumont history names Pierre as Alphonse and Jean’s brother, who travelled west with their mother Zoé.",
+    "caption_transcription": "",
+    "source_id": "S255",
+    "file": "PAA-A8396.jpg",
+    "scope": "Wider family",
+    "kind": "People & families",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A8396",
+    "source_group": "PAA",
+    "source_locator": "PAA A8396 · [18-?]",
+    "source_date": "[18-?]",
+    "citation": "Provincial Archives of Alberta, PR1325, photograph A8396, accession PR1982.0317; [18-?]. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A8396. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": null
+  },
+  {
+    "id": "PAA-A8397",
+    "title": "Marie-Louise Lessard — conflicting archive label",
+    "branch": "Royer",
+    "person_ids": [
+      "P08"
+    ],
+    "related_existing_person_ids": [
+      "P02"
+    ],
+    "caption_note": "The same portrait is reproduced in the Beaumont history, printed p.470, under “Marie-Louise Royer.” Darren identifies the archive label as mistaken. PAA catalogues A8397 as “Celestine Royer, Beaumont, Alberta” and describes her as née Lessard. Displayed here as Marie-Louise Lessard following the book caption and family identification; the archival identification remains disputed.",
+    "caption_transcription": "Catalogue title: Celestine Royer, Beaumont, Alberta. General note: Portrait of Celestine Royer (née Lessard), pioneer of Beaumont, Alberta. Conflicting book caption: Marie-Louise Royer.",
+    "source_id": "S256",
+    "file": "PAA-A8397.jpg",
+    "scope": "Ancestors",
+    "kind": "People & families",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A8397",
+    "source_group": "PAA",
+    "source_locator": "PAA A8397 · [18-?]",
+    "source_date": "[18-?]",
+    "citation": "Provincial Archives of Alberta, PR1325, photograph A8397, accession PR1982.0317; [18-?]. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A8397. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": "book-474.jpg",
+    "identity_status": "Conflicting identification",
+    "identity_note": "Family and Beaumont book: Marie-Louise Lessard. PAA catalogue: Célestine Royer, née Lessard.",
+    "comparison_file": "beaumont-470-08.jpg",
+    "comparison_title": "Compare the Beaumont captioned portraits",
+    "comparison_source": "S01",
+    "comparison_caption": "Beaumont history · printed p.470 · PDF p.474"
+  },
+  {
+    "id": "PAA-A8104",
+    "title": "Achille, Omer and Henri Royer with friends",
+    "branch": "Royer",
+    "person_ids": [
+      "P493",
+      "P501",
+      "P499"
+    ],
+    "related_existing_person_ids": [
+      "P07",
+      "P02"
+    ],
+    "caption_note": "The archive identifies Achille, Omer and Henri in the back row and leaves the two seated friends unidentified. Their names have not been guessed.",
+    "caption_transcription": "Portrait of Achille, Omer and Henri Royer (back row) with two unidentified friends (sitting)",
+    "source_id": "S257",
+    "file": "PAA-A8104.jpg",
+    "scope": "Wider family",
+    "kind": "People & families",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A8104",
+    "source_group": "PAA",
+    "source_locator": "PAA A8104 · about 1912",
+    "source_date": "about 1912",
+    "citation": "Provincial Archives of Alberta, PR1307, photograph A8104, accession PR1982.0249; about 1912. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A8104. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": null
+  },
+  {
+    "id": "PAA-A8105",
+    "title": "Jean and Élise Royer’s family, about 1912",
+    "branch": "Royer",
+    "person_ids": [
+      "P497",
+      "P493",
+      "P505",
+      "P499",
+      "P495",
+      "P501",
+      "P491",
+      "P503",
+      "P492"
+    ],
+    "related_existing_person_ids": [
+      "P07",
+      "P02"
+    ],
+    "caption_note": "An archival copy of the family group also reproduced on Beaumont printed p.474. The catalogue names the people in the back and front rows. “John” corresponds to Jean and “Elizabeth” to Élise in the book; the source’s name variants are preserved.",
+    "caption_transcription": "Portrait of the Royer family. Back: André, Achille, Wilfred, Amanda, Henri, Adélard. Front: Josephine, baby Raoul, John, Philippe, Elizabeth, Omer",
+    "source_id": "S258",
+    "file": "PAA-A8105.jpg",
+    "scope": "Wider family",
+    "kind": "People & families",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A8105",
+    "source_group": "PAA",
+    "source_locator": "PAA A8105 · about 1912",
+    "source_date": "about 1912",
+    "citation": "Provincial Archives of Alberta, PR1307, photograph A8105, accession PR1982.0232; about 1912. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A8105. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": null
+  },
+  {
+    "id": "PAA-A8391",
+    "title": "Achille Royer’s wedding ceremony",
+    "branch": "Royer",
+    "person_ids": [
+      "P493",
+      "P494"
+    ],
+    "related_existing_person_ids": [
+      "P07",
+      "P02"
+    ],
+    "caption_note": "The archive identifies Achille’s wedding and Father Ouellet officiating. The family history names Zélia Ouellette as the bride. The catalogue’s “before 1920” date is retained; the book’s 1915 narrative and 1920 caption conflict.",
+    "caption_transcription": "",
+    "source_id": "S259",
+    "file": "PAA-A8391.jpg",
+    "scope": "Wider family",
+    "kind": "People & families",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A8391",
+    "source_group": "PAA",
+    "source_locator": "PAA A8391 · before 1920",
+    "source_date": "before 1920",
+    "citation": "Provincial Archives of Alberta, PR1325, photograph A8391, accession PR1982.0317; before 1920. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A8391. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": null
+  },
+  {
+    "id": "PAA-A8712",
+    "title": "André and Lucille Royer’s family, about 1944",
+    "branch": "Royer",
+    "person_ids": [
+      "P497",
+      "P498"
+    ],
+    "related_existing_person_ids": [
+      "P07",
+      "P02"
+    ],
+    "caption_note": "The archive identifies the top row as Denise, Estelle, Robert, Daniel, Evelyn and Lorraine; seated are Vivian, André, Victor, Lucille and Aurele. An archival copy of the group reproduced in the family history.",
+    "caption_transcription": "",
+    "source_id": "S260",
+    "file": "PAA-A8712.jpg",
+    "scope": "Wider family",
+    "kind": "People & families",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A8712",
+    "source_group": "PAA",
+    "source_locator": "PAA A8712 · about 1944",
+    "source_date": "about 1944",
+    "citation": "Provincial Archives of Alberta, PR1325, photograph A8712, accession PR1982.0317; about 1944. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A8712. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": null
+  },
+  {
+    "id": "PAA-A6682",
+    "title": "Henri, Colombe, Omer and Joséphine Royer, 1915",
+    "branch": "Royer",
+    "person_ids": [
+      "P499",
+      "P500",
+      "P501",
+      "P502"
+    ],
+    "related_existing_person_ids": [
+      "P07",
+      "P02"
+    ],
+    "caption_note": "The archive names Henri Royer, Colombe née Gravel, Omer Royer and Josephine née Beaudoin, and credits the photographer Claassen. The four-person studio portrait is distinct from the larger household photographs.",
+    "caption_transcription": "",
+    "source_id": "S261",
+    "file": "PAA-A6682.jpg",
+    "scope": "Wider family",
+    "kind": "People & families",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A6682",
+    "source_group": "PAA",
+    "source_locator": "PAA A6682 · 1915",
+    "source_date": "1915",
+    "citation": "Provincial Archives of Alberta, PR0968, photograph A6682, accession PR1981.0048; 1915. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A6682. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": null
+  },
+  {
+    "id": "PAA-A6729",
+    "title": "Philippe Royer on his farm, 1939",
+    "branch": "Royer",
+    "person_ids": [
+      "P503"
+    ],
+    "related_existing_person_ids": [
+      "P07",
+      "P02"
+    ],
+    "caption_note": "Philippe Royer on his farm near Beaumont. The archive specifically notes the barrel used for making soap.",
+    "caption_transcription": "",
+    "source_id": "S262",
+    "file": "PAA-A6729.jpg",
+    "scope": "Wider family",
+    "kind": "People & families",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A6729",
+    "source_group": "PAA",
+    "source_locator": "PAA A6729 · 1939",
+    "source_date": "1939",
+    "citation": "Provincial Archives of Alberta, PR0968, photograph A6729, accession PR1981.0136; 1939. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A6729. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": null
+  },
+  {
+    "id": "PAA-A8702",
+    "title": "Joseph St. Jacques’s farm",
+    "branch": "St. Jacques",
+    "person_ids": [],
+    "related_existing_person_ids": [
+      "P05",
+      "P01"
+    ],
+    "caption_note": "The archive identifies Joseph St. Jacques’s farm and describes the house, barn and outbuildings. This is a photograph of the family property; it does not identify people pictured.",
+    "caption_transcription": "",
+    "source_id": "S263",
+    "file": "PAA-A8702.jpg",
+    "scope": "Ancestors",
+    "kind": "Homes & farms",
+    "archive_label": "Provincial Archives of Alberta",
+    "archive_reference": "A8702",
+    "source_group": "PAA",
+    "source_locator": "PAA A8702 · after 1920",
+    "source_date": "after 1920",
+    "citation": "Provincial Archives of Alberta, PR1325, photograph A8702, accession PR1982.0317; after 1920. Catalogue reviewed 2 December 2026.",
+    "rights": "Provincial Archives of Alberta, A8702. Item catalogue records copyright status as expired. Preserved online reference image; a larger scan may be requested from the archive.",
+    "full_page": null
   }
 ]
