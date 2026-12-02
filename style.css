@@ -46,3 +46,6 @@ body:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opac
 
 .album-connected-label{font-size:.8125rem;color:#7c6848;margin:16px 0 5px}
 .patriline-photo{height:230px;padding:8px 8px 46px;background:#ded4c1}.patriline-photo img{object-fit:contain;object-position:center;filter:sepia(.08)}
+
+/* Deep fan: preserve thin borders while the names are enlarged. */
+.segment-shape{vector-effect:non-scaling-stroke}.deep-fan .segment-shape{stroke-width:.5}.deep-fan .selected-shape{stroke-width:1.5}.generation-summary{flex-wrap:wrap;gap:8px 16px}.generation-actions{display:flex;flex-wrap:wrap;gap:8px 16px}.generation-actions:empty{display:none}

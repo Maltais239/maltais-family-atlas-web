@@ -157,7 +157,18 @@
     } catch { return {}; }
   };
   const compactStart=window.matchMedia('(max-width:650px)').matches;
-  const state = {page:'generations',view:'fan',root:'ROOT',selected:'P03',generations:compactStart?2:4,detail:'records',zoom:1,panX:0,panY:0,history:[],place:'beaumont',sourceQuery:'',sourceFilter:'all',sourceFocus:null,documentQuery:'',documentType:'all',documentBranch:'all',albumQuery:'',albumBranch:'all',albumKind:'all',albumScope:'all',notes:storedNotes()};
+  const MAX_GENERATIONS=12, MAX_ZOOM=64;
+  function initialGenerations(){
+    try{
+      const requested=Number(new URLSearchParams(window.location.search).get('generations'));
+      if(Number.isInteger(requested)&&requested>=2&&requested<=MAX_GENERATIONS)return requested;
+      const saved=Number(localStorage.getItem('maltais-atlas-fan-generations'));
+      if(Number.isInteger(saved)&&saved>=2&&saved<=MAX_GENERATIONS)return saved;
+    }catch{}
+    return compactStart?2:8;
+  }
+  const startingGenerations=initialGenerations();
+  const state = {page:'generations',view:'fan',root:'ROOT',selected:'P03',generations:startingGenerations,fanGenerations:startingGenerations,pedigreeGenerations:Math.min(startingGenerations,8),detail:'records',zoom:1,panX:0,panY:0,history:[],place:'beaumont',sourceQuery:'',sourceFilter:'all',sourceFocus:null,documentQuery:'',documentType:'all',documentBranch:'all',albumQuery:'',albumBranch:'all',albumKind:'all',albumScope:'all',notes:storedNotes()};
   let visibleSlots = [];
   let toastTimer;
   let lastImageFocus;
@@ -247,6 +258,9 @@
     $('#root-line').hidden=!family || state.view==='patrilines';
     $('#family-footer').hidden=!family || state.view==='patrilines';
     $('.generation-control').hidden=['timeline','patrilines'].includes(state.view);
+    const generationLimit=state.view==='pedigree'?8:MAX_GENERATIONS;
+    $('#generation-count').innerHTML=Array.from({length:generationLimit-1},(_,i)=>`<option value="${i+2}">${i+2}</option>`).join('');
+    $('#generation-count').value=String(state.generations);
     $('#root-name').textContent=state.root==='ROOT' ? 'All four branches' : people.get(state.root).name;
     $('#root-back').hidden=!state.history.length;
     $$('.view-switch button').forEach(button=>{
@@ -297,17 +311,27 @@
     const svg=$('#fan-svg');
     const group=svgElement('g',{id:'fan-transform'});
     svg.appendChild(group);
+    svg.classList.toggle('deep-fan',state.generations>8);
     const radii=[77];
-    const widths=state.generations===2?[150,313]:state.generations===3?[105,158,200]:state.generations===4?[86,126,128,123]:state.generations===5?[65,89,104,104,101]:state.generations===6?[78,92,80,74,72,67]:state.generations===7?[72,94,75,65,57,52,48]:[72,94,65,56,51,46,42,37];
+    const deepWeights=[72,94,65,56,51,46,42,37,34,31,28,25].slice(0,state.generations);
+    const deepTotal=deepWeights.reduce((total,width)=>total+width,0);
+    const widths=state.generations===2?[150,313]:state.generations===3?[105,158,200]:state.generations===4?[86,126,128,123]:state.generations===5?[65,89,104,104,101]:state.generations===6?[78,92,80,74,72,67]:state.generations===7?[72,94,75,65,57,52,48]:state.generations===8?[72,94,65,56,51,46,42,37]:deepWeights.map(width=>width*463/deepTotal);
     widths.forEach(width=>radii.push(radii.at(-1)+width));
+    // Join adjacent unknown positions in the deep view; every known position stays separate.
+    const fanSlots=[];
     visibleSlots.filter(slot=>slot.depth>0).forEach(slot=>{
+      const last=fanSlots.at(-1);
+      if(state.generations>8&&!slot.id&&last&&!last.id&&last.depth===slot.depth&&(last.endIndex??last.index)+1===slot.index){last.endIndex=slot.index;return;}
+      fanSlots.push({...slot});
+    });
+    fanSlots.forEach(slot=>{
       const person=people.get(slot.id);
       const count=2**slot.depth;
-      const start=180*slot.index/count,end=180*(slot.index+1)/count;
+      const start=180*slot.index/count,end=180*((slot.endIndex??slot.index)+1)/count;
       const angle=(start+end)/2;
       const inner=radii[slot.depth-1],outer=radii[slot.depth];
       const selected=slot.id===state.selected;
-      const node=svgElement('g',{'class':person?'person-segment':'unknown-segment','data-person':slot.id || '',tabindex:person?0:-1,role:person?'button':'img','aria-label':person?`${person.name}. ${person.birth_display || ''}. ${slot.link?.evidence_status || ''}`:'Parent awaiting research'});
+      const node=svgElement('g',{'class':person?'person-segment':'unknown-segment','data-person':slot.id || '',tabindex:person?0:-1,role:person?'button':'img','aria-label':person?`${person.name}. ${person.birth_display || ''}. ${slot.link?.evidence_status || ''}`:`${(slot.endIndex??slot.index)-slot.index+1} ancestor positions awaiting research`});
       const shape=svgElement('path',{d:wedge(inner,outer,start,end),'class':`segment-shape${isWorking(slot.link)?' working-shape':''}${selected?' selected-shape':''}`,fill:person?branch(person).fill:'#eeece3','fill-opacity':slot.depth===1?.72:slot.depth===2?.78:.63});
       if (selected) shape.setAttribute('fill-opacity','1');
       node.appendChild(shape);
@@ -333,7 +357,8 @@
         }
         if(slot.depth>=5)lines=[displayName];
         const longest=Math.max(...lines.map(line=>line.length));
-        const arcSpace=Math.max(3,(inner+outer)/2*(end-start)*Math.PI/180-5);
+        const arcLength=(inner+outer)/2*(end-start)*Math.PI/180;
+        const arcSpace=Math.max(.1,arcLength-Math.min(5,arcLength*.16));
         const fitFont=radial?Math.min(fontSize,(outer-inner-14)/Math.max(1,longest*.59),arcSpace/(lines.length*1.13+.3)):fontSize;
         const rotation=radial?(angle<=90?angle:angle-180):0;
         const text=svgElement('text',{x:0,y:0,'text-anchor':'middle','class':`segment-label${selected?' selected-label':''}${!person?' unknown-label':''}`,'font-size':fitFont,transform:`translate(${pos[0]},${pos[1]}) rotate(${rotation})`});
@@ -352,8 +377,9 @@
     bindChartNodes(svg);
     const known=visibleSlots.filter(slot=>slot.depth>0&&slot.id).length;
     const working=visibleSlots.filter(slot=>slot.depth>0&&slot.id&&isWorking(slot.link)).length;
-    $('#generation-summary').innerHTML=`<span><strong>${state.generations} of 8 generations</strong> · ${known} named positions · ${working} provisional links</span>${state.generations<8?'<button id="show-more-generations">'+([4,6].includes(state.generations)?'Show two more generations':'Show all eight')+'</button>':''}`;
-    $('#show-more-generations')?.addEventListener('click',()=>{state.generations=state.generations===4?6:8;$('#generation-count').value=String(state.generations);state.zoom=1;state.panX=0;state.panY=0;renderChart();});
+    $('#generation-summary').innerHTML=`<span><strong>${state.generations} ancestor generations</strong>${state.root==='ROOT'?` · ${state.generations+1} including you`:''} · ${known} named positions · ${working} provisional links</span><span class="generation-actions">${state.generations<MAX_GENERATIONS?'<button id="show-more-generations">Show two more generations</button>':''}${state.generations<MAX_GENERATIONS-1?'<button id="show-all-generations">Show all 12</button>':''}</span>`;
+    $('#show-more-generations')?.addEventListener('click',()=>setGenerations(state.generations+2));
+    $('#show-all-generations')?.addEventListener('click',()=>setGenerations(MAX_GENERATIONS));
     applyTransform();
     bindPanZoom(svg);
     $('#zoom-in').onclick=()=>zoomBy(1.25);
@@ -363,7 +389,7 @@
       try {if(document.fullscreenElement)await document.exitFullscreen();else await $('.chart-viewer').requestFullscreen();}
       catch {toast('Use the zoom controls to enlarge the chart.');}
     };
-    $('#chart-hint').textContent=state.generations>4?'Outer names are abbreviated. Zoom or select a person for the full name. Dashed edges mark provisional links.':'Select a name to open its records. Dashed edges mark working parent links.';
+    $('#chart-hint').textContent=state.generations>8?'The outer rings are tiny: point there and zoom, or drag to explore. Select a segment for its full name and records. Pale gaps are ancestors still to research.':state.generations>4?'Outer names are abbreviated. Zoom or select a person for the full name. Dashed edges mark provisional links.':'Select a name to open its records. Dashed edges mark working parent links.';
   }
   let suppressClick=false;
   function bindChartNodes(svg) {
@@ -380,9 +406,12 @@
     if(group)group.setAttribute('transform',`translate(${state.panX},${state.panY}) translate(560,580) scale(${state.zoom}) translate(-560,-580)`);
     if($('#zoom-level'))$('#zoom-level').textContent=`${Math.round(state.zoom*100)}%`;
   }
-  function zoomBy(factor) {
+  function zoomBy(factor,anchor={x:560,y:345}) {
     const prior=state.zoom;
-    state.zoom=Math.max(.7,Math.min(8,state.zoom*factor));
+    state.zoom=Math.max(.7,Math.min(MAX_ZOOM,state.zoom*factor));
+    const ratio=state.zoom/prior;
+    state.panX=anchor.x-560-(anchor.x-560-state.panX)*ratio;
+    state.panY=anchor.y-580-(anchor.y-580-state.panY)*ratio;
     if((prior<1.5&&state.zoom>=1.5)||(prior>=1.5&&state.zoom<1.5))renderChart();else applyTransform();
   }
   function bindPanZoom(svg) {
@@ -412,15 +441,18 @@
         suppressClick=true;
         const distance=Math.hypot(values[0].x-values[1].x,values[0].y-values[1].y);
         const oldDistance=Math.hypot(initial.points[0].x-initial.points[1].x,initial.points[0].y-initial.points[1].y);
-        state.zoom=Math.max(.7,Math.min(8,initial.zoom*distance/Math.max(1,oldDistance)));
-        state.panX=initial.panX+(values[0].x+values[1].x-initial.points[0].x-initial.points[1].x)/2;
-        state.panY=initial.panY+(values[0].y+values[1].y-initial.points[0].y-initial.points[1].y)/2;
+        state.zoom=Math.max(.7,Math.min(MAX_ZOOM,initial.zoom*distance/Math.max(1,oldDistance)));
+        const ratio=state.zoom/initial.zoom;
+        const oldMid={x:(initial.points[0].x+initial.points[1].x)/2,y:(initial.points[0].y+initial.points[1].y)/2};
+        const newMid={x:(values[0].x+values[1].x)/2,y:(values[0].y+values[1].y)/2};
+        state.panX=newMid.x-560-(oldMid.x-560-initial.panX)*ratio;
+        state.panY=newMid.y-580-(oldMid.y-580-initial.panY)*ratio;
       }
       applyTransform();
     });
     function end(event){pointers.delete(event.pointerId);svg.classList.remove('dragging');if(pointers.size)begin();else initial=null;setTimeout(()=>{suppressClick=false;},0);}
     svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
-    svg.addEventListener('wheel',event=>{event.preventDefault();zoomBy(event.deltaY<0?1.08:1/1.08);},{passive:false});
+    svg.addEventListener('wheel',event=>{event.preventDefault();zoomBy(event.deltaY<0?1.08:1/1.08,position(event));},{passive:false});
   }
 
   function renderPatrilines() {
@@ -435,7 +467,7 @@
     });
     $('#content-view').innerHTML=`<div class="patriline-intro"><p class="page-intro">Follow the Maltais, Gobeil, St. Jacques, Royer and Lavigne father-to-father lines, from Beaumont to the oldest person supported by the research. Select a name to see its story, documents and evidence.</p><p class="small-note">These are family-name lines. A source can document an early ancestor while the generations connecting us to that ancestor still need verification. Dashed joins mark provisional parent links.</p></div><div class="patriline-grid">${lines.map(({root,chain,note})=>`<article class="patriline-card"><div class="patriline-photo"><img src="${asset(PHOTOS[root.id].file)}" alt="${escape(PHOTOS[root.id].caption)}"><span class="patriline-family">${escape(root.id==='P10'?'Gobeil':familyName(root.branch))}</span></div><div class="patriline-heading"><h2>${escape(root.name.split(' ')[0])}’s paternal line</h2><p>${chain.length} named people · ${chain.length-1} father links</p></div><ol class="patriline-chain">${chain.map(({person,link},i)=>`<li class="${i>0&&isWorking(chain[i-1].link)?'working-join':''} ${person.added_in==='patrilineal-2026-12-02'?'new-line-person':''}"><button data-line-person="${person.id}" class="${state.selected===person.id?'selected':''}" aria-pressed="${state.selected===person.id}"><strong>${escape(person.name)}</strong>${lifeYears(person)?`<span>${escape(lifeYears(person))}</span>`:''}${person.added_in==='patrilineal-2026-12-02'?'<small>Newly added</small>':''}</button></li>`).join('')}</ol><div class="patriline-end"><p>${escape(note?.stop_note || 'The line stops where the reviewed sources stop. Earlier parentage remains open research.')}</p><button class="outline-button" data-line-fan="${root.id}">Explore this branch in the fan chart</button></div></article>`).join('')}</div>`;
     $$('[data-line-person]').forEach(button=>button.onclick=()=>{state.detail='story';selectPerson(button.dataset.linePerson);});
-    $$('[data-line-fan]').forEach(button=>button.onclick=()=>{state.view='fan';chooseRoot(button.dataset.lineFan);});
+    $$('[data-line-fan]').forEach(button=>button.onclick=()=>{state.view='fan';state.generations=state.fanGenerations;chooseRoot(button.dataset.lineFan);});
     linkPlaces($('#content-view'));
   }
 
@@ -501,7 +533,7 @@
     $('.panel-close',panel).onclick=()=>panel.classList.remove('open');
     if(photo)$('[data-photo-person]',panel).onclick=()=>showImage(photo.file,person.name,photo.caption,'S01');
     $('#explore-person').onclick=()=>{
-      state.page='generations';if(state.view==='patrilines')state.view='fan';chooseRoot(person.id);
+      state.page='generations';if(state.view==='patrilines'){state.view='fan';state.generations=state.fanGenerations;}chooseRoot(person.id);
       panel.classList.remove('open');
       $('#main').focus({preventScroll:true});
     };
@@ -756,8 +788,23 @@
   });
   document.addEventListener('click',event=>{if(!event.target.closest('.search-wrap')){$('#search-results').hidden=true;$('#person-search').setAttribute('aria-expanded','false');}});
   $$('.nav-button').forEach(button=>button.onclick=()=>setPage(button.dataset.page));
-  $$('.view-switch button').forEach(button=>button.onclick=()=>{state.view=button.dataset.view;renderMain();});
-  $('#generation-count').onchange=event=>{state.generations=Number(event.target.value);state.zoom=1;state.panX=0;state.panY=0;renderChart();};
+  function setGenerations(value){
+    const limit=state.view==='pedigree'?8:MAX_GENERATIONS;
+    state.generations=Math.max(2,Math.min(limit,Number(value)||2));
+    if(state.view==='fan'){
+      state.fanGenerations=state.generations;
+      try{localStorage.setItem('maltais-atlas-fan-generations',String(state.generations));}catch{}
+      try{const url=new URL(window.location.href);url.searchParams.set('generations',String(state.generations));history.replaceState(null,'',url);}catch{}
+    }else state.pedigreeGenerations=state.generations;
+    $('#generation-count').value=String(state.generations);state.zoom=1;state.panX=0;state.panY=0;renderChart();
+  }
+  $$('.view-switch button').forEach(button=>button.onclick=()=>{
+    state.view=button.dataset.view;
+    if(state.view==='fan')state.generations=state.fanGenerations;
+    if(state.view==='pedigree')state.generations=state.pedigreeGenerations;
+    state.zoom=1;state.panX=0;state.panY=0;renderMain();
+  });
+  $('#generation-count').onchange=event=>setGenerations(event.target.value);
   $$('.branch-filters button').forEach(button=>button.onclick=()=>{state.page='generations';chooseRoot(button.dataset.branch);state.selected=button.dataset.branch;renderPanel();renderChart();});
   $('#home-root').onclick=()=>chooseRoot('ROOT');
   $('#root-back').onclick=()=>{const id=state.history.pop();if(id)chooseRoot(id,false);};
