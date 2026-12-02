@@ -1,0 +1,1174 @@
+{
+  "as_of": "2026-12-02",
+  "summary": "35 proposed collateral-family profiles from visually inspected Beaumont pages; local keys must be assigned new stable personIDs by owner.",
+  "proposed_people": [
+    {
+      "local_key": "C-AIME-LAVIGNE",
+      "name": "Aimé Lavigne",
+      "branch": "Lavigne",
+      "birth_display": "13 March 1909, Beaumont history",
+      "death_display": "",
+      "aliases": "Aime Lavigne",
+      "notes": "Amanda Lavigne’s brother. The account names Albert Lavigne and Hélène LeBlanc as parents. Aimé married Jeannette Villeneuve in 1933; eight children are named beside the 1958 family portrait. The account remembers retirement from the farm to Beaumont in 1969.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        379
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Brother of Amanda Lavigne",
+      "parents": {
+        "father": {
+          "reference": "P11",
+          "source_id": "S01",
+          "printed_pages": [
+            379
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "P12",
+          "source_id": "S01",
+          "printed_pages": [
+            379
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-JEANNETTE-VILLENEUVE",
+      "name": "Jeannette Villeneuve",
+      "branch": "Lavigne",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Wife of Aimé Lavigne, married in 1933 according to the account. The book identifies her parents as Joseph Villeneuve and Louisia Gobeil; they are not merged with any existing person by name alone. The couple celebrated a golden anniversary on 16 January 1983.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        379
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Amanda’s brother Aimé",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-RENE-LAVIGNE",
+      "name": "René Lavigne",
+      "branch": "Lavigne",
+      "birth_display": "26 January 1903, Beaumont history",
+      "death_display": "13 May 1979, Beaumont history",
+      "aliases": "Rene Lavigne",
+      "notes": "Amanda’s brother. Married Carméline Bérubé on 12 April 1932. His children remember potato harvests with their cousins in Aimé’s family. The French paragraph says age 79 at death, while its birth/death dates and English age 76 agree; preserve the age discrepancy rather than repeating 79.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        379,
+        381,
+        382,
+        383
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Brother of Amanda Lavigne",
+      "parents": {
+        "father": {
+          "reference": "P11",
+          "source_id": "S01",
+          "printed_pages": [
+            379,
+            381,
+            382,
+            383
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "P12",
+          "source_id": "S01",
+          "printed_pages": [
+            379,
+            381,
+            382,
+            383
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-CARMELINE-BERUBE",
+      "name": "Carméline Bérubé",
+      "branch": "Lavigne",
+      "birth_display": "15 June 1912, Beaumont history",
+      "death_display": "29 March 1982, Beaumont history",
+      "aliases": "Carmeline Berube",
+      "notes": "Wife of René Lavigne. The account names her parents Napoleon Bérubé and Maria Demers. She and René married 12 April 1932 and raised thirteen children, one of whom died in infancy.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        381,
+        382,
+        383
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Amanda’s brother René",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-AMEDE-LEBLANC",
+      "name": "Amédée LeBlanc",
+      "branch": "Lavigne",
+      "birth_display": "12 May 1888, Beaumont history",
+      "death_display": "18 July 1978, Beaumont history",
+      "aliases": "Amédé LeBlanc; Amede Leblanc",
+      "notes": "Brother of Hélène LeBlanc, Amanda Lavigne’s mother. A carpenter who also ran a general store with his wife Reine Chalifoux. The caption pictures him riding a bicycle at 90; married 15 January 1917 according to the account.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        383,
+        384
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Brother of Hélène LeBlanc; uncle of Amanda Lavigne",
+      "parents": {
+        "father": {
+          "reference": "P27",
+          "source_id": "S01",
+          "printed_pages": [
+            383,
+            384
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "P28",
+          "source_id": "S01",
+          "printed_pages": [
+            383,
+            384
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ARTHUR-LEBLANC",
+      "name": "Arthur LeBlanc",
+      "branch": "Lavigne",
+      "birth_display": "22 August 1892, Beaumont history",
+      "death_display": "24 October 1980, Beaumont history",
+      "aliases": "",
+      "notes": "Brother of Hélène and Amédée LeBlanc. Married Graziella Hinse 27 November 1916. After Graziella’s death in 1937, he married Alma Fortin Lambert 20 June 1949. The photograph on p. 385 identifies his first family in 1937.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        384,
+        385
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Brother of Hélène LeBlanc; uncle of Amanda Lavigne",
+      "parents": {
+        "father": {
+          "reference": "P27",
+          "source_id": "S01",
+          "printed_pages": [
+            384,
+            385
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "P28",
+          "source_id": "S01",
+          "printed_pages": [
+            384,
+            385
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-GRAZIELLA-HINSE",
+      "name": "Graziella Hinse",
+      "branch": "Lavigne",
+      "birth_display": "",
+      "death_display": "17 November 1937, Beaumont history",
+      "aliases": "",
+      "notes": "First wife of Arthur LeBlanc. The account identifies her as daughter of Ferdinand Hinse and Marie Bérubé, says she married Arthur 27 November 1916 and died shortly after the birth of their ninth child. The p. 385 family photograph is captioned 1937.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        384,
+        385
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Hélène’s brother Arthur",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ERNEST-MALTAIS",
+      "name": "Ernest Maltais",
+      "branch": "Maltais",
+      "birth_display": "3 November 1905, Beaumont history",
+      "death_display": "26 July 1981, Beaumont history",
+      "aliases": "",
+      "notes": "Brother of Thomas Maltais, explicitly named among Adélard and Alice’s twelve children. Married Blanche Bilodeau 21 October 1929. Their three sons Hector, Adélard and Henri appear with him in the captioned 1966 photograph. Married Françoise Desaulniers 8 November 1951 after Blanche’s death.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        431,
+        432,
+        433
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Brother of Thomas Maltais",
+      "parents": {
+        "father": {
+          "reference": "P09",
+          "source_id": "S01",
+          "printed_pages": [
+            431,
+            432,
+            433
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "P10",
+          "source_id": "S01",
+          "printed_pages": [
+            431,
+            432,
+            433
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-BLANCHE-BILODEAU",
+      "name": "Blanche Bilodeau",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "19 October 1948, Beaumont history",
+      "aliases": "",
+      "notes": "First wife of Ernest Maltais, married 21 October 1929. Their sons were Hector, Adélard and Henri. The account records her death in an automobile accident; the portrait is captioned their wedding.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        432
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Thomas’s brother Ernest",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-FRANCOISE-DESAULNIERS",
+      "name": "Françoise Desaulniers",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Francoise Desaulniers",
+      "notes": "Second wife of Ernest Maltais. Her first-person account identifies her as the adopted daughter of Joe and Annie Desaulniers and gives the wedding 8 November 1951 in Edmonton. She and Ernest later farmed at Breton and retired to Millet. The caption also names Bobby, apparently the dog in their photograph.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        432,
+        433
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Second wife of Thomas’s brother Ernest",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-HECTOR-MALTAIS",
+      "name": "Hector Maltais",
+      "branch": "Maltais",
+      "birth_display": "11 February 1931, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Son of Ernest Maltais and Blanche Bilodeau. Named in their family account and the 1966 photograph with his father and brothers.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        432
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Nephew of Thomas Maltais",
+      "parents": {
+        "father": {
+          "reference": "C-ERNEST-MALTAIS",
+          "source_id": "S01",
+          "printed_pages": [
+            432
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-BLANCHE-BILODEAU",
+          "source_id": "S01",
+          "printed_pages": [
+            432
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ADELARD-MALTAIS",
+      "name": "Adélard Maltais",
+      "branch": "Maltais",
+      "birth_display": "25 October 1935, Beaumont history",
+      "death_display": "",
+      "aliases": "Adelard Maltais",
+      "notes": "Son of Ernest Maltais and Blanche Bilodeau, not the older Adélard Maltais who married Alice Gobeil. The 1966 caption names him beside his brothers and father.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        432
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Nephew of Thomas Maltais",
+      "parents": {
+        "father": {
+          "reference": "C-ERNEST-MALTAIS",
+          "source_id": "S01",
+          "printed_pages": [
+            432
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-BLANCHE-BILODEAU",
+          "source_id": "S01",
+          "printed_pages": [
+            432
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-HENRI-MALTAIS",
+      "name": "Henri Maltais",
+      "branch": "Maltais",
+      "birth_display": "15 July 1937, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Son of Ernest Maltais and Blanche Bilodeau. Named in their account and the 1966 photograph with Adélard, Ernest and Hector.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        432
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Nephew of Thomas Maltais",
+      "parents": {
+        "father": {
+          "reference": "C-ERNEST-MALTAIS",
+          "source_id": "S01",
+          "printed_pages": [
+            432
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-BLANCHE-BILODEAU",
+          "source_id": "S01",
+          "printed_pages": [
+            432
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-JEAN-ROYER-1859",
+      "name": "Jean Royer",
+      "branch": "Royer",
+      "birth_display": "1859, Beaumont history",
+      "death_display": "5 September 1935, Beaumont history",
+      "aliases": "",
+      "notes": "Brother of Alphonse Royer and Pierre Royer. The p. 474 narrative names his parents as Jean Royer and Zoé Brochu; linked to the existing Jean-Baptiste Royer and Zoé Brochu profiles by the spouse and children context. Married Élise Royer at Lambton in 1882. Their family came west in 1894. Distinct from his father Jean-Baptiste and older Royer ancestors of the same name.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        474,
+        475
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Brother of Alphonse Royer; uncle of Anna Marie Royer",
+      "parents": {
+        "father": {
+          "reference": "P17",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475
+          ],
+          "evidence_status": "Local-history supported",
+          "caveat": "The book calls the father Jean; the existing researched profile calls him Jean-Baptiste. Identity bridge uses Zoé Brochu and the named children Alphonse/Pierre/Jean, not first-name similarity alone."
+        },
+        "mother": {
+          "reference": "P18",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ELISE-ROYER",
+      "name": "Élise Royer",
+      "branch": "Royer",
+      "birth_display": "about 1867, age at death in Beaumont history",
+      "death_display": "15 November 1933, Beaumont history",
+      "aliases": "Elise Royer; Elizabeth Royer",
+      "notes": "Wife of Jean Royer (1859), married at Lambton in 1882 according to the family account. Called Elizabeth in the p. 474 caption and Élise/Elise in the narrative. This profile preserves those source spellings without assigning an unverified parentage.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        474,
+        475
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Alphonse’s brother Jean",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ACHILLE-ROYER",
+      "name": "Achille Royer",
+      "branch": "Royer",
+      "birth_display": "1883, place disputed in Beaumont history",
+      "death_display": "1949, Beaumont history",
+      "aliases": "",
+      "notes": "Son of Jean and Élise Royer. The p. 468 account says born in Lambton; p. 475 says eldest son born in Bartlett, New Hampshire, after the 1882 marriage. Married Zélia Ouellette; the narrative gives 23 November 1915 but the p. 468 wedding caption says 1920. Their portrait has no date. Anna Marie was described as like a daughter, not a legal adoption.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        468,
+        474,
+        475
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "First cousin of Anna Marie Royer",
+      "parents": {
+        "father": {
+          "reference": "C-JEAN-ROYER-1859",
+          "source_id": "S01",
+          "printed_pages": [
+            468,
+            474,
+            475
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-ELISE-ROYER",
+          "source_id": "S01",
+          "printed_pages": [
+            468,
+            474,
+            475
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ZELIA-OUELLETTE",
+      "name": "Zélia Ouellette",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "10 October 1955, Beaumont history",
+      "aliases": "Zélia Ouellet; Zelia Ouellette",
+      "notes": "Wife of Achille Royer. The book says they had no children, but Anna Marie was like a daughter and nieces and nephews loved visiting. Zélia’s brother Father Edouard Ouellette officiated at the wedding; narrative 1915 and photo-caption 1920 conflict.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        468
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Anna Marie’s first cousin Achille",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ADELARD-ROYER",
+      "name": "Adélard Royer",
+      "branch": "Royer",
+      "birth_display": "1890 or 1891, conflicting Beaumont accounts",
+      "death_display": "",
+      "aliases": "Adelard Royer",
+      "notes": "Son of Jean and Élise Royer. His own account says 1890; his parents’ story says 1891. First married Alvina/Alida Fournier, then Marie-Anne Taillefer. The book also differs over the first wedding year 1918/1920; no exact year is resolved here.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        469,
+        474,
+        475
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "First cousin of Anna Marie Royer",
+      "parents": {
+        "father": {
+          "reference": "C-JEAN-ROYER-1859",
+          "source_id": "S01",
+          "printed_pages": [
+            469,
+            474,
+            475
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-ELISE-ROYER",
+          "source_id": "S01",
+          "printed_pages": [
+            469,
+            474,
+            475
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-MARIEANNE-TAILLEFER",
+      "name": "Marie-Anne Taillefer",
+      "branch": "Royer",
+      "birth_display": "1900, Beaumont history",
+      "death_display": "",
+      "aliases": "Marie-Anne Royer",
+      "notes": "Second wife of Adélard Royer. Her first-person account names her parents Emilien Taillefer and Mary Durocher of Montréal. The family portrait identifies their children Laurent, Paul, Roland and Rita. The preceding wife Alvina Fournier is a separate person.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        469
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Anna Marie’s first cousin Adélard",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ANDRE-ROYER",
+      "name": "André Royer",
+      "branch": "Royer",
+      "birth_display": "1892, Beaumont history",
+      "death_display": "25 September 1969, Beaumont history",
+      "aliases": "Andre Royer",
+      "notes": "Son of Jean and Élise Royer. Married Lucille Bilodeau 25 November 1919. The book names nine children, describes hand-clearing his land and remembers his role on the Beaumont ball team.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        471,
+        474,
+        475
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "First cousin of Anna Marie Royer",
+      "parents": {
+        "father": {
+          "reference": "C-JEAN-ROYER-1859",
+          "source_id": "S01",
+          "printed_pages": [
+            471,
+            474,
+            475
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-ELISE-ROYER",
+          "source_id": "S01",
+          "printed_pages": [
+            471,
+            474,
+            475
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-LUCILLE-BILODEAU",
+      "name": "Lucille Bilodeau",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Wife of André Royer, married 25 November 1919. The account names her father Georges Bilodeau. Their family portrait on p. 471 identifies both parents and nine children.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        471
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Anna Marie’s first cousin André",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-HENRI-ROYER",
+      "name": "Joseph Honoré Henri Royer",
+      "branch": "Royer",
+      "birth_display": "10 May 1889, Beaumont history",
+      "death_display": "January 1965, Beaumont history",
+      "aliases": "Henri Royer; Joseph Honoré Royer",
+      "notes": "Son of Jean and Élise Royer, usually called Henri. Married Colombe Gravel in 1912. The p. 476 English account gives 30 October but p. 474 gives 31 October; exact marriage day remains unresolved. The family account describes their original log house and 1936 replacement home.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        474,
+        475,
+        476,
+        477
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "First cousin of Anna Marie Royer",
+      "parents": {
+        "father": {
+          "reference": "C-JEAN-ROYER-1859",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475,
+            476,
+            477
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-ELISE-ROYER",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475,
+            476,
+            477
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-COLOMBE-GRAVEL",
+      "name": "Colombe Gravel",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Wife of Henri Royer. The family account names her parents Ulric and Joséphine Gravel and says she came west with them in 1909. She and Henri married in 1912; the day differs 30/31 October within the book.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        476,
+        477
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Anna Marie’s first cousin Henri",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-OMER-ROYER",
+      "name": "Omer Royer",
+      "branch": "Royer",
+      "birth_display": "16 December 1886, Beaumont history",
+      "death_display": "9 October 1963, Beaumont history",
+      "aliases": "",
+      "notes": "Son of Jean and Élise Royer. Married Joséphine Beaudoin 25 October 1910. Their Beaumont home partly served as a grocery store before the family moved to Villeneuve in 1929. The narrative lists five children.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        474,
+        475,
+        478,
+        479
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "First cousin of Anna Marie Royer",
+      "parents": {
+        "father": {
+          "reference": "C-JEAN-ROYER-1859",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475,
+            478,
+            479
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-ELISE-ROYER",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475,
+            478,
+            479
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-JOSEPHINE-BEAUDOIN",
+      "name": "Joséphine Beaudoin",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "7 May 1950, Beaumont history",
+      "aliases": "Josephine Beaudoin; Joséphine Royer",
+      "notes": "Wife of Omer Royer. The book says she arrived as a child from Rice Lake, Wisconsin with her aunt and uncle Mr. and Mrs. Charles Morneau, and describes her as their adopted daughter elsewhere. The specific legal status is not independently verified.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        478,
+        479
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Anna Marie’s first cousin Omer",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-PHILIPPE-ROYER",
+      "name": "Philippe Royer",
+      "branch": "Royer",
+      "birth_display": "22 October 1903, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Son of Jean and Élise Royer. Married Émilienne Villeneuve 17 October 1938 and farmed southeast of Beaumont. The book remembers his partnership with brother Wilfrid before his marriage.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        474,
+        475,
+        479
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "First cousin of Anna Marie Royer",
+      "parents": {
+        "father": {
+          "reference": "C-JEAN-ROYER-1859",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475,
+            479
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-ELISE-ROYER",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475,
+            479
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-EMILIENNE-VILLENEUVE",
+      "name": "Émilienne Villeneuve",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Emilienne Villeneuve; Émilienne Royer",
+      "notes": "Wife of Philippe Royer, married 17 October 1938 according to the account. The book names her parents Joseph Villeneuve and Louisia Gobeil; those two are not merged with other namesakes here.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        479
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Anna Marie’s first cousin Philippe",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-WILFRID-ROYER",
+      "name": "Wilfrid Royer",
+      "branch": "Royer",
+      "birth_display": "1 August 1899, Beaumont history",
+      "death_display": "4 June 1958, Beaumont history",
+      "aliases": "",
+      "notes": "Son of Jean and Élise Royer. Married Elizabeth Charbonneau in 1932. Her own account on pp. 482–483 says 21 November; p. 474 says 21 October. The 1932 photo caption does not resolve the month. He farmed with his brother Philippe and served as choir director.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        474,
+        475,
+        481,
+        482,
+        483
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "First cousin of Anna Marie Royer",
+      "parents": {
+        "father": {
+          "reference": "C-JEAN-ROYER-1859",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475,
+            481,
+            482,
+            483
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-ELISE-ROYER",
+          "source_id": "S01",
+          "printed_pages": [
+            474,
+            475,
+            481,
+            482,
+            483
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ELIZABETH-CHARBONNEAU",
+      "name": "Elizabeth Charbonneau",
+      "branch": "Royer",
+      "birth_display": "16 October 1915, Beaumont history",
+      "death_display": "",
+      "aliases": "Élizabeth Charbonneau; Elizabeth Royer",
+      "notes": "Wife of Wilfrid Royer. Her account identifies parents Hermas Charbonneau and Marie-Louise Paradis, her birth at Lebret, Saskatchewan, and childhood work helping her mother at the Beaumont post office. Exact wedding month conflicts within the book.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        482,
+        483
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Anna Marie’s first cousin Wilfrid",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-MARCEL-ROYER",
+      "name": "Marcel Royer",
+      "branch": "Royer",
+      "birth_display": "16 January 1934, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Son of Wilfrid Royer and Elizabeth Charbonneau. Married Madeleine Lavigne 28 April 1959. Their photo names children Claude, Marc and Lucille. He describes meeting Madeleine at Vespers and his welding/mechanic work at Beaumont Garage.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        477,
+        478,
+        483
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Son of Anna Marie’s first cousin Wilfrid; husband of Amanda Lavigne’s niece Madeleine",
+      "parents": {
+        "father": {
+          "reference": "C-WILFRID-ROYER",
+          "source_id": "S01",
+          "printed_pages": [
+            477,
+            478,
+            483
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-ELIZABETH-CHARBONNEAU",
+          "source_id": "S01",
+          "printed_pages": [
+            477,
+            478,
+            483
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-MADELEINE-LAVIGNE",
+      "name": "Madeleine Lavigne",
+      "branch": "Lavigne",
+      "birth_display": "25 September 1940, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Daughter of Aimé Lavigne and Jeannette Villeneuve; Amanda Lavigne’s niece. Married Marcel Royer 28 April 1959. His account remembers her talent for painting. Their portrait connects the Lavigne and Royer branches.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        379,
+        477,
+        478
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Niece of Amanda Lavigne",
+      "parents": {
+        "father": {
+          "reference": "C-AIME-LAVIGNE",
+          "source_id": "S01",
+          "printed_pages": [
+            379,
+            477,
+            478
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-JEANNETTE-VILLENEUVE",
+          "source_id": "S01",
+          "printed_pages": [
+            379,
+            477,
+            478
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-EMILE-STJACQUES",
+      "name": "Émile St. Jacques",
+      "branch": "St. Jacques",
+      "birth_display": "12 June 1913, Beaumont history",
+      "death_display": "21 August 1934, Beaumont history",
+      "aliases": "Emile St-Jacques",
+      "notes": "Son of Joseph St. Jacques and Nellie Vallée and brother of Raymond. The book names him in their family account and identifies his inset portrait beside Joseph’s farm. The narrative says he died after an accident involving a horse.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        484
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Brother of Raymond St. Jacques",
+      "parents": {
+        "father": {
+          "reference": "P05",
+          "source_id": "S01",
+          "printed_pages": [
+            484
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "P06",
+          "source_id": "S01",
+          "printed_pages": [
+            484
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-EUGENIE-CALAGE",
+      "name": "Eugénie Calage",
+      "branch": "St. Jacques",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Eugénie Coffee; Eugénie Vallée",
+      "notes": "Edmond Vallée’s second wife. The book calls her the widow Eugénie Coffee, née Calage, born in Montpellier, France; she had a daughter Joséphine Coffee before this marriage. It names six children with Edmond, including Wilfrid. This is not Nellie’s mother Évangéline Picard. Earlier album use of surname Gendron is not supported by this page.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        509
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Second wife of Edmond Vallée; stepmother of Nellie Vallée",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-WILFRID-VALLEE",
+      "name": "Wilfrid Vallée",
+      "branch": "St. Jacques",
+      "birth_display": "1905, Beaumont history",
+      "death_display": "",
+      "aliases": "Wilfrid Vallee",
+      "notes": "Son of Edmond Vallée and Eugénie Calage/Coffee, and Nellie Vallée’s paternal half-brother. Married Alma Magnan in 1926. The account names seven children and describes John Zolkivski as foster child in French/adopted in English; no legal conclusion is drawn.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        509,
+        511,
+        512
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Paternal half-brother of Nellie Vallée",
+      "parents": {
+        "father": {
+          "reference": "P15",
+          "source_id": "S01",
+          "printed_pages": [
+            509,
+            511,
+            512
+          ],
+          "evidence_status": "Local-history supported"
+        },
+        "mother": {
+          "reference": "C-EUGENIE-CALAGE",
+          "source_id": "S01",
+          "printed_pages": [
+            509,
+            511,
+            512
+          ],
+          "evidence_status": "Local-history supported"
+        }
+      },
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "local_key": "C-ALMA-MAGNAN",
+      "name": "Alma Magnan",
+      "branch": "St. Jacques",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Wife of Wilfrid Vallée, married 1926. The account names her parents Charles Magnan and Anna Bérubé and remembers her sewing, weaving and breadmaking. Their fiftieth-anniversary photograph identifies the couple with family members.",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "printed_pages": [
+        511,
+        512
+      ],
+      "family_scope": "Wider family",
+      "relationship_to_family": "Wife of Nellie Vallée’s paternal half-brother Wilfrid",
+      "parents": {},
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    }
+  ],
+  "spouse_notes": "Spouses are described in profile notes; do not put spouse links into an application parent-only relationships array.",
+  "important_corrections": [
+    {
+      "existing_photo_id": "IMG11",
+      "field": "caption_note",
+      "old": "Eugénie Gendron",
+      "new": "Eugénie Coffee, née Calage",
+      "evidence": "Printed p.509, both languages; visually inspected. This does not change Nellie’s mother Évangéline Picard."
+    },
+    {
+      "omitted": "Raymond Maltais pictures pp.433–434",
+      "reason": "Family list p.432 associates Raymond with Adélard/Alice, while p.434English calls him son of Wilfrid; left out pending independent identity check."
+    },
+    {
+      "source_problem": "Achille Royer",
+      "reason": "Birthplace Lambton in own account vs Bartlett,NH in parents account; wedding1915narrative vs1920caption. Keep qualified."
+    },
+    {
+      "source_problem": "Wilfrid Royer",
+      "reason": "Wedding21November1932in wife’s account vs21October1932on p.474; year-only display chosen."
+    }
+  ]
+}

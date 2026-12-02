@@ -76,6 +76,9 @@
   RECORDS.push(...(window.ATLAS_ADDITIONS?.records || []));
   RECORDS.push(...(window.ATLAS_CENSUS?.records || []));
   const ALBUM=window.ATLAS_ALBUM || [];
+  RECORDS.push(...(window.ATLAS_EXTENSION?.records || []));
+  Object.assign(PHOTOS, window.ATLAS_EXTENSION?.photos || {});
+  Object.assign(STORIES, window.ATLAS_EXTENSION?.stories || {});
   const pageGroups=[
     ['royer-journey',['book-473.jpg','book-474.jpg']],
     ['adelard-marriage',['Adelard-Alice-Marriage-1895-1.jpg','Adelard-Alice-Marriage-1895-2.jpg']]
@@ -154,7 +157,7 @@
     } catch { return {}; }
   };
   const compactStart=window.matchMedia('(max-width:650px)').matches;
-  const state = {page:'generations',view:'fan',root:'ROOT',selected:'P03',generations:compactStart?2:4,detail:'records',zoom:1,panX:0,panY:0,history:[],place:'beaumont',sourceQuery:'',sourceFilter:'all',sourceFocus:null,documentQuery:'',documentType:'all',documentBranch:'all',albumQuery:'',albumBranch:'all',albumKind:'all',notes:storedNotes()};
+  const state = {page:'generations',view:'fan',root:'ROOT',selected:'P03',generations:compactStart?2:4,detail:'records',zoom:1,panX:0,panY:0,history:[],place:'beaumont',sourceQuery:'',sourceFilter:'all',sourceFocus:null,documentQuery:'',documentType:'all',documentBranch:'all',albumQuery:'',albumBranch:'all',albumKind:'all',albumScope:'all',notes:storedNotes()};
   let visibleSlots = [];
   let toastTimer;
   let lastImageFocus;
@@ -170,7 +173,7 @@
     const links = parentLinks.get(id) || {};
     return id === 'ROOT' ? [links.mother,links.father] : [links.father,links.mother];
   }
-  function isWorking(link) { return !!link && /lead|abstract/i.test(link.evidence_status); }
+  function isWorking(link) { return !!link && /lead|abstract|compiled/i.test(link.evidence_status); }
   function ancestry(root, generations) {
     const slots = [{id:root,depth:0,index:0,link:null}];
     for (let depth=1; depth<=generations; depth++) {
@@ -241,9 +244,9 @@
     $('#main-layout').dataset.page=state.page;
     $('#generation-summary').hidden=!family || state.view!=='fan';
     $('#family-tools').hidden=!family;
-    $('#root-line').hidden=!family;
-    $('#family-footer').hidden=!family;
-    $('.generation-control').hidden=state.view==='timeline';
+    $('#root-line').hidden=!family || state.view==='patrilines';
+    $('#family-footer').hidden=!family || state.view==='patrilines';
+    $('.generation-control').hidden=['timeline','patrilines'].includes(state.view);
     $('#root-name').textContent=state.root==='ROOT' ? 'All four branches' : people.get(state.root).name;
     $('#root-back').hidden=!state.history.length;
     $$('.view-switch button').forEach(button=>{
@@ -285,6 +288,7 @@
   }
   function renderChart() {
     if (state.page!=='generations') return;
+    if (state.view==='patrilines') {renderPatrilines();return;}
     visibleSlots=ancestry(state.root,state.generations);
     if (state.view==='timeline') {renderTimeline();return;}
     if (state.view==='pedigree') {renderPedigree();return;}
@@ -419,6 +423,22 @@
     svg.addEventListener('wheel',event=>{event.preventDefault();zoomBy(event.deltaY<0?1.08:1/1.08);},{passive:false});
   }
 
+  function renderPatrilines() {
+    const starts=['P03','P10','P01','P02','P04'];
+    const lines=starts.map(id=>{
+      const chain=[];const seen=new Set();let current=id;
+      while(current && people.has(current) && !seen.has(current) && chain.length<30){
+        seen.add(current);const link=parentLinks.get(current)?.father;
+        chain.push({person:people.get(current),link});current=link?.parent_id;
+      }
+      return {root:people.get(id),chain,note:(DATA.patrilineal_lines || []).find(line=>line.root_person_id===id)};
+    });
+    $('#content-view').innerHTML=`<div class="patriline-intro"><p class="page-intro">Follow the Maltais, Gobeil, St. Jacques, Royer and Lavigne father-to-father lines, from Beaumont to the oldest person supported by the research. Select a name to see its story, documents and evidence.</p><p class="small-note">These are family-name lines. A source can document an early ancestor while the generations connecting us to that ancestor still need verification. Dashed joins mark provisional parent links.</p></div><div class="patriline-grid">${lines.map(({root,chain,note})=>`<article class="patriline-card"><div class="patriline-photo"><img src="${asset(PHOTOS[root.id].file)}" alt="${escape(PHOTOS[root.id].caption)}"><span class="patriline-family">${escape(root.id==='P10'?'Gobeil':familyName(root.branch))}</span></div><div class="patriline-heading"><h2>${escape(root.name.split(' ')[0])}’s paternal line</h2><p>${chain.length} named people · ${chain.length-1} father links</p></div><ol class="patriline-chain">${chain.map(({person,link},i)=>`<li class="${i>0&&isWorking(chain[i-1].link)?'working-join':''} ${person.added_in==='patrilineal-2026-12-02'?'new-line-person':''}"><button data-line-person="${person.id}" class="${state.selected===person.id?'selected':''}" aria-pressed="${state.selected===person.id}"><strong>${escape(person.name)}</strong>${lifeYears(person)?`<span>${escape(lifeYears(person))}</span>`:''}${person.added_in==='patrilineal-2026-12-02'?'<small>Newly added</small>':''}</button></li>`).join('')}</ol><div class="patriline-end"><p>${escape(note?.stop_note || 'The line stops where the reviewed sources stop. Earlier parentage remains open research.')}</p><button class="outline-button" data-line-fan="${root.id}">Explore this branch in the fan chart</button></div></article>`).join('')}</div>`;
+    $$('[data-line-person]').forEach(button=>button.onclick=()=>{state.detail='story';selectPerson(button.dataset.linePerson);});
+    $$('[data-line-fan]').forEach(button=>button.onclick=()=>{state.view='fan';chooseRoot(button.dataset.lineFan);});
+    linkPlaces($('#content-view'));
+  }
+
   function renderPedigree() {
     const depth=state.generations;
     const slots=ancestry(state.root,depth);
@@ -459,16 +479,18 @@
     if(['P33','P34'].includes(person.id))return {label:'Census household candidate linked',review:true};
     if(person.id!=='P12'&&RECORDS.some(r=>r.people.includes(person.id)&&r.type==='Original census page'))return {label:'Original census linked',review:false};
     if(['P01','P02','P04','P11','P12','P15','P16','P25','P26','P27','P28','P33','P34'].includes(person.id))return {label:person.id==='P12'?'Birth and identity under review':'Beaumont history linked',review:person.id==='P12'};
+    if(person.family_scope==='Wider family')return {label:'Wider family · Beaumont history',review:false};
+    if(RECORDS.some(r=>r.people.includes(person.id)&&r.type==='Original parish record'))return {label:'Original parish record linked',review:false};
     return {label:'Provisional ancestral link',review:true};
   }
   function lifeYears(person) {
     const dates={P01:'1916 – 1991',P02:'1918 – 2011',P03:'1899 – 1975/76',P04:'1906 – 1998',P08:'1881 – 1923',P09:'1864 – 1934',P10:'1875 – 1961',P11:'1869 – 1959',P06:'1891 – 1952'};
     if(dates[person.id])return dates[person.id];
-    const reportedYears=[...new Set(person.birth_display.match(/\b(1[6-9]\d{2}|20\d{2})\b/g)||[])];
+    const reportedYears=[...new Set(person.birth_display.match(/\b(1[0-9]\d{2}|20\d{2})\b/g)||[])];
     if(reportedYears.length>1)return 'Birth '+reportedYears.join(' / ')+' · under review';
-    const year=person.birth_display.match(/\b(1[6-9]\d{2}|20\d{2})\b/);
-    const died=person.death_display.match(/\b(1[6-9]\d{2}|20\d{2})\b/);
-    return year?`${year[0]}${died?' – '+died[0]:''} · reported dates`:'';
+    const year=person.birth_display.match(/\b(1[0-9]\d{2}|20\d{2})\b/);
+    const died=person.death_display.match(/\b(1[0-9]\d{2}|20\d{2})\b/);
+    return year?`${year[0]}${died?' – '+died[0]:''} · reported dates`:died?`Died ${died[0]} · reported date`:'';
   }
   function renderPanel() {
     const person=people.get(state.selected);const photo=PHOTOS[person.id];const color=branch(person);const evidence=personEvidence(person);
@@ -479,7 +501,7 @@
     $('.panel-close',panel).onclick=()=>panel.classList.remove('open');
     if(photo)$('[data-photo-person]',panel).onclick=()=>showImage(photo.file,person.name,photo.caption,'S01');
     $('#explore-person').onclick=()=>{
-      state.page='generations';chooseRoot(person.id);
+      state.page='generations';if(state.view==='patrilines')state.view='fan';chooseRoot(person.id);
       panel.classList.remove('open');
       $('#main').focus({preventScroll:true});
     };
@@ -508,7 +530,7 @@
     const story=STORIES[person.id];
     const links=orderedParents(person.id).filter(Boolean);
     const claims=DATA.claims.filter(claim=>claim.person_ids.includes(person.id) && /conflict|candidate|contradicted/i.test(claim.status));
-    target.innerHTML=`${story?`<p>${escape(story.intro)}</p><p>${escape(story.more)}</p><span class="source-inline">${escape(story.source)}</span>`:`<p>${escape(person.notes)}</p>`}<p class="section-label">In the record</p><dl class="person-facts">${person.birth_display?`<div><dt>Birth</dt><dd>${escape(person.birth_display)}</dd></div>`:''}${person.death_display?`<div><dt>Death</dt><dd>${escape(person.death_display)}</dd></div>`:''}${story?.place?`<div><dt>Place</dt><dd>${escape(story.place)}</dd></div>`:''}${story?.spouse?`<div><dt>Marriage</dt><dd><button class="text-link" data-related="${story.spouse}">${escape(story.marriage)}</button></dd></div>`:''}${links.length?`<div><dt>Parents in this research</dt><dd class="parent-links">${links.map(link=>`<button class="text-link" data-related="${link.parent_id}">${escape(people.get(link.parent_id)?.name || '')}</button>`).join('')}</dd></div>`:''}</dl>${links.some(isWorking)?'<p class="small-note" style="margin-top:14px">The parent relationship is provisional. Open Records for its source and caveats.</p>':''}${claims.length?`<p class="section-label">Research question</p><p class="small-note">${person.id==='P03'?'The book records June 1976 for Thomas’s death. A cemetery-index candidate gives 1975. The original death notice or inscription is still needed.':person.id==='P06'?'The online tree gives 1881. The original 1901 census and Robert’s chart give 1891.':person.id==='P07'?'The book, chart and census supply different birth-date readings. A Saint-Charles baptism is needed.':person.id==='P12'?'Hélène’s estimated year differs across sources. Nellie LeBlanc in the 1901 household is a candidate identity.':escape(claims[0].notes || claims[0].value)}</p>`:''}`;
+    target.innerHTML=`${story?`<p>${escape(story.intro)}</p><p>${escape(story.more)}</p><span class="source-inline">${escape(story.source)}</span>`:`<p>${escape(person.notes)}</p>`}<p class="section-label">In the record</p><dl class="person-facts">${person.birth_display?`<div><dt>Birth</dt><dd>${escape(person.birth_display)}</dd></div>`:''}${person.death_display?`<div><dt>Death</dt><dd>${escape(person.death_display)}</dd></div>`:''}${person.birth_place?`<div><dt>Birthplace</dt><dd>${escape(person.birth_place)}</dd></div>`:''}${person.death_place?`<div><dt>Place of death</dt><dd>${escape(person.death_place)}</dd></div>`:''}${person.occupation?`<div><dt>Occupation</dt><dd>${escape(person.occupation)}</dd></div>`:''}${story?.place?`<div><dt>Place</dt><dd>${escape(story.place)}</dd></div>`:''}${story?.spouse?`<div><dt>Marriage</dt><dd><button class="text-link" data-related="${story.spouse}">${escape(story.marriage)}</button></dd></div>`:''}${links.length?`<div><dt>Parents in this research</dt><dd class="parent-links">${links.map(link=>`<button class="text-link" data-related="${link.parent_id}">${escape(people.get(link.parent_id)?.name || '')}</button>`).join('')}</dd></div>`:''}</dl>${links.some(isWorking)?'<p class="small-note" style="margin-top:14px">The parent relationship is provisional. Open Records for its source and caveats.</p>':''}${claims.length?`<p class="section-label">Research question</p><p class="small-note">${person.id==='P03'?'The book records June 1976 for Thomas’s death. A cemetery-index candidate gives 1975. The original death notice or inscription is still needed.':person.id==='P06'?'The online tree gives 1881. The original 1901 census and Robert’s chart give 1891.':person.id==='P07'?'The book, chart and census supply different birth-date readings. A Saint-Charles baptism is needed.':person.id==='P12'?'Hélène’s estimated year differs across sources. Nellie LeBlanc in the 1901 household is a candidate identity.':escape(claims[0].notes || claims[0].value)}</p>`:''}`;
     if(links.length){
       const evidence=document.createElement('details');evidence.className='link-evidence';
       evidence.innerHTML='<summary>Evidence for these parent links</summary>'+links.map(link=>`<p><strong>${escape(people.get(link.parent_id)?.name)}</strong><br>${escape(link.evidence_status)}${link.locator?'<br>'+escape(link.locator):''}${link.caveat?'<br>'+escape(link.caveat):''}</p><div>${(link.source_ids||[]).map(id=>`<button class="text-link" data-source-id="${id}">${id}: ${escape(sources.get(id)?.title || '')}</button>`).join('<br>')}</div>`).join('');
@@ -552,7 +574,7 @@
     $('#image-download').href=asset(file);$('#image-download').download=file;
     const names=(record?.people || []).map(id=>people.get(id)).filter(Boolean);
     const reading=record?.reading || (sourceId==='S01'?'Photograph cropped from the uploaded Beaumont history. The caption identifies the people or setting; the complete page is available in Documents.':source?.evaluation || '');
-    $('#record-context').innerHTML=`<h3>${record?.photo?'About this photograph':'Reading this document'}</h3><p>${escape(reading)}</p>${record?.photo?'<p class="reader-transcription-note">'+escape(record.rights)+'</p>':'<p class="reader-transcription-note">This note summarizes the source. It is not a complete transcription.</p>'}${record?.fullPage?`<button class="outline-button" id="photo-source-page">Read the full book page</button>`:''}${names.length?`<p class="reader-section-label">People connected</p><div class="document-person-list">${names.map(person=>`<button data-reader-person="${person.id}">${escape(person.name)}</button>`).join('')}</div>`:''}${source?`<p class="reader-section-label">Citation</p><p class="source-identifier">${escape(source.id)} · ${escape(source.title)}</p><p>${escape(record?.citation || source.locator)}</p><p class="reader-section-label">Evidence limits</p><p>${escape(source.evaluation)}</p>`:''}`;
+    $('#record-context').innerHTML=`<h3>${record?.photo?'About this photograph':'Reading this document'}</h3><p>${escape(reading)}</p>${record?.photo?'<p class="reader-transcription-note">'+escape(record.rights)+'</p>':'<p class="reader-transcription-note">This note summarizes the source. It is not a complete transcription.</p>'}${record?.fullPage?`<button class="outline-button" id="photo-source-page">Read the full book page</button>`:''}${names.length?`<p class="reader-section-label">${record?.photo?'People pictured':'People connected'}</p><div class="document-person-list">${names.map(person=>`<button data-reader-person="${person.id}">${escape(person.name)}</button>`).join('')}</div>`:''}${record?.connected_people?.length?`<p class="reader-section-label">Connected through</p><div class="document-person-list">${record.connected_people.map(id=>`<button data-reader-person="${id}">${escape(people.get(id)?.name || '')}</button>`).join('')}</div>`:''}${source?`<p class="reader-section-label">Citation</p><p class="source-identifier">${escape(source.id)} · ${escape(source.title)}</p><p>${escape(record?.citation || source.locator)}</p><p class="reader-section-label">Evidence limits</p><p>${escape(source.evaluation)}</p>`:''}`;
     $('#photo-source-page')?.addEventListener('click',()=>showRecord(RECORDS.findIndex(r=>r.file===record.fullPage)));
     $$('[data-reader-person]').forEach(button=>button.onclick=()=>{dialog.close();state.detail='records';selectPerson(button.dataset.readerPerson);});
     const position=readerSequence.indexOf(activeRecord);
@@ -592,8 +614,9 @@
   }
   function renderAlbum() {
     const namedPeople=new Set(ALBUM.flatMap(photo=>photo.person_ids));
-    $('#content-view').innerHTML=`<div class="album-intro"><p class="page-intro">A place for the faces behind the family tree. These photographs come from the Beaumont history, with their captions and complete source pages kept alongside them.</p><p class="album-tally"><strong>${ALBUM.length} photographs</strong><span>${namedPeople.size} people in the tree</span><span>Homes, weddings & family gatherings</span></p></div><div class="document-filters album-filters"><label class="sr-only" for="album-search">Search photographs</label><input id="album-search" type="search" placeholder="Find a person, a family or a home" value="${escape(state.albumQuery)}"><label class="sr-only" for="album-branch">Photograph family branch</label><select id="album-branch"><option value="all">All families</option>${Object.keys(BRANCHES).map(name=>`<option value="${escape(name)}">${escape(familyName(name))}</option>`).join('')}</select><label class="sr-only" for="album-kind">Photograph subject</label><select id="album-kind"><option value="all">All photographs</option><option>People & families</option><option>Homes & farms</option></select></div><p id="album-count" class="document-count" aria-live="polite"></p><div id="album-grid" class="album-grid"></div><p class="story-research-note">Each photograph is saved as a standalone image. Open a photograph to enlarge it or download a copy. Captions identify only people named in the source; the book’s photographs remain credited to the Beaumont History Book Committee.</p>`;
-    $('#album-branch').value=state.albumBranch;$('#album-kind').value=state.albumKind;
+    $('#content-view').innerHTML=`<div class="album-intro"><p class="page-intro">A place for the faces behind the family tree: ancestors, cousins and the wider family. These photographs come from the Beaumont history, with their captions and complete source pages kept alongside them.</p><p class="album-tally"><strong>${ALBUM.length} photographs</strong><span>${namedPeople.size} linked family members</span><span>Homes, weddings & family gatherings</span></p></div><div class="document-filters album-filters"><label class="sr-only" for="album-search">Search photographs</label><input id="album-search" type="search" placeholder="Find a person, a family or a home" value="${escape(state.albumQuery)}"><label class="sr-only" for="album-branch">Photograph family branch</label><select id="album-branch"><option value="all">All families</option>${Object.keys(BRANCHES).map(name=>`<option value="${escape(name)}">${escape(familyName(name))}</option>`).join('')}</select><label class="sr-only" for="album-kind">Photograph subject</label><select id="album-kind"><option value="all">All photographs</option><option>People & families</option><option>Homes & farms</option></select><label class="sr-only" for="album-scope">Family connection</label><select id="album-scope"><option value="all">All family connections</option><option value="Ancestors">Ancestor photographs</option><option value="Wider family">Cousins & wider family</option></select></div><p id="album-count" class="document-count" aria-live="polite"></p><div id="album-grid" class="album-grid"></div><p class="story-research-note">Each photograph is saved as a standalone image. Open a photograph to enlarge it or download a copy. Captions identify only people named in the source; the book’s photographs remain credited to the Beaumont History Book Committee.</p>`;
+    $('#album-branch').value=state.albumBranch;$('#album-kind').value=state.albumKind;$('#album-scope').value=state.albumScope;
+    $('#album-scope').onchange=event=>{state.albumScope=event.target.value;renderAlbumCards();};
     $('#album-search').oninput=event=>{state.albumQuery=event.target.value;renderAlbumCards();};
     $('#album-branch').onchange=event=>{state.albumBranch=event.target.value;renderAlbumCards();};
     $('#album-kind').onchange=event=>{state.albumKind=event.target.value;renderAlbumCards();};
@@ -602,11 +625,12 @@
   function renderAlbumCards() {
     const query=normalize(state.albumQuery);
     const photos=ALBUM.filter(photo=>
-      (!query||normalize([photo.title,photo.caption_note,...photo.person_ids.map(id=>people.get(id)?.name)].join(' ')).includes(query))&&
-      (state.albumBranch==='all'||photo.branch===state.albumBranch||photo.person_ids.some(id=>people.get(id)?.branch===state.albumBranch))&&
-      (state.albumKind==='all'||photo.kind===state.albumKind));
+      (!query||normalize([photo.title,photo.caption_note,photo.relationship_note,photo.caption_transcription,...(photo.described_people || []),...(photo.related_existing_person_ids || []).map(id=>people.get(id)?.name),...photo.person_ids.map(id=>people.get(id)?.name)].join(' ')).includes(query))&&
+      (state.albumBranch==='all'||photo.branch===state.albumBranch||[...photo.person_ids,...(photo.related_existing_person_ids || [])].some(id=>people.get(id)?.branch===state.albumBranch))&&
+      (state.albumKind==='all'||photo.kind===state.albumKind)&&
+      (state.albumScope==='all'||(photo.scope || 'Ancestors')===state.albumScope));
     $('#album-count').textContent=`${photos.length} ${photos.length===1?'photograph':'photographs'} in this selection`;
-    $('#album-grid').innerHTML=photos.map(photo=>`<article class="album-card"><button class="album-photo" data-album-photo="${photo.id}" aria-label="Enlarge ${escape(photo.title)}"><img loading="lazy" src="${asset(photo.file)}" alt="${escape(photo.title)} — photograph from the Beaumont history"></button><div class="album-card-body"><p class="album-caption-line">${escape(photo.branch)} family · Beaumont, p.${photo.printed_page}</p><h2><button data-album-photo="${photo.id}">${escape(photo.title)}</button></h2><p class="album-caption">${escape(photo.caption_note)}</p><div class="document-person-list">${photo.person_ids.map(id=>`<button data-album-person="${id}">${escape(shortName(people.get(id)))}</button>`).join('')}</div><div class="album-actions"><button data-album-photo="${photo.id}">Open photograph</button><button data-album-page="${photo.pdf_page}">Full book page</button></div></div></article>`).join('') || '<p class="no-documents">No photographs match these filters. Try another name or family.</p>';
+    $('#album-grid').innerHTML=photos.map(photo=>`<article class="album-card"><button class="album-photo" data-album-photo="${photo.id}" aria-label="Enlarge ${escape(photo.title)}"><img loading="lazy" src="${asset(photo.file)}" alt="${escape(photo.title)} — photograph from the Beaumont history"></button><div class="album-card-body"><p class="album-caption-line">${escape(photo.branch)} family · Beaumont, p.${photo.printed_page}</p><span class="album-connection">${escape(photo.scope==='Wider family'?'Cousins & wider family':'Ancestor photograph')}</span><h2><button data-album-photo="${photo.id}">${escape(photo.title)}</button></h2><p class="album-caption">${escape(photo.caption_note)}</p>${photo.relationship_note?`<p class="album-relationship">${escape(photo.relationship_note)}</p>`:''}<div class="document-person-list">${photo.person_ids.map(id=>`<button data-album-person="${id}">${escape(shortName(people.get(id)))}</button>`).join('')}</div>${photo.related_existing_person_ids?.length?`<p class="album-connected-label">Connected through</p><div class="document-person-list">${photo.related_existing_person_ids.map(id=>`<button data-album-person="${id}">${escape(shortName(people.get(id)))}</button>`).join('')}</div>`:''}<div class="album-actions"><button data-album-photo="${photo.id}">Open photograph</button><button data-album-page="${photo.pdf_page}">Full book page</button></div></div></article>`).join('') || '<p class="no-documents">No photographs match these filters. Try another name or family.</p>';
     $$('[data-album-photo]',$('#album-grid')).forEach(button=>button.onclick=()=>showAlbumPhoto(button.dataset.albumPhoto));
     $$('[data-album-person]',$('#album-grid')).forEach(button=>button.onclick=()=>{state.detail='story';selectPerson(button.dataset.albumPerson);});
     $$('[data-album-page]',$('#album-grid')).forEach(button=>button.onclick=()=>showRecord(RECORDS.findIndex(r=>r.file===`book-${button.dataset.albumPage}.jpg`)));
@@ -616,7 +640,7 @@
     const photo=ALBUM.find(p=>p.id===id);if(!photo)return;
     activeRecord=-1;readerSequence=[];
     showImage(photo.file,photo.title,`Beaumont history · printed p.${photo.printed_page} · PDF p.${photo.pdf_page}`,'S01',{
-      photo:true,people:photo.person_ids,reading:photo.caption_note,rights:photo.rights,
+      photo:true,people:photo.person_ids,connected_people:photo.related_existing_person_ids || [],reading:[photo.caption_note,photo.relationship_note,photo.caption_transcription?'Caption: '+photo.caption_transcription:''].filter(Boolean).join(' '),rights:photo.rights,
       fullPage:`book-${photo.pdf_page}.jpg`,citation:`Beaumont History Book Committee, Beaumont: History of Beaumont and district, 1885–1960 (1985), printed p.${photo.printed_page}; uploaded PDF p.${photo.pdf_page}.`
     });
   }
@@ -673,6 +697,8 @@
     if(/census/i.test(record.type))return 'census';
     if(/history/i.test(record.type))return 'book';
     if(/chart/i.test(record.type))return 'chart';
+    if(/notarial|contract/i.test(record.type+' '+record.title))return 'notarial';
+    if(/article|dossier|heritage|research|context/i.test(record.type))return 'research';
     if(/baptism/i.test(record.title))return 'baptism';
     return 'marriage';
   }
@@ -681,12 +707,12 @@
     const branchIds=state.documentBranch==='all'?null:ancestorsOf(state.documentBranch);
     return RECORDS.map((record,index)=>({record,index})).filter(({record})=>{
       const text=[record.title,record.date,record.type,...record.people.map(id=>people.get(id)?.name || '')].join(' ');
-      return (!query||normalize(text).includes(query))&&(state.documentType==='all'||documentCategory(record)===state.documentType)&&(!branchIds||record.people.some(id=>branchIds.has(id)));
+      return (!query||normalize(text).includes(query))&&(state.documentType==='all'||documentCategory(record)===state.documentType)&&(!branchIds||record.people.some(id=>branchIds.has(id)||people.get(id)?.branch===people.get(state.documentBranch)?.branch));
     });
   }
   function renderDocuments() {
     const originals=RECORDS.filter(record=>/Original/.test(record.type)).length;
-    $('#content-view').innerHTML=`<div class="document-hero"><p class="page-intro">Open the actual pages behind the family story. Read a baptism, compare a census household, or return to a Beaumont family account. Each document keeps its citation and research limits.</p><div class="document-stats"><span><strong>${RECORDS.length}</strong> document images</span><span><strong>${originals}</strong> original record images</span><span>4 family branches</span></div></div><div class="document-filters"><label class="sr-only" for="document-search">Search documents</label><input id="document-search" type="search" placeholder="Search a person, place or document" value="${escape(state.documentQuery)}"><label class="sr-only" for="document-type">Document type</label><select id="document-type"><option value="all">All documents</option><option value="baptism">Birth & baptism</option><option value="marriage">Marriage & indexes</option><option value="census">Census pages</option><option value="book">Beaumont book</option><option value="chart">Family chart</option></select><label class="sr-only" for="document-branch">Family branch</label><select id="document-branch"><option value="all">All families</option><option value="P01">St. Jacques</option><option value="P02">Royer</option><option value="P03">Maltais</option><option value="P04">Lavigne</option></select></div><p id="document-count" class="document-count" aria-live="polite"></p><div id="document-grid" class="document-grid"></div><p class="story-research-note">The new outer-generation connections are research leads. Original images for them remain on the research list. Book pages are family recollections; an index entry is a finding aid to a full registration.</p>`;
+    $('#content-view').innerHTML=`<div class="document-hero"><p class="page-intro">Open the actual pages behind the family story. Read a baptism, compare a census household, or return to a Beaumont family account. Each document keeps its citation and research limits.</p><div class="document-stats"><span><strong>${RECORDS.length}</strong> document images</span><span><strong>${originals}</strong> original record images</span><span>4 family branches</span></div></div><div class="document-filters"><label class="sr-only" for="document-search">Search documents</label><input id="document-search" type="search" placeholder="Search a person, place or document" value="${escape(state.documentQuery)}"><label class="sr-only" for="document-type">Document type</label><select id="document-type"><option value="all">All documents</option><option value="baptism">Birth & baptism</option><option value="marriage">Marriage & indexes</option><option value="census">Census pages</option><option value="book">Beaumont book</option><option value="chart">Family chart</option><option value="notarial">Migration & notarial</option><option value="research">Research & dossiers</option></select><label class="sr-only" for="document-branch">Family branch</label><select id="document-branch"><option value="all">All families</option><option value="P01">St. Jacques</option><option value="P02">Royer</option><option value="P03">Maltais</option><option value="P04">Lavigne</option></select></div><p id="document-count" class="document-count" aria-live="polite"></p><div id="document-grid" class="document-grid"></div><p class="story-research-note">The expanded family lines include research leads and selected archival images. Each document explains what it supports; the remaining connecting generations still need original-record checks. Book pages are family recollections; an index entry is a finding aid to a full registration.</p>`;
     $('#document-type').value=state.documentType;$('#document-branch').value=state.documentBranch;
     $('#document-search').oninput=event=>{state.documentQuery=event.target.value;renderDocumentCards();};
     $('#document-type').onchange=event=>{state.documentType=event.target.value;renderDocumentCards();};

@@ -1,0 +1,356 @@
+{
+  "as_of": "2026-12-02",
+  "scope": "Bounded main patrilines: St. Jacques dit Cheval and Royer",
+  "parent_pairs": [
+    {
+      "child_id": "P243",
+      "child_name": "Pierre-Joseph Cheval",
+      "parents": {
+        "father": {
+          "key": "CHEVAL71591",
+          "name": "Jacques-Joseph Cheval",
+          "birth_display": "Baptized 13 December 1697, Tournai",
+          "death_display": "13 December 1757, Montréal",
+          "external_ids": [
+            "NosOrigines:71591"
+          ],
+          "aliases": "Jacques-Joseph Cheval dit Saint-Jacques; Jacques-Joseph Cheval dit Chevalier; Jacques-Joseph Chevalle",
+          "notes": "Historical dit variants explicitly attested in government and scholarly biographies. Wig-maker, tavern-keeper, harbour-master, and later court officer. Original burial reproduction read: buried 14 December 1757, died the previous day, age 61. Reported age does not precisely match the 1697 baptism."
+        },
+        "mother": {
+          "key": "COUSINEAU71592",
+          "name": "Marie-Renée Cousineau",
+          "birth_display": "3 September 1702, community",
+          "death_display": "Buried 7 January 1743, community",
+          "external_ids": [
+            "NosOrigines:71592"
+          ],
+          "aliases": "Marie-Renee Cousineau; Renée Cousineau",
+          "notes": "First wife of Jacques-Joseph Cheval; identified as mother of Pierre-Joseph (1731). Married 3 September 1725 at Saint-Laurent."
+        }
+      },
+      "source_keys": [
+        "NO89331",
+        "NO71591",
+        "NO71592"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Principal 89331’s own first parent cards; 71591’s child table identifies Pierre-Joseph and his first wife Jeanne Nus.",
+      "caveat": "Original 1731 baptism not inspected. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "child_id": "CHEVAL71591",
+      "child_name": "Jacques-Joseph Cheval",
+      "parents": {
+        "father": {
+          "key": "CHEVAL_THOMAS",
+          "name": "Thomas Cheval",
+          "birth_display": "7 March 1669, Sebourg, specialist compilation",
+          "death_display": "",
+          "external_ids": [],
+          "aliases": "Thomas Chevalle",
+          "notes": "Father of Jacques-Joseph (1697). Reported marriage on 29 June 1693 at Tournai Notre-Dame to Gilette Nève; birth and marriage originals not inspected. No 1757 Montréal death assigned: that entry belongs to his son Jacques."
+        },
+        "mother": {
+          "key": "NEVE_GILETTE",
+          "name": "Gilette Nève",
+          "birth_display": "",
+          "death_display": "",
+          "external_ids": [],
+          "aliases": "Gillette Neve; Gilette Neve; Gillette Nevé",
+          "notes": "Mother of Jacques-Joseph Cheval according to government and scholarly biographies; no exact birth or death date assigned."
+        }
+      },
+      "source_keys": [
+        "CHEVAL_DCB",
+        "CHEVAL_RPCQ",
+        "CHEVAL_FO_REPRO",
+        "NO71591"
+      ],
+      "evidence_status": "Specialist compiled genealogy",
+      "locator": "Government and DCB opening identities name Thomas Cheval and Gilette Nève.",
+      "caveat": "Original 1697 baptism not viewed. Thomas’s 1669 birth and 1693 marriage remain compiled reports. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "child_id": "P65",
+      "child_name": "Jean Royer, baptized 1634",
+      "parents": {
+        "father": {
+          "key": "ROYER_JEAN_SENIOR",
+          "name": "Jean Royer",
+          "birth_display": "",
+          "death_display": "",
+          "external_ids": [],
+          "aliases": "Jean Roier; Jehan Royer",
+          "notes": "Father of immigrant Jean Royer (1634), distinct from both Jean Royer (1671) and Jean Royer (1634). Married Marie Pais before 29 March 1634. His exact birth, death and own parents are not established."
+        },
+        "mother": {
+          "key": "PAIS_MARIE",
+          "name": "Marie Païs",
+          "birth_display": "Baptized 8 October 1610, specialist compilation",
+          "death_display": "",
+          "external_ids": [],
+          "aliases": "Marie Pais; Marie Paye; Marie Pays; Marie Paiet",
+          "notes": "Mother of immigrant Jean Royer (1634). Son’s baptism spells her surname Paye; compilers normalize it as Pais. Her own baptism reproduction was partially read. Full folio and year context are unavailable."
+        }
+      },
+      "source_keys": [
+        "FO400055",
+        "ROYER_DOSSIER"
+      ],
+      "evidence_status": "Original record reproduction reviewed",
+      "locator": "1634 baptism copy on Fichier Origine dossier page 1; Jehan Royer and Marie Paye visually read.",
+      "caveat": "Published cropped original entry, not a full register folio. Names corroborated by Fichier Origine 400055. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "context_parent_pairs": [
+    {
+      "child_id": "PAIS_MARIE",
+      "child_name": "Marie Païs",
+      "parents": {
+        "father": {
+          "key": "PAIS_JEAN",
+          "name": "Jehan Païs",
+          "birth_display": "",
+          "death_display": "Buried 12 December 1636, specialist compilation",
+          "external_ids": [],
+          "aliases": "Jean Pais; Jean Païs; Jean Pays le jeune",
+          "notes": "Named with Renée Dodier as parents of Marie Pais in Fichier Origine 400055 and the Beaussy dossier. Burial date is reported by the compiler and is not treated as the death date."
+        },
+        "mother": {
+          "key": "DODIER_RENEE",
+          "name": "Renée Dodier",
+          "birth_display": "",
+          "death_display": "",
+          "external_ids": [],
+          "aliases": "Renee Dodier",
+          "notes": "Mother of Marie Pais in Fichier Origine 400055 and the Beaussy dossier. Earlier Dodier parentage is explicitly uncertain; do not add Lucas Dodier and Louise Roumet as her parents."
+        }
+      },
+      "source_keys": [
+        "FO400055",
+        "ROYER_DOSSIER5"
+      ],
+      "evidence_status": "Specialist compiled genealogy",
+      "locator": "Fichier Origine 400055 explicitly names maternal grandparents; Beaussy dossier page 3 has Marie Pais’s paragraph and baptism reproduction.",
+      "caveat": "Own baptism detail partially read; year context is not visible. Retain specialist compiled status for the full parentage claim. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "sources": [
+    {
+      "key": "NO89331",
+      "title": "Pierre-Joseph Cheval, principal profile 89331",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=89331",
+      "locator": "Own father/mother cards before principal ID 89331. Notes distinguish baptism on 12 March 1731 from the unrecorded birth date. The child table identifies Pierre-Michel Cheval as son of Jeanne Nus, rather than later wife Catherine Gourgon.",
+      "evaluation": "Principal-person ID verified. Jacques-Joseph Cheval 71591 and Marie-Renée Cousineau 71592 are the parents. Original 1731 baptism and 1752 marriage not inspected.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "NO71591",
+      "title": "Jacques-Joseph Cheval, principal profile 71591",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=71591",
+      "locator": "Own unlinked parents Thomas Cheval and Gillette Neve; principal ID 71591 verified. Own aliases: Chevalier et St-Jacques.",
+      "evaluation": "Separates parents from second wife Geneviève Leduc’s parents. Burial on 14 December 1757 is not the death date. First marriage and parent identities corroborated by scholarly and government biographies.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "NO71592",
+      "title": "Marie-Renée Cousineau, principal profile 71592",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=71592",
+      "locator": "Principal ID 71592. Birth 3 September 1702; burial 7 January 1743; spouse 71591; child Pierre-Joseph 89331.",
+      "evaluation": "New mother for contextual identification. Her own earlier ancestry is outside this bounded main-patriline pass. Burial date is retained as burial.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "CHEVAL_RPCQ",
+      "title": "Cheval, Jacques-Joseph — Québec cultural heritage inventory",
+      "type": "Government biographical compilation",
+      "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=25513&methode=consulter&type=pge",
+      "locator": "Person 25513; Synthèse and other names. Baptism 13 December 1697 at Saint-Nicolas, Tournai; parents Thomas Cheval and Gilette Nève; death 13 December 1757 in Montréal.",
+      "evaluation": "Government inventory citing DCB and archival records. Supports identity and historical aliases, not Darren’s entire descent. Its court-officer commission date of 23 December 1749 differs from DCB’s 23 September; that detail is not used.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "CHEVAL_DCB",
+      "title": "Roland-J. Auger, Jacques-Joseph Cheval dit Saint-Jacques and dit Chevalier",
+      "type": "Scholarly biographical compilation",
+      "url": "https://www.biographi.ca/en/bio/cheval_jacques_joseph_3E.html",
+      "locator": "Dictionary of Canadian Biography, vol. 3, published 1974. Opening identity; marriage on 3 September 1725 to Marie-Renée Cousineau; second wife Geneviève Leduc. Cites the Saint-Laurent marriage record and Tournai Saint-Nicolas baptism of 13 December 1697.",
+      "evaluation": "Corroborates two parents, baptism place/date and career. This is scholarly research, not an original act. The cited original 1697 and 1725 records were not viewed here.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "CHEVAL_FO_REPRO",
+      "title": "Jacques-Joseph Cheval pioneer record, authorized Fichier Origine reproduction",
+      "type": "Specialist compiled genealogy, authorized reproduction",
+      "url": "https://www.mesaieux.com/pionnier/jacques-joseph_cheval-st-jacques-chevalier/1038_0_m",
+      "locator": "Migrant 1038_0_m; updated 20 May 2025. Thomas born 7 March 1669 in Sebourg; parents married 29 June 1693 at Tournai Notre-Dame; migrant’s first mention in Canada in 1717.",
+      "evaluation": "Reproduced by permission of the Fédération québécoise des sociétés de généalogie. The reported 1669 and 1693 dates have not been checked in original records. Thomas’s own parents are not named. Do not confuse Thomas with his son’s 1757 death.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "CHEVAL_BURIAL",
+      "title": "Jacques Cheval burial, 14 December 1757 — original register reproduction",
+      "type": "Original parish record reproduction reviewed",
+      "url": "https://www.geneanet.org/forum/viewtopic.php?t=852644",
+      "locator": "Attachment Cheval 1757.pdf, posted 22 December 2023 by Michel Robert (popeye2). Attributed to Archives nationales du Québec, Notre-Dame, Montréal, register vol. XI (1755–1758), folio 124 verso. One published page with a cropped entry and attribution; not the full register folio.",
+      "evaluation": "Visually read: Jacques Cheval, burial 14 December 1757, deceased the previous day, age 61. Supports death on 13 December and burial on 14 December. Age 61 differs from the 1697 baptism; retain it as a reported age. Does not name parents or prove Darren’s descent.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "FO400055",
+      "reuse_source_id": "S33",
+      "title": "Jean Royer migrant record 400055",
+      "type": "Specialist compiled genealogy",
+      "url": "https://www.fichierorigine.com/fr/repertoire/royer-1",
+      "locator": "Parents Jean Royer and Marie Pais; notes name maternal grandparents Jean Pais and Renée Dodier. Baptism 29 March 1634 at Saint-Cosme-en-Vairais.",
+      "evaluation": "Checked again on 2 December 2026. Names one additional Royer father generation; does not give the father of Jean Royer senior. Father and son share the same forename.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "ROYER_DOSSIER",
+      "title": "Isabelle Beaussy, Jean Royer research dossier",
+      "type": "Specialist genealogical research with archival reproductions",
+      "url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/400055.pdf",
+      "locator": "Three-page PDF linked from Fichier Origine 400055. Page 1 contains the 1634 baptism copy and parent names. Pages 2–3 contain compiled research. Isabelle Beaussy, December 2005; compilation credit Marcel Fournier, November 2011.",
+      "evaluation": "Original-record image attributed to Archives départementales de la Sarthe (AD72). Full register folio and call number are not provided. Compiler distinguishes Marie Pais from the recorded spelling Paye.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "ROYER_DOSSIER5",
+      "title": "Isabelle Beaussy, Jean Royer five-page dossier copy",
+      "type": "Research dossier with original-record reproductions",
+      "url": "https://dubuc-landry.ca/autres/Royer-Jean-1634.pdf",
+      "locator": "Five-page version, December 2005. Page 1: Jean Royer’s 1634 baptism; page 3: Marie Pais’s 1610 baptism; page 4: Jean Pais’s 1636 burial and Louise Roumet’s 1618 burial.",
+      "evaluation": "Page 3 gives Marie Pais’s baptism as 8 October 1610 and names Jehan Pais and Renée Dodier. Bounded image supports names and day/month; year is not visible and remains compiler-supported. Page 4 explicitly qualifies Renée Dodier’s earlier parentage; Lucas Dodier and Louise Roumet are not added.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "person_updates": [
+    {
+      "person_id": "P243",
+      "suggested_birth_display": "Baptized 12 March 1731, community; birth date unspecified",
+      "reason": "NosOrigines 89331 explicitly distinguishes baptism on the 12th from a birth date not indicated in the act."
+    },
+    {
+      "person_id": "P65",
+      "add_aliases": [
+        "Jehan Royer",
+        "Jean Roger"
+      ],
+      "reason": "Jehan is visible in the 1634 baptism. The dossier reports the 1659 confirmation as Jean Roger; that confirmation was not inspected here."
+    }
+  ],
+  "documents": [
+    {
+      "key": "DOC_CHEVAL1757",
+      "title": "Jacques Cheval: death and burial, 1757",
+      "branch": "St. Jacques",
+      "person_keys": [
+        "CHEVAL71591"
+      ],
+      "source_keys": [
+        "CHEVAL_BURIAL"
+      ],
+      "kind": "Original parish record reproduction",
+      "local_file": "/workspace/scratch/c7aa575aff0a/work/expansion2/stjacques-royer-sources/Jacques-Cheval-burial-1757-detail.jpeg",
+      "context_file": "/workspace/scratch/c7aa575aff0a/work/expansion2/stjacques-royer-sources/Jacques-Cheval-burial-1757-source-page1.jpg",
+      "context_label": "Full published source page, including archival attribution; not the full register folio",
+      "archival_locator": "Notre-Dame, Montréal, vol. XI (1755–1758), folio 124 verso; 14 December 1757",
+      "transcription": "[L’an] mil sept cent cinquante sept le quatorze de decembre […] le corps de Jacques Cheval agé de soixante et un an décédé hier […]",
+      "reading": "Jacques Cheval was buried on 14 December 1757 and died the previous day, 13 December. The entry reports age 61.",
+      "uncertainty": "Partial transcription; institutional formula and witness signatures not fully transcribed. Age 61 differs from the 1697 baptism. The entry does not name parents. The reproduced entry is supplied by Michel Robert via Geneanet; preserve this provenance.",
+      "sha256": "48daacf8971061f13f6d717dae30ffa22c66d4a263ea825ff330067ed4b10ee8",
+      "publish_context": true,
+      "full_original_folio_available": false
+    },
+    {
+      "key": "DOC_ROYER1634",
+      "title": "Jean Royer’s baptism in France, 1634",
+      "branch": "Royer",
+      "person_keys": [
+        "P65",
+        "ROYER_JEAN_SENIOR",
+        "PAIS_MARIE"
+      ],
+      "source_keys": [
+        "ROYER_DOSSIER"
+      ],
+      "kind": "Original baptism reproduction",
+      "local_file": "/workspace/scratch/c7aa575aff0a/work/expansion2/stjacques-royer-sources/Jean-Royer-baptism-1634-detail.png",
+      "context_file": "/workspace/scratch/c7aa575aff0a/work/expansion2/stjacques-royer-sources/Royer-Pais-research-source-page1.jpg",
+      "context_label": "Modern research dossier page with the reproduced entry; full original register folio unavailable",
+      "archival_locator": "AD72, Notre-Dame-de-Vair (Saint-Cosme-en-Vairais), 29 March 1634; reproduced in Fichier Origine 400055 dossier, page 1",
+      "transcription": "Le vingt neufiesme jour de mars mil six cent trente quatre fut baptizé Jehan filz de Jehan royer et de marie paye […]",
+      "reading": "The entry dates Jean’s baptism to 29 March 1634 and names his parents Jehan Royer and Marie Paye. The compiler identifies his mother as Marie Pais.",
+      "uncertainty": "Partial reading from a published cropped reproduction; godparents and signature are not independently transcribed. No archival call number or full register folio is supplied. The modern dossier page is not an original folio.",
+      "sha256": "531a65557d3678dcca67117b6d3b1d41d072365c2a3d348c4352c611b35248bb",
+      "publish_context": false,
+      "full_original_folio_available": false
+    },
+    {
+      "key": "DOC_PAIS1610",
+      "title": "Marie Païs’s baptism: the mother of Jean Royer",
+      "branch": "Royer",
+      "person_keys": [
+        "PAIS_MARIE",
+        "PAIS_JEAN",
+        "DODIER_RENEE"
+      ],
+      "source_keys": [
+        "ROYER_DOSSIER5",
+        "FO400055"
+      ],
+      "kind": "Original baptism reproduction, partial reading",
+      "local_file": "/workspace/scratch/c7aa575aff0a/work/expansion2/stjacques-royer-sources/Marie-Pais-baptism-1610-detail.png",
+      "context_file": "/workspace/scratch/c7aa575aff0a/work/expansion2/stjacques-royer-sources/Royer-Pais-research-source-page3.jpg",
+      "context_label": "Modern research dossier page; full original register folio unavailable",
+      "archival_locator": "AD72, Notre-Dame-de-Vair; 8 October 1610 according to the Beaussy dossier, page 3",
+      "transcription": "Le huictiesme [jour] d’octobre fut baptizé Marie fille de Jehan [Pays] et de Renée dodier sa f[emme] […]",
+      "reading": "The bounded detail names Marie, her father Jehan Pais/Pays and mother Renée Dodier. The dossier and Fichier Origine give the baptism date as 8 October 1610.",
+      "uncertainty": "Partial transcription, with uncertain graphs bracketed. The year is not visible in this extract and remains compiler-supported. Do not upgrade the entire parentage or precise year from the image alone.",
+      "sha256": "2a549396662800328af3da34eb7a247fa74e3abe3702d32d23f5c606f11430a9",
+      "publish_context": false,
+      "full_original_folio_available": false
+    }
+  ],
+  "stops": [
+    {
+      "line": "St. Jacques dit Cheval",
+      "after": "CHEVAL_THOMAS",
+      "reason": "Two additional father generations beyond P243 supported. Thomas’s own parents not established. The compiled Sebourg birth is a lead, not evidence to attach an unrelated same-name French family."
+    },
+    {
+      "line": "Royer",
+      "after": "ROYER_JEAN_SENIOR",
+      "reason": "One additional father generation beyond immigrant P65 supported. No parents of Jean Royer senior found. Optional Pais context adds another maternal generation, not another Royer father generation."
+    }
+  ],
+  "do_not_add": [
+    "Lucas Dodier and Louise Roumet as parents of Renée Dodier; the dossier explicitly calls that parentage uncertain.",
+    "Geneviève Leduc as mother of Pierre-Joseph (1731); she is the father’s second wife, married in 1743.",
+    "Catherine Gourgon as mother of Pierre-Michel (1753); the child table identifies Jeanne Nus, the first wife.",
+    "Death on 13 December 1757 to Thomas Cheval; the entry belongs to Jacques Cheval."
+  ],
+  "story_suggestions": [
+    {
+      "person_key": "CHEVAL71591",
+      "title": "From Tournai to the port of Montréal",
+      "text": "Jacques-Joseph Cheval was baptized in Tournai in 1697. In Montréal he worked as a wig-maker and tavern-keeper before overseeing the harbour as garde du port. Historical biographies explicitly name his dit surnames Saint-Jacques and Chevalier. His 1757 burial entry is now preserved here.",
+      "source_keys": [
+        "CHEVAL_DCB",
+        "CHEVAL_RPCQ",
+        "CHEVAL_BURIAL"
+      ],
+      "caveat": "Biographical summary; Darren’s descent remains conditional through earlier community and chart links."
+    }
+  ],
+  "raw_source_policy": "HTML downloads are internal review caches. Modern research dossier pages contain complete copyrighted narrative. Publish standalone public-domain archival entry details with our short paraphrase and citation instead of entire modern essay pages. The single-page Cheval attachment has brief provenance and the old entry; its full context may be included."
+}

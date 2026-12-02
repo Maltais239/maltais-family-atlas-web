@@ -1,8 +1,8 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-02-eight-generations-dit-names-maps",
+  "version": "2026-12-02-photos-and-family-lines",
   "as_of": "2026-12-02",
-  "scope": "Four grandparent branches with eight displayable ancestor generations, original records, a captioned photograph album, surname variants and Google Maps links.",
+  "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
     "P01",
     "P02",
@@ -1034,12 +1034,13 @@
       "branch": "Royer",
       "birth_display": "Baptized 29 March 1634, Fichier Origine",
       "death_display": "Between 4 March 1675 and 17 February 1676",
-      "aliases": "",
-      "notes": "Migrant from Saint-Cosme-en-Vairais, Sarthe. Fichier Origine 400055. Connecting generations remain provisional.",
+      "aliases": "Jehan Royer; Jean Roger",
+      "notes": "Migrant from Saint-Cosme-en-Vairais, Sarthe. Fichier Origine 400055. Connecting generations remain provisional. Jehan is visible in the 1634 baptism. The dossier reports the 1659 confirmation as Jean Roger; that confirmation was not inspected here.",
       "source_ids": [
         "S32",
         "S33",
-        "S34"
+        "S34",
+        "S247"
       ]
     },
     {
@@ -1116,25 +1117,29 @@
       "id": "P71",
       "name": "François Nicolas Daniel Malteste",
       "branch": "Maltais",
-      "birth_display": "",
-      "death_display": "",
-      "aliases": "",
-      "notes": "Research article identifies father of Jean-Baptiste. French records pending.",
+      "birth_display": "4 March 1701, research article",
+      "death_display": "11 April 1738, research article",
+      "aliases": "François Nicholas Daniel Malteste",
+      "notes": "Research article identifies father of Jean-Baptiste. French records pending. Article lists both death and burial on11April 1738; reported age38 does not exactly match its1701 birth date. Original act not inspected.",
       "source_ids": [
         "S35"
-      ]
+      ],
+      "birth_place": "Saint-Porchaire, Poitiers, France",
+      "death_place": "Saint-Gervais-et-Saint-Protais, Béruges, Vienne, France"
     },
     {
       "id": "P72",
       "name": "Marie-Anne Rolland",
       "branch": "Maltais",
-      "birth_display": "",
-      "death_display": "",
+      "birth_display": "12 December 1700, research article",
+      "death_display": "6 August 1783, research article",
       "aliases": "",
-      "notes": "Research article identifies mother of Jean-Baptiste. French records pending.",
+      "notes": "Research article identifies mother of Jean-Baptiste. French records pending. The article reports parentsNicolasRolland/MarieAnneVérignault; that maternal line is outside this expansion.",
       "source_ids": [
         "S35"
-      ]
+      ],
+      "birth_place": "Notre-Dame-de-la-Petite, Poitiers, France",
+      "death_place": "Saint-Cybard, Poitiers, France"
     },
     {
       "id": "P73",
@@ -3721,16 +3726,22 @@
       "id": "P243",
       "name": "Pierre-Joseph Cheval",
       "branch": "St. Jacques",
-      "birth_display": "12 March 1731, community",
+      "birth_display": "Baptized 12 March 1731, community; birth date unspecified",
       "death_display": "12 December 1800, community",
       "aliases": "",
-      "notes": "Proposed father of Pierre-Michel Cheval. Reported parentage from community genealogy. Original parish image not reviewed. Earlier connecting links retain their prior uncertainty; source references to PRDH, LaFrance or registers are retrieval leads only.",
+      "notes": "Proposed father of Pierre-Michel Cheval. Reported parentage from community genealogy. Original parish image not reviewed. Earlier connecting links retain their prior uncertainty; source references to PRDH, LaFrance or registers are retrieval leads only. NosOrigines 89331 explicitly distinguishes baptism on the 12th from a birth date not indicated in the act.",
       "source_ids": [
-        "S128"
+        "S128",
+        "S240",
+        "S241",
+        "S242"
       ],
       "external_ids": [
         "NosOrigines:89331"
-      ]
+      ],
+      "previous_research_values": {
+        "birth_display": "12 March 1731, community"
+      }
     },
     {
       "id": "P244",
@@ -5433,16 +5444,20 @@
       "id": "P357",
       "name": "Barthelemy Gobeil",
       "branch": "Maltais",
-      "birth_display": "25 July 1705, community",
+      "birth_display": "Baptized 25 July 1705, community",
       "death_display": "19 April 1773, community",
       "aliases": "",
-      "notes": "Proposed father of Barthélémy Gobeil. Community parentage reconstruction. Original parish acts and cited PRDH documents have not been inspected. Earlier connecting links remain provisional. Names and dit aliases must not be propagated beyond the person explicitly named by this source.",
+      "notes": "Proposed father of Barthélémy Gobeil. Community parentage reconstruction. Original parish acts and cited PRDH documents have not been inspected. Earlier connecting links remain provisional. Names and dit aliases must not be propagated beyond the person explicitly named by this source. Exact NosOrigines 86578 labels 25 July 1705 as Baptême, not Naissance; preserve baptism versus birth distinction.",
       "source_ids": [
-        "S186"
+        "S186",
+        "S249"
       ],
       "external_ids": [
         "NosOrigines:86578"
-      ]
+      ],
+      "previous_research_values": {
+        "birth_display": "25 July 1705, community"
+      }
     },
     {
       "id": "P358",
@@ -5861,15 +5876,17 @@
       "branch": "Lavigne",
       "birth_display": "11 April 1691, community",
       "death_display": "6 February 1741, community",
-      "aliases": "",
-      "notes": "Proposed father of Joseph-Jacques Rivard. Community parentage reconstruction. Original parish acts and cited PRDH documents have not been inspected. Earlier connecting links remain provisional. Names and dit aliases must not be propagated beyond the person explicitly named by this source.",
+      "aliases": "François Rivard dit Lavigne; Francois Rivard dit Lavigne",
+      "notes": "Proposed father of Joseph-Jacques Rivard. Community parentage reconstruction. Original parish acts and cited PRDH documents have not been inspected. Earlier connecting links remain provisional. Names and dit aliases must not be propagated beyond the person explicitly named by this source. The own principal-person field explicitly reads Rivard dit Lavigne; this variant is source-specific rather than extrapolated from a descendant. Preserve current recorded name and unresolved date.",
       "source_ids": [
         "S202",
-        "S207"
+        "S207",
+        "S236"
       ],
       "external_ids": [
         "NosOrigines:28233"
-      ]
+      ],
+      "display_name": "François Rivard dit Lavigne"
     },
     {
       "id": "P386",
@@ -6802,6 +6819,1023 @@
       "external_ids": [
         "NosOrigines:15625"
       ]
+    },
+    {
+      "id": "P448",
+      "name": "François Daniel Malteste",
+      "branch": "Maltais",
+      "birth_display": "4 August 1679, research article",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Added from the cited paternal-line research. The source and any earlier connecting uncertainties are shown with the parent relationships. The cited source reports this parental couple’s marriage as 31 October 1699, research article at Saint-Porchaire, Poitiers, France.",
+      "source_ids": [
+        "S35"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02",
+      "birth_place": "Saint-Didier, Poitiers, Vienne, France",
+      "occupation": "Merchant and innkeeper"
+    },
+    {
+      "id": "P449",
+      "name": "Marie Bruneau",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Added from the cited paternal-line research. The source and any earlier connecting uncertainties are shown with the parent relationships. The cited source reports this parental couple’s marriage as 31 October 1699, research article at Saint-Porchaire, Poitiers, France.",
+      "source_ids": [
+        "S35"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P450",
+      "name": "André Malleteste",
+      "branch": "Maltais",
+      "birth_display": "1 January 1653, research article",
+      "death_display": "9 May 1730, research article",
+      "aliases": "André Malteste",
+      "notes": "Added from the cited paternal-line research. The source and any earlier connecting uncertainties are shown with the parent relationships. The cited source reports this parental couple’s marriage as 24 November 1677, research article at Saint-Porchaire, Poitiers, France.",
+      "source_ids": [
+        "S35"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02",
+      "birth_place": "Saint-Didier, Poitiers, Vienne, France",
+      "death_place": "Saint-Didier, Poitiers, Vienne, France",
+      "occupation": "Merchant and master furrier"
+    },
+    {
+      "id": "P451",
+      "name": "Marie Serpault",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Added from the cited paternal-line research. The source and any earlier connecting uncertainties are shown with the parent relationships. The cited source reports this parental couple’s marriage as 24 November 1677, research article at Saint-Porchaire, Poitiers, France.",
+      "source_ids": [
+        "S35"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P452",
+      "name": "Charles Malleteste",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "16 April 1676, research article",
+      "aliases": "Charles Malteste",
+      "notes": "Added from the cited paternal-line research. The source and any earlier connecting uncertainties are shown with the parent relationships. The cited source reports this parental couple’s marriage as 9 May 1639, research article at Saint-Didier, Poitiers, France.",
+      "source_ids": [
+        "S35"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02",
+      "death_place": "Saint-Didier, Poitiers, Vienne, France",
+      "occupation": "Merchant furrier"
+    },
+    {
+      "id": "P453",
+      "name": "Nicolle Audemont",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Added from the cited paternal-line research. The source and any earlier connecting uncertainties are shown with the parent relationships. The cited source reports this parental couple’s marriage as 9 May 1639, research article at Saint-Didier, Poitiers, France.",
+      "source_ids": [
+        "S35"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P454",
+      "name": "Pierre Rivard dit Lanouette",
+      "branch": "Lavigne",
+      "birth_display": "about 1661, community",
+      "death_display": "1 March 1724, community",
+      "aliases": "Pierre Rivard; Pierre Rivard dit Lanouette",
+      "notes": "Added from the cited paternal-line research. The source and any earlier connecting uncertainties are shown with the parent relationships. The cited source reports this parental couple’s marriage as 9 January 1685, community at Cap-de-la-Madeleine, Québec.",
+      "source_ids": [
+        "S236",
+        "S237"
+      ],
+      "external_ids": [
+        "NosOrigines:36265"
+      ],
+      "added_in": "patrilineal-2026-12-02",
+      "death_place": "Batiscan, Québec, Canada",
+      "display_name": "Pierre Rivard dit Lanouette"
+    },
+    {
+      "id": "P455",
+      "name": "Catherine Trottier",
+      "branch": "Lavigne",
+      "birth_display": "about 1666, community",
+      "death_display": "2 February 1735, community; day unclear in cited act",
+      "aliases": "",
+      "notes": "The community profile explicitly notes the date in the unreviewed burial act can be read 2 or12February 1735; no original burial image reviewed. The cited source reports this parental couple’s marriage as 9 January 1685, community at Cap-de-la-Madeleine, Québec.",
+      "source_ids": [
+        "S236"
+      ],
+      "external_ids": [
+        "NosOrigines:36264"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P456",
+      "name": "Nicolas Rivard dit Lavigne",
+      "branch": "Lavigne",
+      "birth_display": "Baptised 16 June 1617, Fichier Origine",
+      "death_display": "1 July 1701, compiled",
+      "aliases": "Nicolas Rivard; Nicolas Rivard de Lavigne; Nicolas Rivar Lavigne; Nicolas Rivard dit Lavigne",
+      "notes": "Baptism crop reviewed: Nicolas is named with parents Pierre Rivard and Jeanne Mullard. Exact date and parish are supplied by the Fichier Origine index; no full register page was retrieved. Fichier Origine lists marriage to Catherine Saint-Père before1654, rather than an established exact day. The cited source reports this parental couple’s marriage as before1654, compiled at Québec; exact place unresolved.",
+      "source_ids": [
+        "S237",
+        "S238",
+        "S239"
+      ],
+      "external_ids": [
+        "NosOrigines:36170",
+        "FichierOrigine:243563"
+      ],
+      "added_in": "patrilineal-2026-12-02",
+      "birth_place": "Saint-Aubin, Tourouvre, Orne, France",
+      "death_place": "Batiscan, Québec, Canada",
+      "display_name": "Nicolas Rivard dit Lavigne"
+    },
+    {
+      "id": "P457",
+      "name": "Catherine Saint-Père",
+      "branch": "Lavigne",
+      "birth_display": "Baptised 26 August 1634, community",
+      "death_display": "27 June 1709, community",
+      "aliases": "Catherine St-Pere; Catherine Saint Pere",
+      "notes": "Previously married Mathurin Guillet. Her own original baptism/burial images were not inspected. The cited source reports this parental couple’s marriage as before1654, compiled at Québec; exact place unresolved.",
+      "source_ids": [
+        "S237"
+      ],
+      "external_ids": [
+        "NosOrigines:36171"
+      ],
+      "added_in": "patrilineal-2026-12-02",
+      "birth_place": "Saint-Jean-d’Angély, Charente-Maritime, France"
+    },
+    {
+      "id": "P458",
+      "name": "Pierre Rivard",
+      "branch": "Lavigne",
+      "birth_display": "about 1590, community",
+      "death_display": "28 February 1671, community",
+      "aliases": "",
+      "notes": "Father named in son Nicolas’s baptism crop. Dates derive from a community profile, not from that crop. Reported burial1March 1671. Do not conflate with sonPierreRivardditLanouette1661. FichierOrigine gives11November 1613 for his marriage; NosOrigines warns the source of that exact date has not been located. Do not present it as proved. The cited source reports this parental couple’s marriage as before16June 1617; exact date unresolved at Tourouvre, Orne, France.",
+      "source_ids": [
+        "S238"
+      ],
+      "external_ids": [
+        "NosOrigines:36174"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P459",
+      "name": "Jeanne Mullard",
+      "branch": "Lavigne",
+      "birth_display": "Baptised 9 July 1597, compiled",
+      "death_display": "Buried 4 May 1675, community",
+      "aliases": "Jeanne Mulard",
+      "notes": "Mother named in son Nicolas’s baptism crop. Her own baptism and burial dates were not checked against original images. The cited source reports this parental couple’s marriage as before16June 1617; exact date unresolved at Tourouvre, Orne, France.",
+      "source_ids": [
+        "S238"
+      ],
+      "external_ids": [
+        "NosOrigines:36175"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P460",
+      "name": "Jacques-Joseph Cheval",
+      "branch": "St. Jacques",
+      "birth_display": "Baptized 13 December 1697, Tournai",
+      "death_display": "13 December 1757, Montréal",
+      "aliases": "Jacques-Joseph Cheval dit Saint-Jacques; Jacques-Joseph Cheval dit Chevalier; Jacques-Joseph Chevalle",
+      "notes": "Historical dit variants explicitly attested in government and scholarly biographies. Wig-maker, tavern-keeper, harbour-master, and later court officer. Original burial reproduction read: buried 14 December 1757, died the previous day, age 61. Reported age does not precisely match the 1697 baptism.",
+      "source_ids": [
+        "S240",
+        "S241",
+        "S242",
+        "S244",
+        "S243",
+        "S245",
+        "S246"
+      ],
+      "external_ids": [
+        "NosOrigines:71591"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P461",
+      "name": "Marie-Renée Cousineau",
+      "branch": "St. Jacques",
+      "birth_display": "3 September 1702, community",
+      "death_display": "Buried 7 January 1743, community",
+      "aliases": "Marie-Renee Cousineau; Renée Cousineau",
+      "notes": "First wife of Jacques-Joseph Cheval; identified as mother of Pierre-Joseph (1731). Married 3 September 1725 at Saint-Laurent.",
+      "source_ids": [
+        "S240",
+        "S241",
+        "S242"
+      ],
+      "external_ids": [
+        "NosOrigines:71592"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P462",
+      "name": "Thomas Cheval",
+      "branch": "St. Jacques",
+      "birth_display": "7 March 1669, Sebourg, specialist compilation",
+      "death_display": "",
+      "aliases": "Thomas Chevalle",
+      "notes": "Father of Jacques-Joseph (1697). Reported marriage on 29 June 1693 at Tournai Notre-Dame to Gilette Nève; birth and marriage originals not inspected. No 1757 Montréal death assigned: that entry belongs to his son Jacques.",
+      "source_ids": [
+        "S244",
+        "S243",
+        "S245",
+        "S241"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P463",
+      "name": "Gilette Nève",
+      "branch": "St. Jacques",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Gillette Neve; Gilette Neve; Gillette Nevé",
+      "notes": "Mother of Jacques-Joseph Cheval according to government and scholarly biographies; no exact birth or death date assigned.",
+      "source_ids": [
+        "S244",
+        "S243",
+        "S245",
+        "S241"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P464",
+      "name": "Jean Royer",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Jean Roier; Jehan Royer",
+      "notes": "Father of immigrant Jean Royer (1634), distinct from both Jean Royer (1671) and Jean Royer (1634). Married Marie Pais before 29 March 1634. His exact birth, death and own parents are not established.",
+      "source_ids": [
+        "S33",
+        "S247"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P465",
+      "name": "Marie Païs",
+      "branch": "Royer",
+      "birth_display": "Baptized 8 October 1610, specialist compilation",
+      "death_display": "",
+      "aliases": "Marie Pais; Marie Paye; Marie Pays; Marie Paiet",
+      "notes": "Mother of immigrant Jean Royer (1634). Son’s baptism spells her surname Paye; compilers normalize it as Pais. Her own baptism reproduction was partially read. Full folio and year context are unavailable.",
+      "source_ids": [
+        "S33",
+        "S247",
+        "S248"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P466",
+      "name": "Jehan Païs",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "Buried 12 December 1636, specialist compilation",
+      "aliases": "Jean Pais; Jean Païs; Jean Pays le jeune",
+      "notes": "Named with Renée Dodier as parents of Marie Pais in Fichier Origine 400055 and the Beaussy dossier. Burial date is reported by the compiler and is not treated as the death date.",
+      "source_ids": [
+        "S33",
+        "S248"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P467",
+      "name": "Renée Dodier",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Renee Dodier",
+      "notes": "Mother of Marie Pais in Fichier Origine 400055 and the Beaussy dossier. Earlier Dodier parentage is explicitly uncertain; do not add Lucas Dodier and Louise Roumet as her parents.",
+      "source_ids": [
+        "S33",
+        "S248"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P468",
+      "name": "Barthélémy Gobeil",
+      "branch": "Maltais",
+      "birth_display": "21 April 1668, community",
+      "death_display": "7 February 1724, community",
+      "aliases": "Barthelemy Gobeil",
+      "notes": "Distinguish the father born 1668 from his son Barthélémy baptized 1705 and grandson Barthélémy born about 1734. Community profile reports his marriage to Anne-Jeanne Dionne on 19 August 1697 at Sainte-Famille, Île d’Orléans. Underlying acts not inspected.",
+      "source_ids": [
+        "S249",
+        "S250"
+      ],
+      "external_ids": [
+        "NosOrigines:8185"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P469",
+      "name": "Anne-Jeanne Dionne",
+      "branch": "Maltais",
+      "birth_display": "13 September 1676, community",
+      "death_display": "6 May 1737, community",
+      "aliases": "Anne Dionne; Anne Dionne Sansoucy",
+      "notes": "Mother of Barthélémy Gobeil 1705, according to exact NosOrigines profile 86578; Sansoucy occurs as a surname variant in the spouse field. Source distinguishes birth 13 September 1676 and baptism 27 September 1676 in other historical research; original not inspected here.",
+      "source_ids": [
+        "S249"
+      ],
+      "external_ids": [
+        "NosOrigines:8184"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P470",
+      "name": "Jean Gobeil",
+      "branch": "Maltais",
+      "birth_display": "Baptized 14 October 1627, compiled",
+      "death_display": "After 28 June 1702, compiled",
+      "aliases": "",
+      "notes": "Husband of Jeanne Guyet/Guiet and proposed father of Barthélémy 1668. Compiled research places his baptism at Saint-Liguaire, now Niort, France. Fichier Origine 241813 identifies his own parents and grandparents through the entry for his daughter Marie. Their family migration is reported as 1665. The original 1655 baptism of daughter Marie visibly names Jehan Gobeil and Jeanne Guyet; no 1627 baptism image was reviewed.",
+      "source_ids": [
+        "S250",
+        "S252",
+        "S251"
+      ],
+      "external_ids": [
+        "NosOrigines:8226"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P471",
+      "name": "Jeanne Guyet",
+      "branch": "Maltais",
+      "birth_display": "Baptized 15 November 1632",
+      "death_display": "After 13 August 1697, Fichier Origine",
+      "aliases": "Jeanne Guiet; Jeanne Guillet; Jeanne Guyot",
+      "notes": "Wife of Jean Gobeil. Supplied AD 79 baptism crop visibly names Jeanne, Pierre Guiet and Gabrielle Roquier and gives 15 November 1632. Fichier Origine reports their 1654 marriage at Saint-Liguaire and 1665 migration. Baptism is not an independently proved birth date; death is a lower bound, not an exact date.",
+      "source_ids": [
+        "S250",
+        "S253",
+        "S252"
+      ],
+      "external_ids": [
+        "NosOrigines:8227",
+        "FichierOrigine:241986"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P472",
+      "name": "Pierre Gobeil",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Compiled father of Jean Gobeil 1627 and husband of Catherine Chaignaud. Fichier Origine 241813’s remarks for granddaughter Marie identify Pierre’s parents Michel Gobeil/Vincente Benoist and report marriage 18 February 1623 at Saint-Liguaire. No invented 1603 birth date or exact death date is assigned. Underlying 1623 act not inspected.",
+      "source_ids": [
+        "S252",
+        "S251"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P473",
+      "name": "Catherine Chaignaud",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Catherine Chaigneau",
+      "notes": "Compiled mother of Jean Gobeil 1627. Married Pierre Gobeil on 18 February 1623 according to Fichier Origine 241813. Her father is inconsistently named Guillaume versus Samuel in compiled accounts; her own parents are deliberately not added in this bounded pass.",
+      "source_ids": [
+        "S252",
+        "S251"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P474",
+      "name": "Michel Gobeil",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Named as the father of Pierre Gobeil in Fichier Origine 241813, entry for Pierre’s granddaughter Marie. No birth/death dates or parents established. This is a qualified compiled extension, not a reviewed original act.",
+      "source_ids": [
+        "S252"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P475",
+      "name": "Vincente Benoist",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Named as the mother of Pierre Gobeil in Fichier Origine 241813. No birth/death dates or parents established. The spelling is retained as reported by the compiler.",
+      "source_ids": [
+        "S252"
+      ],
+      "external_ids": [],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P476",
+      "name": "Pierre Guyet",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Pierre Guiet; Pierre Guyot",
+      "notes": "Father of Jeanne 1632, named in her reviewed baptism crop. The reviewed 1632 marriage reproduction calls him a maréchal and widower of Jeanne Bon and records Gabrielle Roquier as his new wife. No unsupported 1610 birth estimate is assigned.",
+      "source_ids": [
+        "S253"
+      ],
+      "external_ids": [
+        "NosOrigines:1560864"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P477",
+      "name": "Gabrielle Roquier",
+      "branch": "Maltais",
+      "birth_display": "Baptized 7 March 1607, Fichier Origine",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Mother of Jeanne 1632, named in her reviewed baptism crop. The reviewed 21 January 1632 marriage reproduction identifies her as the widow of Jacques Rambault, parish of Saint-Maxire. Her 1607 baptism date comes from Fichier Origine; its original image was not inspected. No unsupported 1610 birth estimate is assigned.",
+      "source_ids": [
+        "S253"
+      ],
+      "external_ids": [
+        "NosOrigines:1560865"
+      ],
+      "added_in": "patrilineal-2026-12-02"
+    },
+    {
+      "id": "P478",
+      "name": "Aimé Lavigne",
+      "branch": "Lavigne",
+      "birth_display": "13 March 1909, Beaumont history",
+      "death_display": "",
+      "aliases": "Aime Lavigne",
+      "notes": "Amanda Lavigne’s brother. The account names Albert Lavigne and Hélène LeBlanc as parents. Aimé married Jeannette Villeneuve in 1933; eight children are named beside the 1958 family portrait. The account remembers retirement from the farm to Beaumont in 1969.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P479",
+      "name": "Jeannette Villeneuve",
+      "branch": "Lavigne",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Wife of Aimé Lavigne, married in 1933 according to the account. The book identifies her parents as Joseph Villeneuve and Louisia Gobeil; they are not merged with any existing person by name alone. The couple celebrated a golden anniversary on 16 January 1983.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P480",
+      "name": "René Lavigne",
+      "branch": "Lavigne",
+      "birth_display": "26 January 1903, Beaumont history",
+      "death_display": "13 May 1979, Beaumont history",
+      "aliases": "Rene Lavigne",
+      "notes": "Amanda’s brother. Married Carméline Bérubé on 12 April 1932. His children remember potato harvests with their cousins in Aimé’s family. The French paragraph says age 79 at death, while its birth/death dates and English age 76 agree; preserve the age discrepancy rather than repeating 79.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P481",
+      "name": "Carméline Bérubé",
+      "branch": "Lavigne",
+      "birth_display": "15 June 1912, Beaumont history",
+      "death_display": "29 March 1982, Beaumont history",
+      "aliases": "Carmeline Berube",
+      "notes": "Wife of René Lavigne. The account names her parents Napoleon Bérubé and Maria Demers. She and René married 12 April 1932 and raised thirteen children, one of whom died in infancy.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P482",
+      "name": "Amédée LeBlanc",
+      "branch": "Lavigne",
+      "birth_display": "12 May 1888, Beaumont history",
+      "death_display": "18 July 1978, Beaumont history",
+      "aliases": "Amédé LeBlanc; Amede Leblanc",
+      "notes": "Brother of Hélène LeBlanc, Amanda Lavigne’s mother. A carpenter who also ran a general store with his wife Reine Chalifoux. The caption pictures him riding a bicycle at 90; married 15 January 1917 according to the account.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P483",
+      "name": "Arthur LeBlanc",
+      "branch": "Lavigne",
+      "birth_display": "22 August 1892, Beaumont history",
+      "death_display": "24 October 1980, Beaumont history",
+      "aliases": "",
+      "notes": "Brother of Hélène and Amédée LeBlanc. Married Graziella Hinse 27 November 1916. After Graziella’s death in 1937, he married Alma Fortin Lambert 20 June 1949. The photograph on p. 385 identifies his first family in 1937.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P484",
+      "name": "Graziella Hinse",
+      "branch": "Lavigne",
+      "birth_display": "",
+      "death_display": "17 November 1937, Beaumont history",
+      "aliases": "",
+      "notes": "First wife of Arthur LeBlanc. The account identifies her as daughter of Ferdinand Hinse and Marie Bérubé, says she married Arthur 27 November 1916 and died shortly after the birth of their ninth child. The p. 385 family photograph is captioned 1937.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P485",
+      "name": "Ernest Maltais",
+      "branch": "Maltais",
+      "birth_display": "3 November 1905, Beaumont history",
+      "death_display": "26 July 1981, Beaumont history",
+      "aliases": "",
+      "notes": "Brother of Thomas Maltais, explicitly named among Adélard and Alice’s twelve children. Married Blanche Bilodeau 21 October 1929. Their three sons Hector, Adélard and Henri appear with him in the captioned 1966 photograph. Married Françoise Desaulniers 8 November 1951 after Blanche’s death.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P486",
+      "name": "Blanche Bilodeau",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "19 October 1948, Beaumont history",
+      "aliases": "",
+      "notes": "First wife of Ernest Maltais, married 21 October 1929. Their sons were Hector, Adélard and Henri. The account records her death in an automobile accident; the portrait is captioned their wedding.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P487",
+      "name": "Françoise Desaulniers",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Francoise Desaulniers",
+      "notes": "Second wife of Ernest Maltais. Her first-person account identifies her as the adopted daughter of Joe and Annie Desaulniers and gives the wedding 8 November 1951 in Edmonton. She and Ernest later farmed at Breton and retired to Millet. The caption also names Bobby, apparently the dog in their photograph.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P488",
+      "name": "Hector Maltais",
+      "branch": "Maltais",
+      "birth_display": "11 February 1931, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Son of Ernest Maltais and Blanche Bilodeau. Named in their family account and the 1966 photograph with his father and brothers.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P489",
+      "name": "Adélard Maltais",
+      "branch": "Maltais",
+      "birth_display": "25 October 1935, Beaumont history",
+      "death_display": "",
+      "aliases": "Adelard Maltais",
+      "notes": "Son of Ernest Maltais and Blanche Bilodeau, not the older Adélard Maltais who married Alice Gobeil. The 1966 caption names him beside his brothers and father.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P490",
+      "name": "Henri Maltais",
+      "branch": "Maltais",
+      "birth_display": "15 July 1937, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Son of Ernest Maltais and Blanche Bilodeau. Named in their account and the 1966 photograph with Adélard, Ernest and Hector.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P491",
+      "name": "Jean Royer",
+      "branch": "Royer",
+      "birth_display": "1859, Beaumont history",
+      "death_display": "5 September 1935, Beaumont history",
+      "aliases": "",
+      "notes": "Brother of Alphonse Royer and Pierre Royer. The p. 474 narrative names his parents as Jean Royer and Zoé Brochu; linked to the existing Jean-Baptiste Royer and Zoé Brochu profiles by the spouse and children context. Married Élise Royer at Lambton in 1882. Their family came west in 1894. Distinct from his father Jean-Baptiste and older Royer ancestors of the same name.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P492",
+      "name": "Élise Royer",
+      "branch": "Royer",
+      "birth_display": "about 1867, age at death in Beaumont history",
+      "death_display": "15 November 1933, Beaumont history",
+      "aliases": "Elise Royer; Elizabeth Royer",
+      "notes": "Wife of Jean Royer (1859), married at Lambton in 1882 according to the family account. Called Elizabeth in the p. 474 caption and Élise/Elise in the narrative. This profile preserves those source spellings without assigning an unverified parentage.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P493",
+      "name": "Achille Royer",
+      "branch": "Royer",
+      "birth_display": "1883, place disputed in Beaumont history",
+      "death_display": "1949, Beaumont history",
+      "aliases": "",
+      "notes": "Son of Jean and Élise Royer. The p. 468 account says born in Lambton; p. 475 says eldest son born in Bartlett, New Hampshire, after the 1882 marriage. Married Zélia Ouellette; the narrative gives 23 November 1915 but the p. 468 wedding caption says 1920. Their portrait has no date. Anna Marie was described as like a daughter, not a legal adoption.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P494",
+      "name": "Zélia Ouellette",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "10 October 1955, Beaumont history",
+      "aliases": "Zélia Ouellet; Zelia Ouellette",
+      "notes": "Wife of Achille Royer. The book says they had no children, but Anna Marie was like a daughter and nieces and nephews loved visiting. Zélia’s brother Father Edouard Ouellette officiated at the wedding; narrative 1915 and photo-caption 1920 conflict.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P495",
+      "name": "Adélard Royer",
+      "branch": "Royer",
+      "birth_display": "1890 or 1891, conflicting Beaumont accounts",
+      "death_display": "",
+      "aliases": "Adelard Royer",
+      "notes": "Son of Jean and Élise Royer. His own account says 1890; his parents’ story says 1891. First married Alvina/Alida Fournier, then Marie-Anne Taillefer. The book also differs over the first wedding year 1918/1920; no exact year is resolved here.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P496",
+      "name": "Marie-Anne Taillefer",
+      "branch": "Royer",
+      "birth_display": "1900, Beaumont history",
+      "death_display": "",
+      "aliases": "Marie-Anne Royer",
+      "notes": "Second wife of Adélard Royer. Her first-person account names her parents Emilien Taillefer and Mary Durocher of Montréal. The family portrait identifies their children Laurent, Paul, Roland and Rita. The preceding wife Alvina Fournier is a separate person.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P497",
+      "name": "André Royer",
+      "branch": "Royer",
+      "birth_display": "1892, Beaumont history",
+      "death_display": "25 September 1969, Beaumont history",
+      "aliases": "Andre Royer",
+      "notes": "Son of Jean and Élise Royer. Married Lucille Bilodeau 25 November 1919. The book names nine children, describes hand-clearing his land and remembers his role on the Beaumont ball team.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P498",
+      "name": "Lucille Bilodeau",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Wife of André Royer, married 25 November 1919. The account names her father Georges Bilodeau. Their family portrait on p. 471 identifies both parents and nine children.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P499",
+      "name": "Joseph Honoré Henri Royer",
+      "branch": "Royer",
+      "birth_display": "10 May 1889, Beaumont history",
+      "death_display": "January 1965, Beaumont history",
+      "aliases": "Henri Royer; Joseph Honoré Royer",
+      "notes": "Son of Jean and Élise Royer, usually called Henri. Married Colombe Gravel in 1912. The p. 476 English account gives 30 October but p. 474 gives 31 October; exact marriage day remains unresolved. The family account describes their original log house and 1936 replacement home.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P500",
+      "name": "Colombe Gravel",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Wife of Henri Royer. The family account names her parents Ulric and Joséphine Gravel and says she came west with them in 1909. She and Henri married in 1912; the day differs 30/31 October within the book.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P501",
+      "name": "Omer Royer",
+      "branch": "Royer",
+      "birth_display": "16 December 1886, Beaumont history",
+      "death_display": "9 October 1963, Beaumont history",
+      "aliases": "",
+      "notes": "Son of Jean and Élise Royer. Married Joséphine Beaudoin 25 October 1910. Their Beaumont home partly served as a grocery store before the family moved to Villeneuve in 1929. The narrative lists five children.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P502",
+      "name": "Joséphine Beaudoin",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "7 May 1950, Beaumont history",
+      "aliases": "Josephine Beaudoin; Joséphine Royer",
+      "notes": "Wife of Omer Royer. The book says she arrived as a child from Rice Lake, Wisconsin with her aunt and uncle Mr. and Mrs. Charles Morneau, and describes her as their adopted daughter elsewhere. The specific legal status is not independently verified.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P503",
+      "name": "Philippe Royer",
+      "branch": "Royer",
+      "birth_display": "22 October 1903, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Son of Jean and Élise Royer. Married Émilienne Villeneuve 17 October 1938 and farmed southeast of Beaumont. The book remembers his partnership with brother Wilfrid before his marriage.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P504",
+      "name": "Émilienne Villeneuve",
+      "branch": "Royer",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Emilienne Villeneuve; Émilienne Royer",
+      "notes": "Wife of Philippe Royer, married 17 October 1938 according to the account. The book names her parents Joseph Villeneuve and Louisia Gobeil; those two are not merged with other namesakes here.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P505",
+      "name": "Wilfrid Royer",
+      "branch": "Royer",
+      "birth_display": "1 August 1899, Beaumont history",
+      "death_display": "4 June 1958, Beaumont history",
+      "aliases": "",
+      "notes": "Son of Jean and Élise Royer. Married Elizabeth Charbonneau in 1932. Her own account on pp. 482–483 says 21 November; p. 474 says 21 October. The 1932 photo caption does not resolve the month. He farmed with his brother Philippe and served as choir director.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P506",
+      "name": "Elizabeth Charbonneau",
+      "branch": "Royer",
+      "birth_display": "16 October 1915, Beaumont history",
+      "death_display": "",
+      "aliases": "Élizabeth Charbonneau; Elizabeth Royer",
+      "notes": "Wife of Wilfrid Royer. Her account identifies parents Hermas Charbonneau and Marie-Louise Paradis, her birth at Lebret, Saskatchewan, and childhood work helping her mother at the Beaumont post office. Exact wedding month conflicts within the book.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P507",
+      "name": "Marcel Royer",
+      "branch": "Royer",
+      "birth_display": "16 January 1934, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Son of Wilfrid Royer and Elizabeth Charbonneau. Married Madeleine Lavigne 28 April 1959. Their photo names children Claude, Marc and Lucille. He describes meeting Madeleine at Vespers and his welding/mechanic work at Beaumont Garage.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P508",
+      "name": "Madeleine Lavigne",
+      "branch": "Lavigne",
+      "birth_display": "25 September 1940, Beaumont history",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Daughter of Aimé Lavigne and Jeannette Villeneuve; Amanda Lavigne’s niece. Married Marcel Royer 28 April 1959. His account remembers her talent for painting. Their portrait connects the Lavigne and Royer branches.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P509",
+      "name": "Émile St. Jacques",
+      "branch": "St. Jacques",
+      "birth_display": "12 June 1913, Beaumont history",
+      "death_display": "21 August 1934, Beaumont history",
+      "aliases": "Emile St-Jacques",
+      "notes": "Son of Joseph St. Jacques and Nellie Vallée and brother of Raymond. The book names him in their family account and identifies his inset portrait beside Joseph’s farm. The narrative says he died after an accident involving a horse.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P510",
+      "name": "Eugénie Calage",
+      "branch": "St. Jacques",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Eugénie Coffee; Eugénie Vallée",
+      "notes": "Edmond Vallée’s second wife. The book calls her the widow Eugénie Coffee, née Calage, born in Montpellier, France; she had a daughter Joséphine Coffee before this marriage. It names six children with Edmond, including Wilfrid. This is not Nellie’s mother Évangéline Picard. Earlier album use of surname Gendron is not supported by this page.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P511",
+      "name": "Wilfrid Vallée",
+      "branch": "St. Jacques",
+      "birth_display": "1905, Beaumont history",
+      "death_display": "",
+      "aliases": "Wilfrid Vallee",
+      "notes": "Son of Edmond Vallée and Eugénie Calage/Coffee, and Nellie Vallée’s paternal half-brother. Married Alma Magnan in 1926. The account names seven children and describes John Zolkivski as foster child in French/adopted in English; no legal conclusion is drawn.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
+    },
+    {
+      "id": "P512",
+      "name": "Alma Magnan",
+      "branch": "St. Jacques",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Wife of Wilfrid Vallée, married 1926. The account names her parents Charles Magnan and Anna Bérubé and remembers her sewing, weaving and breadmaking. Their fiftieth-anniversary photograph identifies the couple with family members.",
+      "source_ids": [
+        "S01"
+      ],
+      "external_ids": [],
+      "added_in": "wider-family-2026-12-02",
+      "family_scope": "Wider family"
     }
   ],
   "relationships": [
@@ -12349,6 +13383,862 @@
       "evidence_status": "Community lead",
       "locator": "NosOrigines main person 462246, own father/mother panel immediately above the main-person section. Read at exact source URL; first pair only.",
       "caveat": "Community parentage reconstruction. Original parish acts and cited PRDH documents have not been inspected. Earlier connecting links remain provisional. Names and dit aliases must not be propagated beyond the person explicitly named by this source."
+    },
+    {
+      "id": "R457",
+      "child_id": "P71",
+      "parent_id": "P448",
+      "relationship": "father",
+      "source_ids": [
+        "S35"
+      ],
+      "evidence_status": "Research article lead",
+      "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
+      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R458",
+      "child_id": "P71",
+      "parent_id": "P449",
+      "relationship": "mother",
+      "source_ids": [
+        "S35"
+      ],
+      "evidence_status": "Research article lead",
+      "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
+      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R459",
+      "child_id": "P448",
+      "parent_id": "P450",
+      "relationship": "father",
+      "source_ids": [
+        "S35"
+      ],
+      "evidence_status": "Research article lead",
+      "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
+      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R460",
+      "child_id": "P448",
+      "parent_id": "P451",
+      "relationship": "mother",
+      "source_ids": [
+        "S35"
+      ],
+      "evidence_status": "Research article lead",
+      "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
+      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R461",
+      "child_id": "P450",
+      "parent_id": "P452",
+      "relationship": "father",
+      "source_ids": [
+        "S35"
+      ],
+      "evidence_status": "Research article lead",
+      "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
+      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R462",
+      "child_id": "P450",
+      "parent_id": "P453",
+      "relationship": "mother",
+      "source_ids": [
+        "S35"
+      ],
+      "evidence_status": "Research article lead",
+      "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
+      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R463",
+      "child_id": "P385",
+      "parent_id": "P454",
+      "relationship": "father",
+      "source_ids": [
+        "S236"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Principal person ID28233; own first father/mother cards name PierreRivard36265 and CatherineTrottier36264. Parent’s own ID36265 profile identifies him as RivardditLanouette.",
+      "caveat": "Subject ID and own first parent cards verified; spouse parent cards excluded. No original act for this parentage was inspected. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R464",
+      "child_id": "P385",
+      "parent_id": "P455",
+      "relationship": "mother",
+      "source_ids": [
+        "S236"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Principal person ID28233; own first father/mother cards name PierreRivard36265 and CatherineTrottier36264. Parent’s own ID36265 profile identifies him as RivardditLanouette.",
+      "caveat": "Subject ID and own first parent cards verified; spouse parent cards excluded. No original act for this parentage was inspected. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R465",
+      "child_id": "P454",
+      "parent_id": "P456",
+      "relationship": "father",
+      "source_ids": [
+        "S237"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Principal person ID36265, own fatherNicolasRivard36170 and motherCatherineSt-Pere36171 cards; identity notes explicitly name both parents.",
+      "caveat": "Subject ID and own first parent cards verified; spouse parent cards excluded. No original act for this parentage was inspected. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R466",
+      "child_id": "P454",
+      "parent_id": "P457",
+      "relationship": "mother",
+      "source_ids": [
+        "S237"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Principal person ID36265, own fatherNicolasRivard36170 and motherCatherineSt-Pere36171 cards; identity notes explicitly name both parents.",
+      "caveat": "Subject ID and own first parent cards verified; spouse parent cards excluded. No original act for this parentage was inspected. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R467",
+      "child_id": "P456",
+      "parent_id": "P458",
+      "relationship": "father",
+      "source_ids": [
+        "S238"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "AD61, Tourouvre (Saint-Aubin), NicolasRivard baptism crop linked by FichierOrigine243563. Parents’ names read on the crop; indexed date16June 1617. The full register leaf and year context are not included in the supplied crop.",
+      "caveat": "This review supports the parent names in Nicolas’s baptism crop. Exact dates for Pierre and Jeanne remain compiled. Original images have not established the earlier Québec connecting links. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R468",
+      "child_id": "P456",
+      "parent_id": "P459",
+      "relationship": "mother",
+      "source_ids": [
+        "S238"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "AD61, Tourouvre (Saint-Aubin), NicolasRivard baptism crop linked by FichierOrigine243563. Parents’ names read on the crop; indexed date16June 1617. The full register leaf and year context are not included in the supplied crop.",
+      "caveat": "This review supports the parent names in Nicolas’s baptism crop. Exact dates for Pierre and Jeanne remain compiled. Original images have not established the earlier Québec connecting links. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+    },
+    {
+      "id": "R469",
+      "child_id": "P243",
+      "parent_id": "P460",
+      "relationship": "father",
+      "source_ids": [
+        "S240",
+        "S241",
+        "S242"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Principal 89331’s own first parent cards; 71591’s child table identifies Pierre-Joseph and his first wife Jeanne Nus.",
+      "caveat": "Original 1731 baptism not inspected. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent."
+    },
+    {
+      "id": "R470",
+      "child_id": "P243",
+      "parent_id": "P461",
+      "relationship": "mother",
+      "source_ids": [
+        "S240",
+        "S241",
+        "S242"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Principal 89331’s own first parent cards; 71591’s child table identifies Pierre-Joseph and his first wife Jeanne Nus.",
+      "caveat": "Original 1731 baptism not inspected. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent."
+    },
+    {
+      "id": "R471",
+      "child_id": "P460",
+      "parent_id": "P462",
+      "relationship": "father",
+      "source_ids": [
+        "S244",
+        "S243",
+        "S245",
+        "S241"
+      ],
+      "evidence_status": "Specialist compiled genealogy lead",
+      "locator": "Government and DCB opening identities name Thomas Cheval and Gilette Nève.",
+      "caveat": "Original 1697 baptism not viewed. Thomas’s 1669 birth and 1693 marriage remain compiled reports. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent."
+    },
+    {
+      "id": "R472",
+      "child_id": "P460",
+      "parent_id": "P463",
+      "relationship": "mother",
+      "source_ids": [
+        "S244",
+        "S243",
+        "S245",
+        "S241"
+      ],
+      "evidence_status": "Specialist compiled genealogy lead",
+      "locator": "Government and DCB opening identities name Thomas Cheval and Gilette Nève.",
+      "caveat": "Original 1697 baptism not viewed. Thomas’s 1669 birth and 1693 marriage remain compiled reports. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent."
+    },
+    {
+      "id": "R473",
+      "child_id": "P65",
+      "parent_id": "P464",
+      "relationship": "father",
+      "source_ids": [
+        "S33",
+        "S247"
+      ],
+      "evidence_status": "Original record reproduction reviewed",
+      "locator": "1634 baptism copy on Fichier Origine dossier page 1; Jehan Royer and Marie Paye visually read.",
+      "caveat": "Published cropped original entry, not a full register folio. Names corroborated by Fichier Origine 400055. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent."
+    },
+    {
+      "id": "R474",
+      "child_id": "P65",
+      "parent_id": "P465",
+      "relationship": "mother",
+      "source_ids": [
+        "S33",
+        "S247"
+      ],
+      "evidence_status": "Original record reproduction reviewed",
+      "locator": "1634 baptism copy on Fichier Origine dossier page 1; Jehan Royer and Marie Paye visually read.",
+      "caveat": "Published cropped original entry, not a full register folio. Names corroborated by Fichier Origine 400055. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent."
+    },
+    {
+      "id": "R475",
+      "child_id": "P465",
+      "parent_id": "P466",
+      "relationship": "father",
+      "source_ids": [
+        "S33",
+        "S248"
+      ],
+      "evidence_status": "Specialist compiled genealogy lead",
+      "locator": "Fichier Origine 400055 explicitly names maternal grandparents; Beaussy dossier page 3 has Marie Pais’s paragraph and baptism reproduction.",
+      "caveat": "Own baptism detail partially read; year context is not visible. Retain specialist compiled status for the full parentage claim. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent."
+    },
+    {
+      "id": "R476",
+      "child_id": "P465",
+      "parent_id": "P467",
+      "relationship": "mother",
+      "source_ids": [
+        "S33",
+        "S248"
+      ],
+      "evidence_status": "Specialist compiled genealogy lead",
+      "locator": "Fichier Origine 400055 explicitly names maternal grandparents; Beaussy dossier page 3 has Marie Pais’s paragraph and baptism reproduction.",
+      "caveat": "Own baptism detail partially read; year context is not visible. Retain specialist compiled status for the full parentage claim. Earlier connecting links remain provisional; documenting an older ancestor does not verify Darren’s entire descent."
+    },
+    {
+      "id": "R477",
+      "child_id": "P357",
+      "parent_id": "P468",
+      "relationship": "father",
+      "source_ids": [
+        "S249"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Exact principal-person 86578 checked. Own first father/mother cards name 8185 Barthélémy Gobeil and 8184 Anne-Jeanne Dionne; spouse’s parents excluded.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R478",
+      "child_id": "P357",
+      "parent_id": "P469",
+      "relationship": "mother",
+      "source_ids": [
+        "S249"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Exact principal-person 86578 checked. Own first father/mother cards name 8185 Barthélémy Gobeil and 8184 Anne-Jeanne Dionne; spouse’s parents excluded.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R479",
+      "child_id": "P468",
+      "parent_id": "P470",
+      "relationship": "father",
+      "source_ids": [
+        "S250"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Exact principal-person 8185 checked. Own first father/mother cards identify 8226 Jean Gobeil/8227 Jeanne Guyet; original 1668 baptism and 1697 marriage not inspected.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R480",
+      "child_id": "P468",
+      "parent_id": "P471",
+      "relationship": "mother",
+      "source_ids": [
+        "S250"
+      ],
+      "evidence_status": "Community lead",
+      "locator": "Exact principal-person 8185 checked. Own first father/mother cards identify 8226 Jean Gobeil/8227 Jeanne Guyet; original 1668 baptism and 1697 marriage not inspected.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R481",
+      "child_id": "P470",
+      "parent_id": "P472",
+      "relationship": "father",
+      "source_ids": [
+        "S252",
+        "S251"
+      ],
+      "evidence_status": "Specialist compiled lead",
+      "locator": "FO 241813, remarks: granddaughter Marie’s paternal grandparents Pierre Gobeil and Catherine Chaignaud; marriage 18 February 1623. NosOrigines 8226 own first-parent names agree, but does not supply linked parent IDs.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R482",
+      "child_id": "P470",
+      "parent_id": "P473",
+      "relationship": "mother",
+      "source_ids": [
+        "S252",
+        "S251"
+      ],
+      "evidence_status": "Specialist compiled lead",
+      "locator": "FO 241813, remarks: granddaughter Marie’s paternal grandparents Pierre Gobeil and Catherine Chaignaud; marriage 18 February 1623. NosOrigines 8226 own first-parent names agree, but does not supply linked parent IDs.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R483",
+      "child_id": "P472",
+      "parent_id": "P474",
+      "relationship": "father",
+      "source_ids": [
+        "S252"
+      ],
+      "evidence_status": "Specialist compiled lead",
+      "locator": "FO 241813, remarks explicitly give Pierre Gobeil as son of Michel and Vincente Benoist. Underlying French record not inspected; names only, no speculative dates.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R484",
+      "child_id": "P472",
+      "parent_id": "P475",
+      "relationship": "mother",
+      "source_ids": [
+        "S252"
+      ],
+      "evidence_status": "Specialist compiled lead",
+      "locator": "FO 241813, remarks explicitly give Pierre Gobeil as son of Michel and Vincente Benoist. Underlying French record not inspected; names only, no speculative dates.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R485",
+      "child_id": "P471",
+      "parent_id": "P476",
+      "relationship": "father",
+      "source_ids": [
+        "S253"
+      ],
+      "evidence_status": "Original record reproduction reviewed",
+      "locator": "Supplied AD 79 Jeanne baptism crop:15 November 1632; father Pierre Guiet, mother Gabrielle Roquier. Crop visually read; full register folio not supplied.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R486",
+      "child_id": "P471",
+      "parent_id": "P477",
+      "relationship": "mother",
+      "source_ids": [
+        "S253"
+      ],
+      "evidence_status": "Original record reproduction reviewed",
+      "locator": "Supplied AD 79 Jeanne baptism crop:15 November 1632; father Pierre Guiet, mother Gabrielle Roquier. Crop visually read; full register folio not supplied.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record."
+    },
+    {
+      "id": "R487",
+      "child_id": "P478",
+      "parent_id": "P11",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.379.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R488",
+      "child_id": "P478",
+      "parent_id": "P12",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.379.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R489",
+      "child_id": "P480",
+      "parent_id": "P11",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.379, 381, 382, 383.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R490",
+      "child_id": "P480",
+      "parent_id": "P12",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.379, 381, 382, 383.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R491",
+      "child_id": "P482",
+      "parent_id": "P27",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.383, 384.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R492",
+      "child_id": "P482",
+      "parent_id": "P28",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.383, 384.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R493",
+      "child_id": "P483",
+      "parent_id": "P27",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.384, 385.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R494",
+      "child_id": "P483",
+      "parent_id": "P28",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.384, 385.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R495",
+      "child_id": "P485",
+      "parent_id": "P09",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.431, 432, 433.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R496",
+      "child_id": "P485",
+      "parent_id": "P10",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.431, 432, 433.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R497",
+      "child_id": "P488",
+      "parent_id": "P485",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.432.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R498",
+      "child_id": "P488",
+      "parent_id": "P486",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.432.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R499",
+      "child_id": "P489",
+      "parent_id": "P485",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.432.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R500",
+      "child_id": "P489",
+      "parent_id": "P486",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.432.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R501",
+      "child_id": "P490",
+      "parent_id": "P485",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.432.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R502",
+      "child_id": "P490",
+      "parent_id": "P486",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.432.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R503",
+      "child_id": "P491",
+      "parent_id": "P17",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R504",
+      "child_id": "P491",
+      "parent_id": "P18",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R505",
+      "child_id": "P493",
+      "parent_id": "P491",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.468, 474, 475.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R506",
+      "child_id": "P493",
+      "parent_id": "P492",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.468, 474, 475.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R507",
+      "child_id": "P495",
+      "parent_id": "P491",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.469, 474, 475.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R508",
+      "child_id": "P495",
+      "parent_id": "P492",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.469, 474, 475.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R509",
+      "child_id": "P497",
+      "parent_id": "P491",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.471, 474, 475.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R510",
+      "child_id": "P497",
+      "parent_id": "P492",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.471, 474, 475.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R511",
+      "child_id": "P499",
+      "parent_id": "P491",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475, 476, 477.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R512",
+      "child_id": "P499",
+      "parent_id": "P492",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475, 476, 477.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R513",
+      "child_id": "P501",
+      "parent_id": "P491",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475, 478, 479.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R514",
+      "child_id": "P501",
+      "parent_id": "P492",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475, 478, 479.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R515",
+      "child_id": "P503",
+      "parent_id": "P491",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475, 479.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R516",
+      "child_id": "P503",
+      "parent_id": "P492",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475, 479.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R517",
+      "child_id": "P505",
+      "parent_id": "P491",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475, 481, 482, 483.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R518",
+      "child_id": "P505",
+      "parent_id": "P492",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.474, 475, 481, 482, 483.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R519",
+      "child_id": "P507",
+      "parent_id": "P505",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.477, 478, 483.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R520",
+      "child_id": "P507",
+      "parent_id": "P506",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.477, 478, 483.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R521",
+      "child_id": "P508",
+      "parent_id": "P478",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.379, 477, 478.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R522",
+      "child_id": "P508",
+      "parent_id": "P479",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.379, 477, 478.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R523",
+      "child_id": "P509",
+      "parent_id": "P05",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.484.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R524",
+      "child_id": "P509",
+      "parent_id": "P06",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.484.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R525",
+      "child_id": "P511",
+      "parent_id": "P15",
+      "relationship": "father",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.509, 511, 512.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
+    },
+    {
+      "id": "R526",
+      "child_id": "P511",
+      "parent_id": "P510",
+      "relationship": "mother",
+      "source_ids": [
+        "S01"
+      ],
+      "evidence_status": "Local-history supported",
+      "locator": "Beaumont history, printed pp.509, 511, 512.",
+      "caveat": "Local-history family account and caption; original parish or civil records have not been reviewed for this collateral profile. Dates refer to the 1985 source, not a current verification."
     }
   ],
   "claims": [
@@ -15499,6 +17389,186 @@
       "local_files": "",
       "evaluation": "Community parentage reconstruction. Original parish acts and cited PRDH documents have not been inspected. Earlier connecting links remain provisional. Names and dit aliases must not be propagated beyond the person explicitly named by this source. These are compiled parentage and date reports, not reviewed original acts.",
       "accessed": "2026-12-02"
+    },
+    {
+      "id": "S236",
+      "title": "NosOrigines 28233 — Francois Rivard",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=28233",
+      "locator": "Principal person ID28233; own first father/mother cards name PierreRivard36265 and CatherineTrottier36264. Parent’s own ID36265 profile identifies him as RivardditLanouette.",
+      "local_files": "",
+      "evaluation": "Subject ID and own first parent cards verified; spouse parent cards excluded. No original act for this parentage was inspected. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S237",
+      "title": "NosOrigines 36265 — Pierre Rivard dit Lanouette",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=36265",
+      "locator": "Principal person ID36265, own fatherNicolasRivard36170 and motherCatherineSt-Pere36171 cards; identity notes explicitly name both parents.",
+      "local_files": "",
+      "evaluation": "Subject ID and own first parent cards verified; spouse parent cards excluded. No original act for this parentage was inspected. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S238",
+      "title": "Nicolas Rivard baptism — Fichier Origine243563 / AD61 crop",
+      "type": "Original parish record image with compiled index",
+      "url": "https://www.fichierorigine.com/fr/repertoire/rivard/-lavigne",
+      "locator": "AD61, Tourouvre (Saint-Aubin), NicolasRivard baptism crop linked by FichierOrigine243563. Parents’ names read on the crop; indexed date16June 1617. The full register leaf and year context are not included in the supplied crop.",
+      "local_files": "",
+      "evaluation": "This review supports the parent names in Nicolas’s baptism crop. Exact dates for Pierre and Jeanne remain compiled. Original images have not established the earlier Québec connecting links. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S239",
+      "title": "Nicolas Rivard’s contract for New France",
+      "type": "Original contract copy",
+      "url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/243563.pdf",
+      "locator": "FichierOrigine243563 archival dossier, page1; NicolasRivard engagement contract. Photograph and accompanying transcription credited to AndréDufresne, dossierp.4.",
+      "local_files": "",
+      "evaluation": "Low-resolution photographed copy. The manuscript was visually inspected alongside the dossier transcription; wording and financial details rely partly on that transcription. This contract does not establish Nicolas’s parentage. Contemporary service terms are not evidence of exact arrivalday.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S240",
+      "title": "Pierre-Joseph Cheval, principal profile 89331",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=89331",
+      "locator": "Own father/mother cards before principal ID 89331. Notes distinguish baptism on 12 March 1731 from the unrecorded birth date. The child table identifies Pierre-Michel Cheval as son of Jeanne Nus, rather than later wife Catherine Gourgon.",
+      "local_files": "",
+      "evaluation": "Principal-person ID verified. Jacques-Joseph Cheval 71591 and Marie-Renée Cousineau 71592 are the parents. Original 1731 baptism and 1752 marriage not inspected.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S241",
+      "title": "Jacques-Joseph Cheval, principal profile 71591",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=71591",
+      "locator": "Own unlinked parents Thomas Cheval and Gillette Neve; principal ID 71591 verified. Own aliases: Chevalier et St-Jacques.",
+      "local_files": "",
+      "evaluation": "Separates parents from second wife Geneviève Leduc’s parents. Burial on 14 December 1757 is not the death date. First marriage and parent identities corroborated by scholarly and government biographies.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S242",
+      "title": "Marie-Renée Cousineau, principal profile 71592",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=71592",
+      "locator": "Principal ID 71592. Birth 3 September 1702; burial 7 January 1743; spouse 71591; child Pierre-Joseph 89331.",
+      "local_files": "",
+      "evaluation": "New mother for contextual identification. Her own earlier ancestry is outside this bounded main-patriline pass. Burial date is retained as burial.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S243",
+      "title": "Cheval, Jacques-Joseph — Québec cultural heritage inventory",
+      "type": "Government biographical compilation",
+      "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=25513&methode=consulter&type=pge",
+      "locator": "Person 25513; Synthèse and other names. Baptism 13 December 1697 at Saint-Nicolas, Tournai; parents Thomas Cheval and Gilette Nève; death 13 December 1757 in Montréal.",
+      "local_files": "",
+      "evaluation": "Government inventory citing DCB and archival records. Supports identity and historical aliases, not Darren’s entire descent. Its court-officer commission date of 23 December 1749 differs from DCB’s 23 September; that detail is not used.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S244",
+      "title": "Roland-J. Auger, Jacques-Joseph Cheval dit Saint-Jacques and dit Chevalier",
+      "type": "Scholarly biographical compilation",
+      "url": "https://www.biographi.ca/en/bio/cheval_jacques_joseph_3E.html",
+      "locator": "Dictionary of Canadian Biography, vol. 3, published 1974. Opening identity; marriage on 3 September 1725 to Marie-Renée Cousineau; second wife Geneviève Leduc. Cites the Saint-Laurent marriage record and Tournai Saint-Nicolas baptism of 13 December 1697.",
+      "local_files": "",
+      "evaluation": "Corroborates two parents, baptism place/date and career. This is scholarly research, not an original act. The cited original 1697 and 1725 records were not viewed here.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S245",
+      "title": "Jacques-Joseph Cheval pioneer record, authorized Fichier Origine reproduction",
+      "type": "Specialist compiled genealogy, authorized reproduction",
+      "url": "https://www.mesaieux.com/pionnier/jacques-joseph_cheval-st-jacques-chevalier/1038_0_m",
+      "locator": "Migrant 1038_0_m; updated 20 May 2025. Thomas born 7 March 1669 in Sebourg; parents married 29 June 1693 at Tournai Notre-Dame; migrant’s first mention in Canada in 1717.",
+      "local_files": "",
+      "evaluation": "Reproduced by permission of the Fédération québécoise des sociétés de généalogie. The reported 1669 and 1693 dates have not been checked in original records. Thomas’s own parents are not named. Do not confuse Thomas with his son’s 1757 death.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S246",
+      "title": "Jacques Cheval burial, 14 December 1757 — original register reproduction",
+      "type": "Original parish record reproduction reviewed",
+      "url": "https://www.geneanet.org/forum/viewtopic.php?t=852644",
+      "locator": "Attachment Cheval 1757.pdf, posted 22 December 2023 by Michel Robert (popeye2). Attributed to Archives nationales du Québec, Notre-Dame, Montréal, register vol. XI (1755–1758), folio 124 verso. One published page with a cropped entry and attribution; not the full register folio.",
+      "local_files": "",
+      "evaluation": "Visually read: Jacques Cheval, burial 14 December 1757, deceased the previous day, age 61. Supports death on 13 December and burial on 14 December. Age 61 differs from the 1697 baptism; retain it as a reported age. Does not name parents or prove Darren’s descent.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S247",
+      "title": "Isabelle Beaussy, Jean Royer research dossier",
+      "type": "Specialist genealogical research with archival reproductions",
+      "url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/400055.pdf",
+      "locator": "Three-page PDF linked from Fichier Origine 400055. Page 1 contains the 1634 baptism copy and parent names. Pages 2–3 contain compiled research. Isabelle Beaussy, December 2005; compilation credit Marcel Fournier, November 2011.",
+      "local_files": "",
+      "evaluation": "Original-record image attributed to Archives départementales de la Sarthe (AD72). Full register folio and call number are not provided. Compiler distinguishes Marie Pais from the recorded spelling Paye.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S248",
+      "title": "Isabelle Beaussy, Jean Royer five-page dossier copy",
+      "type": "Research dossier with original-record reproductions",
+      "url": "https://dubuc-landry.ca/autres/Royer-Jean-1634.pdf",
+      "locator": "Five-page version, December 2005. Page 1: Jean Royer’s 1634 baptism; page 3: Marie Pais’s 1610 baptism; page 4: Jean Pais’s 1636 burial and Louise Roumet’s 1618 burial.",
+      "local_files": "",
+      "evaluation": "Page 3 gives Marie Pais’s baptism as 8 October 1610 and names Jehan Pais and Renée Dodier. Bounded image supports names and day/month; year is not visible and remains compiler-supported. Page 4 explicitly qualifies Renée Dodier’s earlier parentage; Lucas Dodier and Louise Roumet are not added.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S249",
+      "title": "NosOrigines 86578: Barthélémy Gobeil 1705 and Marguerite Thivierge",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=86578",
+      "locator": "Main-person ID and own parent cards",
+      "local_files": "",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S250",
+      "title": "NosOrigines 8185: Barthélémy Gobeil 1668 and Anne-Jeanne Dionne",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=8185",
+      "locator": "Main-person ID and own parent cards",
+      "local_files": "",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S251",
+      "title": "NosOrigines 8226: Jean Gobeil and Jeanne Guyet",
+      "type": "Community genealogy",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=8226",
+      "locator": "Main-person ID and own parent cards",
+      "local_files": "",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S252",
+      "title": "Fichier Origine 241813: Marie Gobeil family origins",
+      "type": "Specialist genealogical compilation with original-record reproductions",
+      "url": "https://www.fichierorigine.com/fr/repertoire/gobeil-4",
+      "locator": "Parents/remarks and linked AD 79 copy; parentage reports and original images are assessed separately.",
+      "local_files": "",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "S253",
+      "title": "Fichier Origine 241986: Jeanne Guyet/Guiet baptism and family origins",
+      "type": "Specialist genealogical compilation with original-record reproductions",
+      "url": "https://www.fichierorigine.com/fr/repertoire/guyet/-guiet",
+      "locator": "Parents/remarks and linked AD 79 copy; parentage reports and original images are assessed separately.",
+      "local_files": "",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
     }
   ],
   "research_queue": [
@@ -15909,6 +17979,61 @@
       "target": "Exact own-profile locators and parent-card evidence in research-log/2026-12-02/*generation8.json.",
       "current_status": "220 added parent links are compiled Community leads. Shared ancestors reuse person IDs.",
       "purpose": "Verify parents, aliases and dates against original acts. Preserve unresolved identity bridges."
+    },
+    {
+      "person_id": "P385",
+      "issue": "Birthdate discrepancy: NosOrigines reports11April 1691; another compiled source cites baptism20April 1691. Keep current11April as a lead until originalBatiscan register checked."
+    },
+    {
+      "person_key": "ML-L5",
+      "issue": "Do not publish11November 1613 marriage as established; source provenance explicitly questioned on NosOrigines36174; current FichierOrigine index gives it but underlying record not seen."
+    },
+    {
+      "person_id": "P71",
+      "issue": "Locate and inspect Vienne parish originals: PoitiersSaint-Porchaire1701birth; Saint-Porchaire1699marriage; Saint-Porchaire1677marriage; Saint-Didier1639marriage and1676burial."
+    },
+    {
+      "person_key": "ML-L3",
+      "issue": "Nicolas/CatherineSaint-Père marriage: current FichierOrigine says before1654; community tree has older21June 1653 and before5May 1654 variants. No exactday adopted."
+    },
+    {
+      "person_keys": [
+        "GO05",
+        "GO06"
+      ],
+      "task": "Retrieve Pierre Gobeil/Catherine Chaignaud 18 February 1623 marriage/contract at Saint-Liguaire; directly test Michel/Vincente parentage and resolve Catherine’s father name."
+    },
+    {
+      "person_keys": [
+        "GO03"
+      ],
+      "task": "Retrieve Jean Gobeil 14 October 1627 baptism and 1654 marriage contract; verify how parish/datecontext corresponds to current FOrecords."
+    },
+    {
+      "person_id": "P357",
+      "task": "Retrieve Barthélémy 1705 baptism and 1727 marriage, then Barthélémy 1668 baptism/1697 marriage; references in NosOrigines remain finding leads until reviewed."
+    }
+  ],
+  "patrilineal_lines": [
+    {
+      "root_person_id": "P03",
+      "stop_note": "The Maltais line reaches Charles Malleteste in Poitiers through three newly added father generations. The French extension is reported in a researched article; the cited parish originals still need checking."
+    },
+    {
+      "root_person_id": "P10",
+      "stop_note": "The Gobeil father line reaches Michel Gobeil, named in the specialist compiler’s account of Pierre’s parentage. Michel’s own parents and dates have not been established. The last two generations are supported by compiled research; the connecting Québec generations still need original-record checks."
+    },
+    {
+      "root_person_id": "P01",
+      "stop_note": "Two new father generations reach Thomas Cheval, father of Jacques-Joseph. Thomas’s own parents have not been established. The 1757 record belongs to Jacques-Joseph, not Thomas."
+    },
+    {
+      "root_person_id": "P02",
+      "stop_note": "Jean Royer’s 1634 baptism names his father Jehan Royer and mother Marie Paye (Pais). No supported parents for the senior Jean were found; the father-to-father line stops here."
+    },
+    {
+      "root_person_id": "P04",
+      "stop_note": "Three new father generations pass through Pierre Rivard dit Lanouette and Nicolas Rivard dit Lavigne to the elder Pierre Rivard of Tourouvre. Nicolas’s baptism supports the last parent pair; earlier connecting links remain provisional."
     }
   ]
 }

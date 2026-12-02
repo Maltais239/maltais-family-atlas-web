@@ -608,5 +608,73 @@
     ],
     "query": "Sainte-Croix Quebec Canada",
     "context_note": "New paternal generation8 file: Jean-Charles Houde / Desrochers baptism1762 and marriage1783 reference a Sainte-Croix register. The extracted evidence does not explicitly name a county. Sainte-Croix de Lotbinière is plausible, but leave the search broad and mark regional identity unconfirmed until the register or explicit catalogue is checked."
+  },
+  {
+    "label": "Tourouvre, Orne, France",
+    "aliases": [
+      "Tourouvre",
+      "Tourouvre, Orne"
+    ],
+    "query": "Tourouvre au Perche Orne France",
+    "context_note": "Rivard records; the historic Tourouvre parish is now in Tourouvre-au-Perche. The search locates the town, not a particular home."
+  },
+  {
+    "label": "Poitiers, Vienne, France",
+    "aliases": [
+      "Poitiers",
+      "Poitiers, Vienne"
+    ],
+    "query": "Poitiers Vienne France",
+    "context_note": "Malteste / Malleteste research article; a town search does not identify a historic household."
+  },
+  {
+    "label": "Échiré, Deux-Sèvres, France",
+    "aliases": [
+      "Échiré",
+      "Echire"
+    ],
+    "query": "Echire Deux Sevres France",
+    "context_note": "Jeanne Guyet baptism and Pierre Guyet / Gabrielle Roquier marriage. Historic parish context is retained in each citation."
+  },
+  {
+    "label": "Saint-Liguaire, Niort, France",
+    "aliases": [
+      "Saint-Liguaire",
+      "St-Liguaire"
+    ],
+    "query": "Saint Liguaire Niort Deux Sevres France",
+    "context_note": "Gobeil family records. Saint-Liguaire is now part of Niort; no exact household location is implied."
+  },
+  {
+    "label": "Tournai, Belgium",
+    "aliases": [
+      "Tournai"
+    ],
+    "query": "Tournai Belgium",
+    "context_note": "Cheval records name historical Tournai parishes; this search opens the modern city."
+  },
+  {
+    "label": "Sebourg, Nord, France",
+    "aliases": [
+      "Sebourg"
+    ],
+    "query": "Sebourg Nord France",
+    "context_note": "Thomas Cheval birth locality reported in a specialist compilation; underlying act remains to be checked."
+  },
+  {
+    "label": "Saint-Maxire, Deux-Sèvres, France",
+    "aliases": [
+      "Saint-Maxire"
+    ],
+    "query": "Saint Maxire Deux Sevres France",
+    "context_note": "Gabrielle Roquier’s locality in the 1632 marriage reproduction; a town search, not an exact address."
+  },
+  {
+    "label": "Montpellier, France",
+    "aliases": [
+      "Montpellier"
+    ],
+    "query": "Montpellier Herault France",
+    "context_note": "Birthplace reported for Eugénie Calage/Coffee in the Beaumont book; not an independently checked birth record."
   }
 ]

@@ -1,0 +1,563 @@
+{
+  "as_of": "2026-12-02",
+  "summary": "Three extra paternal generations for each of Maltais/Malteste and Lavigne/Rivard. Twelve proposed new identities, six parent pairs. No existing exact external-ID reuse among the twelve new people. Earlier connecting uncertainties are retained.",
+  "review_status": "manually_reviewed",
+  "parent_pairs": [
+    {
+      "child_id": "P71",
+      "child_name": "François Nicolas Daniel Malteste",
+      "branch": "Maltais",
+      "parents": {
+        "father": {
+          "key": "ML-M1",
+          "name": "François Daniel Malteste",
+          "birth_display": "4 August 1679, research article",
+          "death_display": "",
+          "occupation": "Merchant and innkeeper",
+          "birth_place": "Saint-Didier, Poitiers, Vienne, France",
+          "source_url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=46",
+          "aliases": ""
+        },
+        "mother": {
+          "key": "ML-M2",
+          "name": "Marie Bruneau",
+          "birth_display": "",
+          "death_display": "",
+          "source_url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=46",
+          "aliases": ""
+        }
+      },
+      "parent_marriage_display": "31 October 1699, research article",
+      "parent_marriage_place": "Saint-Porchaire, Poitiers, France",
+      "source_url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=46",
+      "source_title": "Jeanne Maltais, Jean Baptiste Malteste, pionnier des Maltais d’Amérique",
+      "source_type": "Genealogical research article",
+      "evidence_status": "Research article lead",
+      "existing_source_id": "S35",
+      "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
+      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "child_id": "ML-M1",
+      "child_name": "François Daniel Malteste",
+      "branch": "Maltais",
+      "parents": {
+        "father": {
+          "key": "ML-M3",
+          "name": "André Malleteste",
+          "birth_display": "1 January 1653, research article",
+          "death_display": "9 May 1730, research article",
+          "birth_place": "Saint-Didier, Poitiers, Vienne, France",
+          "death_place": "Saint-Didier, Poitiers, Vienne, France",
+          "occupation": "Merchant and master furrier",
+          "source_url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=46",
+          "aliases": "André Malteste"
+        },
+        "mother": {
+          "key": "ML-M4",
+          "name": "Marie Serpault",
+          "birth_display": "",
+          "death_display": "",
+          "source_url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=46",
+          "aliases": ""
+        }
+      },
+      "parent_marriage_display": "24 November 1677, research article",
+      "parent_marriage_place": "Saint-Porchaire, Poitiers, France",
+      "source_url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=46",
+      "source_title": "Jeanne Maltais, Jean Baptiste Malteste, pionnier des Maltais d’Amérique",
+      "source_type": "Genealogical research article",
+      "evidence_status": "Research article lead",
+      "existing_source_id": "S35",
+      "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
+      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "child_id": "ML-M3",
+      "child_name": "André Malleteste",
+      "branch": "Maltais",
+      "parents": {
+        "father": {
+          "key": "ML-M5",
+          "name": "Charles Malleteste",
+          "birth_display": "",
+          "death_display": "16 April 1676, research article",
+          "death_place": "Saint-Didier, Poitiers, Vienne, France",
+          "occupation": "Merchant furrier",
+          "source_url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=46",
+          "aliases": "Charles Malteste"
+        },
+        "mother": {
+          "key": "ML-M6",
+          "name": "Nicolle Audemont",
+          "birth_display": "",
+          "death_display": "",
+          "source_url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=46",
+          "aliases": ""
+        }
+      },
+      "parent_marriage_display": "9 May 1639, research article",
+      "parent_marriage_place": "Saint-Didier, Poitiers, France",
+      "source_url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=46",
+      "source_title": "Jeanne Maltais, Jean Baptiste Malteste, pionnier des Maltais d’Amérique",
+      "source_type": "Genealogical research article",
+      "evidence_status": "Research article lead",
+      "existing_source_id": "S35",
+      "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
+      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "child_id": "P385",
+      "child_name": "Francois Rivard",
+      "branch": "Lavigne",
+      "parents": {
+        "father": {
+          "key": "ML-L1",
+          "name": "Pierre Rivard dit Lanouette",
+          "birth_display": "about 1661, community",
+          "death_display": "1 March 1724, community",
+          "source_person_id": 36265,
+          "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=36265",
+          "external_ids": [
+            "NosOrigines:36265"
+          ],
+          "aliases": "Pierre Rivard",
+          "death_place": "Batiscan, Québec, Canada"
+        },
+        "mother": {
+          "key": "ML-L2",
+          "name": "Catherine Trottier",
+          "birth_display": "about 1666, community",
+          "death_display": "2 February 1735, community; day unclear in cited act",
+          "source_person_id": 36264,
+          "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=36264",
+          "external_ids": [
+            "NosOrigines:36264"
+          ],
+          "aliases": "",
+          "notes": "The community profile explicitly notes the date in the unreviewed burial act can be read 2 or12February 1735; no original burial image reviewed."
+        }
+      },
+      "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=28233",
+      "source_title": "NosOrigines 28233 — Francois Rivard",
+      "source_type": "Community genealogy",
+      "source_person_id": 28233,
+      "evidence_status": "Community lead",
+      "locator": "Principal person ID28233; own first father/mother cards name PierreRivard36265 and CatherineTrottier36264. Parent’s own ID36265 profile identifies him as RivardditLanouette.",
+      "caveat": "Subject ID and own first parent cards verified; spouse parent cards excluded. No original act for this parentage was inspected. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "accessed": "2026-12-02",
+      "parent_marriage_display": "9 January 1685, community",
+      "parent_marriage_place": "Cap-de-la-Madeleine, Québec"
+    },
+    {
+      "child_id": "ML-L1",
+      "child_name": "Pierre Rivard dit Lanouette",
+      "branch": "Lavigne",
+      "parents": {
+        "father": {
+          "key": "ML-L3",
+          "name": "Nicolas Rivard dit Lavigne",
+          "birth_display": "Baptised 16 June 1617, Fichier Origine",
+          "death_display": "1 July 1701, compiled",
+          "source_person_id": 36170,
+          "source_url": "https://www.fichierorigine.com/fr/repertoire/rivard/-lavigne",
+          "external_ids": [
+            "NosOrigines:36170",
+            "FichierOrigine:243563"
+          ],
+          "aliases": "Nicolas Rivard; Nicolas Rivard de Lavigne; Nicolas Rivar Lavigne",
+          "birth_place": "Saint-Aubin, Tourouvre, Orne, France",
+          "death_place": "Batiscan, Québec, Canada",
+          "notes": "Baptism crop reviewed: Nicolas is named with parents Pierre Rivard and Jeanne Mullard. Exact date and parish are supplied by the Fichier Origine index; no full register page was retrieved. Fichier Origine lists marriage to Catherine Saint-Père before1654, rather than an established exact day."
+        },
+        "mother": {
+          "key": "ML-L4",
+          "name": "Catherine Saint-Père",
+          "birth_display": "Baptised 26 August 1634, community",
+          "death_display": "27 June 1709, community",
+          "source_person_id": 36171,
+          "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=36171",
+          "external_ids": [
+            "NosOrigines:36171"
+          ],
+          "aliases": "Catherine St-Pere; Catherine Saint Pere",
+          "birth_place": "Saint-Jean-d’Angély, Charente-Maritime, France",
+          "notes": "Previously married Mathurin Guillet. Her own original baptism/burial images were not inspected."
+        }
+      },
+      "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=36265",
+      "source_title": "NosOrigines 36265 — Pierre Rivard dit Lanouette",
+      "source_type": "Community genealogy",
+      "source_person_id": 36265,
+      "evidence_status": "Community lead",
+      "locator": "Principal person ID36265, own fatherNicolasRivard36170 and motherCatherineSt-Pere36171 cards; identity notes explicitly name both parents.",
+      "caveat": "Subject ID and own first parent cards verified; spouse parent cards excluded. No original act for this parentage was inspected. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "accessed": "2026-12-02",
+      "parent_marriage_display": "before1654, compiled",
+      "parent_marriage_place": "Québec; exact place unresolved"
+    },
+    {
+      "child_id": "ML-L3",
+      "child_name": "Nicolas Rivard dit Lavigne",
+      "branch": "Lavigne",
+      "parents": {
+        "father": {
+          "key": "ML-L5",
+          "name": "Pierre Rivard",
+          "birth_display": "about 1590, community",
+          "death_display": "28 February 1671, community",
+          "source_person_id": 36174,
+          "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=36174",
+          "external_ids": [
+            "NosOrigines:36174"
+          ],
+          "aliases": "",
+          "notes": "Father named in son Nicolas’s baptism crop. Dates derive from a community profile, not from that crop. Reported burial1March 1671. Do not conflate with sonPierreRivardditLanouette1661. FichierOrigine gives11November 1613 for his marriage; NosOrigines warns the source of that exact date has not been located. Do not present it as proved."
+        },
+        "mother": {
+          "key": "ML-L6",
+          "name": "Jeanne Mullard",
+          "birth_display": "Baptised 9 July 1597, compiled",
+          "death_display": "Buried 4 May 1675, community",
+          "source_person_id": 36175,
+          "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=36175",
+          "external_ids": [
+            "NosOrigines:36175"
+          ],
+          "aliases": "Jeanne Mulard",
+          "notes": "Mother named in son Nicolas’s baptism crop. Her own baptism and burial dates were not checked against original images."
+        }
+      },
+      "source_url": "https://www.fichierorigine.com/fr/repertoire/rivard/-lavigne",
+      "source_title": "Nicolas Rivard baptism — Fichier Origine243563 / AD61 crop",
+      "source_type": "Original parish record image with compiled index",
+      "evidence_status": "Original record reviewed",
+      "locator": "AD61, Tourouvre (Saint-Aubin), NicolasRivard baptism crop linked by FichierOrigine243563. Parents’ names read on the crop; indexed date16June 1617. The full register leaf and year context are not included in the supplied crop.",
+      "caveat": "This review supports the parent names in Nicolas’s baptism crop. Exact dates for Pierre and Jeanne remain compiled. Original images have not established the earlier Québec connecting links. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "accessed": "2026-12-02",
+      "source_image_url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/243563.jpg",
+      "parent_marriage_display": "before16June 1617; exact date unresolved",
+      "parent_marriage_place": "Tourouvre, Orne, France"
+    }
+  ],
+  "existing_person_updates": [
+    {
+      "person_id": "P71",
+      "birth_display": "4 March 1701, research article",
+      "death_display": "11 April 1738, research article",
+      "birth_place": "Saint-Porchaire, Poitiers, France",
+      "death_place": "Saint-Gervais-et-Saint-Protais, Béruges, Vienne, France",
+      "aliases_to_add": [
+        "François Nicholas Daniel Malteste"
+      ],
+      "source_id": "S35",
+      "note": "Article lists both death and burial on11April 1738; reported age38 does not exactly match its1701 birth date. Original act not inspected."
+    },
+    {
+      "person_id": "P72",
+      "birth_display": "12 December 1700, research article",
+      "death_display": "6 August 1783, research article",
+      "birth_place": "Notre-Dame-de-la-Petite, Poitiers, France",
+      "death_place": "Saint-Cybard, Poitiers, France",
+      "source_id": "S35",
+      "note": "The article reports parentsNicolasRolland/MarieAnneVérignault; that maternal line is outside this expansion."
+    },
+    {
+      "person_id": "P385",
+      "display_name": "François Rivard dit Lavigne",
+      "aliases_to_add": [
+        "François Rivard dit Lavigne",
+        "Francois Rivard dit Lavigne"
+      ],
+      "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=28233",
+      "note": "The own principal-person field explicitly reads Rivard dit Lavigne; this variant is source-specific rather than extrapolated from a descendant. Preserve current recorded name and unresolved date."
+    }
+  ],
+  "documents": [
+    {
+      "key": "ML-D1",
+      "title": "Nicolas Rivard’s baptism in Tourouvre",
+      "file": "/workspace/scratch/c7aa575aff0a/work/expansion2/fo-nicolas-rivard.jpg",
+      "source_url": "https://www.fichierorigine.com/fr/repertoire/rivard/-lavigne",
+      "source_image_url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/243563.jpg",
+      "kind": "Birth & baptism",
+      "label": "Original parish-record crop",
+      "person_keys": [
+        "ML-L3",
+        "ML-L5",
+        "ML-L6"
+      ],
+      "date_display": "Indexed16June 1617",
+      "locator": "FichierOrigine243563; supplied AD61 baptism crop, Tourouvre Saint-Aubin.",
+      "reading": "Names Nicolas and his parents PierreRivard and JeanneMullard. The exact date/parish are supplied by the linked index; the crop lacks a full leaf/year context.",
+      "limits": "Not a full register page. Earlier Québec connecting parentages remain provisional."
+    },
+    {
+      "key": "ML-D2",
+      "title": "Nicolas Rivard’s contract for New France",
+      "file": "/workspace/scratch/c7aa575aff0a/work/expansion2/rivard-1648-engagement.jpg",
+      "source_url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/243563.pdf",
+      "kind": "Migration & notarial",
+      "label": "Original contract copy",
+      "person_keys": [
+        "ML-L3"
+      ],
+      "date_display": "6March 1648 · Tourouvre",
+      "locator": "FichierOrigine243563 archival dossier, page1; NicolasRivard engagement contract. Photograph and accompanying transcription credited to AndréDufresne, dossierp.4.",
+      "reading": "NicolasRivard of Tourouvre contracts to serve NoëlJuchereau in NewFrance for three years. The dossier’s accompanying transcription reports66livres peryear and15livres already received.",
+      "limits": "Low-resolution photographed copy. The manuscript was visually inspected alongside the dossier transcription; wording and financial details rely partly on that transcription. This contract does not establish Nicolas’s parentage. Contemporary service terms are not evidence of exact arrivalday."
+    }
+  ],
+  "research_queue": [
+    {
+      "person_id": "P385",
+      "issue": "Birthdate discrepancy: NosOrigines reports11April 1691; another compiled source cites baptism20April 1691. Keep current11April as a lead until originalBatiscan register checked."
+    },
+    {
+      "person_key": "ML-L5",
+      "issue": "Do not publish11November 1613 marriage as established; source provenance explicitly questioned on NosOrigines36174; current FichierOrigine index gives it but underlying record not seen."
+    },
+    {
+      "person_id": "P71",
+      "issue": "Locate and inspect Vienne parish originals: PoitiersSaint-Porchaire1701birth; Saint-Porchaire1699marriage; Saint-Porchaire1677marriage; Saint-Didier1639marriage and1676burial."
+    },
+    {
+      "person_key": "ML-L3",
+      "issue": "Nicolas/CatherineSaint-Père marriage: current FichierOrigine says before1654; community tree has older21June 1653 and before5May 1654 variants. No exactday adopted."
+    }
+  ],
+  "source_checks": [
+    {
+      "id": 28233,
+      "subject_id_verified": true,
+      "local_file": "no-28233.html",
+      "principal_excerpt": "Fiche personne principale ID N o : 28233 Prénom: Francois Nom: Rivard dit Lavigne Sexe: M Occupation: Naissance: 11 avril 1691 Paroisse/ville: Batiscan Pays: Canada Inh.: 06 février 1741 - âge: 49 Paroisse/ville: Batiscan Pays: Canada Inh./Source: inh: 06-02-1741 Batiscan / prdh (JP Boucher) Information, autres enfants, notes, etc. (CT 26 Trottain) avec Marie-Madeleine Turcot Autres mariages Marie-Madeleine Turcot Batiscan, 26 fév 1712 Mariage ou union de fait Francois 33 ans & Marie-Therese-Renee 22 ans 18 septembre 1724 Champlain Canada conjoint(e) ID N o : 28232 Prénom: Marie-Therese-Renee "
+    },
+    {
+      "id": 36265,
+      "subject_id_verified": true,
+      "local_file": "no-36265.html",
+      "principal_excerpt": "Fiche personne principale ID N o : 36265 Prénom: Pierre Nom: Rivard dit Lanouette Sexe: M Occupation: Naissance: 1661 vers Paroisse/ville: Pays: Décès: 01 mars 1724 - âge: 63 Paroisse/ville: Batiscan Pays: Canada Information, autres enfants, notes, etc. Fils de Nicolas et Catherine Saint-Père (CT 09-01-1685) Cusson) avec Catherine Trottier décès selon R. Drouin et sépulture 1-3-1724 Batiscan PRDH (D. Terrault) Mariage ou union de fait Pierre 24 ans & Catherine 19 ans 09 janvier 1685 Cap-de-la-Madeleine, Ste-Marie-Madeleine, Québec Canada conjoint(e) ID N o : 36264 Prénom: Catherine Nom: Trotti"
+    },
+    {
+      "id": 36170,
+      "subject_id_verified": true,
+      "local_file": "no-36170.html",
+      "principal_excerpt": "Fiche personne principale ID N o : 36170 Prénom: Nicolas Nom: Rivard dit Lavigne Sexe: M Occupation: Capitaine de milice Baptême: 16 juin 1617 Paroisse/ville: St-Aubin de Tourouvre, Perche Pays: France Bapt./Source: bapt Fichier Origine Inh.: 01 juillet 1701 - âge: 84 Paroisse/ville: Batiscan Pays: Canada Inh./Source: Rg Nicolas Rivar Lavigne de la Côte-St-Ours Registres du presbytère, paroisse St-François-Xavier, 1680-1727 Information, autres enfants, notes, etc. Frère de Robert marié à Madeleine Guillet Engagé le 6-3-1648 par Noël Juchereau Capitaine de milice en 1697 Selon René Jetté le mar"
+    },
+    {
+      "id": 36174,
+      "subject_id_verified": true,
+      "local_file": "no-36174.html",
+      "principal_excerpt": "Fiche personne principale ID N o : 36174 Prénom: Pierre Nom: Rivard Sexe: M Occupation: Naissance: 1590 vers Paroisse/ville: Pays: France Décès: 28 février 1671 - âge: 81 Paroisse/ville: Tourouvre Pays: France Inh./Source: 1 mas 1671 Information, autres enfants, notes, etc. Note: Il n'y a pas des mariages dans les registres de Tourouvre, St-Aubin, Département Orne, France pour les années 1610 - 1615. La provenance de la date 11 novembre 1613 que FichierOrigine et par la suite PRDH affichent demeure introuvable. La date nous semble obscure, car elle ne se trouve pas dans les mémoires référencés"
+    },
+    {
+      "id": 36175,
+      "subject_id_verified": true,
+      "local_file": "no-36175.html",
+      "principal_excerpt": "Fiche personne principale ID N o : 36175 Prénom: Jeanne Nom: Mullard Sexe: F Occupation: Baptême: 09 juillet 1597 Paroisse/ville: Tourouvre Pays: France Bapt./Source: voir note Inh.: 04 mai 1675 - âge: 77 Paroisse/ville: Tourouvre Pays: France Information, autres enfants, notes, etc. Note: Toutes les informations selon document Université Caen http://www.unicaen.fr/mrsh/prefen/notices/12469nr.pdf Mariage ou union de fait Jeanne 16 ans & Pierre 23 ans 11 novembre 1613 Tourouvre, St-Aubin, Orne France conjoint(e) ID N o : 36174 Prénom: Pierre Nom: Rivard Sexe: M Occupation: Naissance: 1590 vers "
+    },
+    {
+      "id": 36264,
+      "subject_id_verified": true,
+      "local_file": "no-36264.html",
+      "principal_excerpt": "Fiche personne principale ID N o : 36264 Prénom: Catherine Nom: Trottier Sexe: F Occupation: Naissance: 1666 vers Paroisse/ville: Pays: Décès: 02 février 1735 - âge: 69 Paroisse/ville: Batiscan Pays: Canada Information, autres enfants, notes, etc. (CT 09-01-1685) Cusson décès selon R. Drouin (2 février 1735) décès selon l'acte, 2 ou 12 février 1735 (presque illisible) décès selon PRDH 2 février 1735) Mariage ou union de fait Catherine 19 ans & Pierre 24 ans 09 janvier 1685 Cap-de-la-Madeleine, Ste-Marie-Madeleine, Québec Canada conjoint(e) ID N o : 36265 Prénom: Pierre Nom: Rivard dit Lanouett"
+    },
+    {
+      "id": 36171,
+      "subject_id_verified": true,
+      "local_file": "no-36171.html",
+      "principal_excerpt": "Fiche personne principale ID N o : 36171 Prénom: Catherine Nom: St-Pere Sexe: F Occupation: Baptême: 26 août 1634 Paroisse/ville: St-Jean-d'Angély, Charente-Maritime Pays: France Bapt./Source: Bapt Fichier Origine Décès: 27 juin 1709 - âge: 74 Paroisse/ville: Batiscan Pays: Canada Inh./Source: Rg, 28 juin 1709, Catherine Saint-Père Information, autres enfants, notes, etc. Biographie / Anecdotes Acte de baptême Veuve de Mathurin Guillet SANS POSTÉRITÉ avec Mathurin Guillet En 1707, elle donne tous ses biens à son fils Jean comme donation pour qu'il prenne soin d'elle Selon Fichier Origine: Une "
+    }
+  ],
+  "stopped_at": [
+    {
+      "branch": "Maltais",
+      "person_key": "ML-M5",
+      "reason": "Three requested new paternal generations reached; no parents beyond Charles supplied by reviewed research article."
+    },
+    {
+      "branch": "Lavigne",
+      "person_key": "ML-L5",
+      "reason": "Three requested new paternal generations reached. FichierOrigine names a further ThomasRivard/JeanneChevreau pair, but it is beyond this pass and not inserted."
+    }
+  ],
+  "verification_notes": [
+    "Modern SGQ article p134 was read in text and a rendered page. It is a published research source, not a reviewed original parish act.",
+    "NosOrigines subject IDs checked against the principal-person section; parent cards selected only above that section.",
+    "Nicolas’s baptism crop visually read; parent names supported, while record date/parish depend on its index metadata.",
+    "The1648engagement contract copy was visually reviewed with its source-provided transcription.",
+    "No public full-page modern SGQ article image is proposed; link to source and concise factual summary instead.",
+    "Exact dit labels preserved: Pierre1661 is RivardditLanouette, Nicolas1617 is RivardditLavigne, elderPierre has no unverified dit suffix added."
+  ],
+  "source_audit": [
+    {
+      "file": "V44-N321.pdf",
+      "bytes": 18054210,
+      "sha256": "43f189d4a1466daa6ec727465056df4f435523345bc0d2b01e49afaa46805398"
+    },
+    {
+      "file": "fo-nicolas-rivard-dossier.pdf",
+      "bytes": 145850,
+      "sha256": "f7e7e318dd57a8b0bb82843e8de1d9e533c6f7b48f5a531dc13b0f6f028d1d48"
+    },
+    {
+      "file": "fo-nicolas-rivard.html",
+      "bytes": 62516,
+      "sha256": "1b77ae4ad134a6452a389a32ab4eef40061ecc760df9ffb016e35106d09f32d7"
+    },
+    {
+      "file": "fo-nicolas-rivard.jpg",
+      "bytes": 48150,
+      "sha256": "0700dc59ce15ae4286f4c66969cb5aee6dad9bcf6bdc39e402c412da7ff7f910"
+    },
+    {
+      "file": "fo-nicolas-rivard.txt",
+      "bytes": 2536,
+      "sha256": "7ee802b4296adfb53067e7f55e3202debda00c5e876fcdc41e0c0c01b39dd3ef"
+    },
+    {
+      "file": "maltais-2024.pdf",
+      "bytes": 21191591,
+      "sha256": "84294b1ac3e55bd735571099e084080716f0044b56648246a4fd971f24ad8f93"
+    },
+    {
+      "file": "no-28233.html",
+      "bytes": 59948,
+      "sha256": "a03f7ac4826b309e59f367a330c7ad26ad88d23b8e014cfc6b433208afab14a3"
+    },
+    {
+      "file": "no-28233.txt",
+      "bytes": 3103,
+      "sha256": "3f10a07b5cd0fe5ef51c6786482c68c408e00f7b3f5c7715013bbe90cbc16663"
+    },
+    {
+      "file": "no-36170.html",
+      "bytes": 58168,
+      "sha256": "07f69126e412fe3a3761820de874d5198be9375666bd6b11fb767c83ba155cbc"
+    },
+    {
+      "file": "no-36170.txt",
+      "bytes": 3647,
+      "sha256": "ecf243be7ac8ea79893ba674ece5e90d2dc5f83b10c2a910939908628e13cc82"
+    },
+    {
+      "file": "no-36171.html",
+      "bytes": 58215,
+      "sha256": "f00abbf86bca5468b9c7bc9910b625653645afadd9a227864d423ed5d46174ff"
+    },
+    {
+      "file": "no-36171.txt",
+      "bytes": 3654,
+      "sha256": "637a20cadb5c620b9203dc012d1dae740ffa2b31cf9eb8172ccbe0fa01dfc82c"
+    },
+    {
+      "file": "no-36174.html",
+      "bytes": 40029,
+      "sha256": "432ead25d2bcb0294aeb8c5991140193763df4553f0aea96b7d0af42864b20c0"
+    },
+    {
+      "file": "no-36174.txt",
+      "bytes": 2142,
+      "sha256": "2b5bbf686f833e5a70b4c60d3c6a6d84571519d9fb0d9c41f207abb2db49f47e"
+    },
+    {
+      "file": "no-36175.html",
+      "bytes": 40010,
+      "sha256": "6223205f6f3d50e9a1481ffcd82ccb3b4b1f174c7855b75cbe80d72e5a7fc347"
+    },
+    {
+      "file": "no-36175.txt",
+      "bytes": 2131,
+      "sha256": "92a75f245ccc6b6dcce49a7f6547107fe1bd3e9a86c766c5a85727ee9bef9533"
+    },
+    {
+      "file": "no-36264.html",
+      "bytes": 44550,
+      "sha256": "44856cdbc7b816e832593fe0d156a197d72cb9c54d49d6ebb87ecbd32a305c49"
+    },
+    {
+      "file": "no-36264.txt",
+      "bytes": 2405,
+      "sha256": "6fbfdc4932d018bf499ba58848eace5c9343f49fc83d98d1943c349e20e36fab"
+    },
+    {
+      "file": "no-36265.html",
+      "bytes": 44507,
+      "sha256": "c988be2ab2d37fafcaac249be24b2f1bd651dda32f4d8cc8fb7fa74b4d569540"
+    },
+    {
+      "file": "no-36265.txt",
+      "bytes": 2388,
+      "sha256": "4e0ee4892cb2cfa272b66688ed6972ce5debeffe64134db53752e638c65425c1"
+    },
+    {
+      "file": "rivard-1648-engagement.jpg",
+      "bytes": 239182,
+      "sha256": "baa7ceca6956597715a3a5f502849f769031a25a958145806d2739edaa259866"
+    },
+    {
+      "file": "rivard-dossier-1.png",
+      "bytes": 771276,
+      "sha256": "f04388fcd11a887777e2b51300c218bc8010f83e2e636543fda1834a9d7ebd79"
+    },
+    {
+      "file": "rivard-dossier-2.png",
+      "bytes": 940507,
+      "sha256": "05c0941b82cda8ae75badbbedf34cf07449fe78c1c868bf4b5f9f36520957eae"
+    },
+    {
+      "file": "rivard-dossier-3.png",
+      "bytes": 225425,
+      "sha256": "2c514f11a8f22ab4aaaa1ff1dba66b0e01fd4382968ef9f04777e99aa6434a35"
+    },
+    {
+      "file": "rivard-dossier-4.png",
+      "bytes": 150003,
+      "sha256": "6ad77c2d16235ee3e29021e8ad32c260934ad793fb69eefecd035a4bfc3ea2b3"
+    },
+    {
+      "file": "sgq-pdf-45.png",
+      "bytes": 366030,
+      "sha256": "ac3e62ff73b77c2ca444c227e68fecbe0eeb5beae2c9730d441f9b253c9e0dfa"
+    },
+    {
+      "file": "sgq-pdf-45.txt",
+      "bytes": 3878,
+      "sha256": "eee0ef7c94b6526fba41acaefbe5e003bd2842ce38322d2527a3d6e8d77fae76"
+    },
+    {
+      "file": "sgq-pdf-46.png",
+      "bytes": 367711,
+      "sha256": "5e9c58ec39f9d613c6fbe8952ae7a6c0067ca55baa220585d757c0353ff328d7"
+    },
+    {
+      "file": "sgq-pdf-46.txt",
+      "bytes": 5509,
+      "sha256": "10d965d96a56f3c56869de010da157f18f60e114ec4b638f3120f2e9d15f8922"
+    },
+    {
+      "file": "sgq-pdf-47.png",
+      "bytes": 372746,
+      "sha256": "2219d66d7d0745502763bd448cf0b2329d7fba6450c9830a2a032fe027fa6ddc"
+    },
+    {
+      "file": "sgq-pdf-47.txt",
+      "bytes": 5922,
+      "sha256": "c0b8a685bfc856a0174ffac1435f5b788a5a1cf13bcb2ed7f3c09796886701f2"
+    },
+    {
+      "file": "sgq-pdf-48.png",
+      "bytes": 944266,
+      "sha256": "8e8c5b03ba5a91e7cdef6942731180312f5816dbf3be57b5049fda3f3a49e97c"
+    },
+    {
+      "file": "sgq-pdf-48.txt",
+      "bytes": 1792,
+      "sha256": "c2bfb6723d217e171930500580c0a44cf79a4ccfd18a6d6606867eaab1ea987d"
+    }
+  ]
+}

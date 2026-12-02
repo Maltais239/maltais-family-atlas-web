@@ -1,0 +1,387 @@
+{
+  "as_of": "2026-12-02",
+  "summary": "Four extra Gobeil father generations, from Barthélémy 1705 to Barthélémy 1668, Jean 1627, Pierre and Michel. Eight new names on the paternal extension; two maternal-context names for Jeanne Guyet’s reviewed baptism. Earlier connecting links remain provisional.",
+  "review_status": "manually_reviewed",
+  "parent_pairs": [
+    {
+      "child_id": "P357",
+      "child_name": "Barthélémy Gobeil, baptized 1705",
+      "branch": "Maltais",
+      "parents": {
+        "father": {
+          "name": "Barthélémy Gobeil",
+          "birth_display": "21 April 1668, community",
+          "death_display": "7 February 1724, community",
+          "external_ids": [
+            "NosOrigines:8185"
+          ],
+          "aliases": "Barthelemy Gobeil",
+          "notes": "Distinguish the father born 1668 from his son Barthélémy baptized 1705 and grandson Barthélémy bornabout 1734. Community profile reports his marriage to Anne-Jeanne Dionne on 19 August 1697 at Sainte-Famille, Île d’Orléans. Underlying acts not inspected.",
+          "key": "GO01"
+        },
+        "mother": {
+          "name": "Anne-Jeanne Dionne",
+          "birth_display": "13 September 1676, community",
+          "death_display": "6 May 1737, community",
+          "external_ids": [
+            "NosOrigines:8184"
+          ],
+          "aliases": "Anne Dionne; Anne Dionne Sansoucy",
+          "notes": "Mother of Barthélémy Gobeil 1705, according to exact NosOrigines profile 86578; Sansoucy occurs as a surname variant in the spouse field. Source distinguishes birth 13 September 1676 and baptism 27 September 1676 in other historical research; original not inspected here.",
+          "key": "GO02"
+        }
+      },
+      "source_keys": [
+        "NO86578"
+      ],
+      "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=86578",
+      "source_title": "NosOrigines: Barthélémy Gobeil 1705",
+      "source_type": "Community genealogy",
+      "evidence_status": "Community lead",
+      "locator": "Exact principal-person 86578 checked. Own first father/mother cards name 8185 Barthélémy Gobeil and 8184 Anne-Jeanne Dionne; spouse’s parents excluded.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "child_id": "GO01",
+      "child_name": "Barthélémy Gobeil 1668",
+      "branch": "Maltais",
+      "parents": {
+        "father": {
+          "name": "Jean Gobeil",
+          "birth_display": "Baptized 14 October 1627, compiled",
+          "death_display": "After 28 June 1702, compiled",
+          "external_ids": [
+            "NosOrigines:8226"
+          ],
+          "aliases": "",
+          "notes": "Husband of Jeanne Guyet/Guiet and proposed father of Barthélémy 1668. Compiled research places his baptism at Saint-Liguaire, now Niort, France. Fichier Origine 241813 identifies his own parents and grandparents through the entry for his daughter Marie. Their family migration is reported as 1665. The original 1655 baptism of daughter Marie visibly names Jehan Gobeil and Jeanne Guyet; no 1627 baptism image was reviewed.",
+          "key": "GO03"
+        },
+        "mother": {
+          "name": "Jeanne Guyet",
+          "birth_display": "Baptized 15 November 1632",
+          "death_display": "After 13 August 1697, Fichier Origine",
+          "external_ids": [
+            "NosOrigines:8227",
+            "FichierOrigine:241986"
+          ],
+          "aliases": "Jeanne Guiet; Jeanne Guillet; Jeanne Guyot",
+          "notes": "Wife of Jean Gobeil. Supplied AD 79 baptism crop visibly names Jeanne, Pierre Guiet and Gabrielle Roquier and gives 15 November 1632. Fichier Origine reports their 1654 marriage at Saint-Liguaire and 1665 migration. Baptism is not an independently proved birth date; death is a lower bound, not an exact date.",
+          "key": "GO04"
+        }
+      },
+      "source_keys": [
+        "NO8185"
+      ],
+      "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=8185",
+      "source_title": "NosOrigines: Barthélémy Gobeil 1668",
+      "source_type": "Community genealogy",
+      "evidence_status": "Community lead",
+      "locator": "Exact principal-person 8185 checked. Own first father/mother cards identify 8226 Jean Gobeil/8227 Jeanne Guyet; original 1668 baptism and 1697 marriage not inspected.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "child_id": "GO03",
+      "child_name": "Jean Gobeil 1627",
+      "branch": "Maltais",
+      "parents": {
+        "father": {
+          "name": "Pierre Gobeil",
+          "birth_display": "",
+          "death_display": "",
+          "external_ids": [],
+          "aliases": "",
+          "notes": "Compiled father of Jean Gobeil 1627 and husband of Catherine Chaignaud. Fichier Origine 241813’s remarks for granddaughter Marie identify Pierre’s parents Michel Gobeil/Vincente Benoist and report marriage 18 February 1623 at Saint-Liguaire. No invented 1603 birth date or exact death date is assigned. Underlying 1623 act not inspected.",
+          "key": "GO05"
+        },
+        "mother": {
+          "name": "Catherine Chaignaud",
+          "birth_display": "",
+          "death_display": "",
+          "external_ids": [],
+          "aliases": "Catherine Chaigneau",
+          "notes": "Compiled mother of Jean Gobeil 1627. Married Pierre Gobeil on 18 February 1623 according to Fichier Origine 241813. Her father is inconsistently named Guillaume versus Samuel in compiled accounts; her own parents are deliberately not added in this bounded pass.",
+          "key": "GO06"
+        }
+      },
+      "source_keys": [
+        "FO241813",
+        "NO8226"
+      ],
+      "source_url": "https://www.fichierorigine.com/fr/repertoire/gobeil-4",
+      "source_title": "Fichier Origine 241813: Marie Gobeil family origins",
+      "source_type": "Specialist genealogical compilation",
+      "evidence_status": "Specialist compiled lead",
+      "locator": "FO 241813, remarks: granddaughter Marie’s paternal grandparents Pierre Gobeil and Catherine Chaignaud; marriage 18 February 1623. NosOrigines 8226 own first-parent names agree, but does not supply linked parent IDs.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "child_id": "GO05",
+      "child_name": "Pierre Gobeil",
+      "branch": "Maltais",
+      "parents": {
+        "father": {
+          "name": "Michel Gobeil",
+          "birth_display": "",
+          "death_display": "",
+          "external_ids": [],
+          "aliases": "",
+          "notes": "Named as the father of Pierre Gobeil in Fichier Origine 241813, entry for Pierre’s granddaughter Marie. No birth/death dates or parents established. This is a qualified compiled extension, not a reviewed original act.",
+          "key": "GO07"
+        },
+        "mother": {
+          "name": "Vincente Benoist",
+          "birth_display": "",
+          "death_display": "",
+          "external_ids": [],
+          "aliases": "",
+          "notes": "Named as the mother of Pierre Gobeil in Fichier Origine 241813. No birth/death dates or parents established. The spelling is retained as reported by the compiler.",
+          "key": "GO08"
+        }
+      },
+      "source_keys": [
+        "FO241813"
+      ],
+      "source_url": "https://www.fichierorigine.com/fr/repertoire/gobeil-4",
+      "source_title": "Fichier Origine 241813: Marie Gobeil family origins",
+      "source_type": "Specialist genealogical compilation",
+      "evidence_status": "Specialist compiled lead",
+      "locator": "FO 241813, remarks explicitly give Pierre Gobeil as son of Michel and Vincente Benoist. Underlying French record not inspected; names only, no speculative dates.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "context_parent_pairs": [
+    {
+      "child_id": "GO04",
+      "child_name": "Jeanne Guyet/Guiet 1632",
+      "branch": "Maltais",
+      "parents": {
+        "father": {
+          "name": "Pierre Guyet",
+          "birth_display": "",
+          "death_display": "",
+          "external_ids": [
+            "NosOrigines:1560864"
+          ],
+          "aliases": "Pierre Guiet; Pierre Guyot",
+          "notes": "Father of Jeanne 1632, named in her reviewed baptism crop. The reviewed 1632 marriage reproduction calls him a maréchal and widower of Jeanne Bon and records Gabrielle Roquier as his new wife. No unsupported 1610 birth estimate is assigned.",
+          "key": "GO09"
+        },
+        "mother": {
+          "name": "Gabrielle Roquier",
+          "birth_display": "Baptized 7 March 1607, Fichier Origine",
+          "death_display": "",
+          "external_ids": [
+            "NosOrigines:1560865"
+          ],
+          "aliases": "",
+          "notes": "Mother of Jeanne 1632, named in her reviewed baptism crop. The reviewed 21 January 1632 marriage reproduction identifies her as the widow of Jacques Rambault, parish of Saint-Maxire. Her 1607 baptism date comes from Fichier Origine; its original image was not inspected. No unsupported 1610 birth estimate is assigned.",
+          "key": "GO10"
+        }
+      },
+      "source_keys": [
+        "FO241986"
+      ],
+      "source_url": "https://www.fichierorigine.com/fr/repertoire/guyet/-guiet",
+      "source_title": "Fichier Origine 241986: Jeanne Guyet/Guiet",
+      "source_type": "Specialist genealogical compilation",
+      "evidence_status": "Original record reproduction reviewed",
+      "locator": "Supplied AD 79 Jeanne baptism crop:15 November 1632; father Pierre Guiet, mother Gabrielle Roquier. Crop visually read; full registerfolio not supplied.",
+      "caveat": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "sources": [
+    {
+      "key": "NO86578",
+      "title": "NosOrigines 86578: Barthélémy Gobeil 1705 and Marguerite Thivierge",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=86578",
+      "type": "Community genealogy",
+      "locator": "Main-person ID and own parent cards",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "NO8185",
+      "title": "NosOrigines 8185: Barthélémy Gobeil 1668 and Anne-Jeanne Dionne",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=8185",
+      "type": "Community genealogy",
+      "locator": "Main-person ID and own parent cards",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "NO8226",
+      "title": "NosOrigines 8226: Jean Gobeil and Jeanne Guyet",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=8226",
+      "type": "Community genealogy",
+      "locator": "Main-person ID and own parent cards",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "FO241813",
+      "title": "Fichier Origine 241813: Marie Gobeil family origins",
+      "url": "https://www.fichierorigine.com/fr/repertoire/gobeil-4",
+      "type": "Specialist genealogical compilation with original-record reproductions",
+      "locator": "Parents/remarks and linked AD 79 copy; parentage reports and original images are assessed separately.",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "FO241986",
+      "title": "Fichier Origine 241986: Jeanne Guyet/Guiet baptism and family origins",
+      "url": "https://www.fichierorigine.com/fr/repertoire/guyet/-guiet",
+      "type": "Specialist genealogical compilation with original-record reproductions",
+      "locator": "Parents/remarks and linked AD 79 copy; parentage reports and original images are assessed separately.",
+      "evaluation": "Earlier links connecting Alice Gobeil to these ancestors retain their existing uncertainty. A baptism date is not automatically a birth date. Compiled parentage is not upgraded merely because another generation has an original record.",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "documents": [
+    {
+      "key": "GO-D1",
+      "title": "Jeanne Guyet’s baptism at Échiré",
+      "file": "/workspace/scratch/c7aa575aff0a/work/expansion2/gobeil-documents/Jeanne-Guyet-Baptism-1632.jpg",
+      "source_keys": [
+        "FO241986"
+      ],
+      "source_url": "https://www.fichierorigine.com/fr/repertoire/guyet/-guiet",
+      "source_image_url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/241986.jpg",
+      "kind": "Birth & baptism",
+      "label": "Original parish-record crop",
+      "person_keys": [
+        "GO04",
+        "GO09",
+        "GO10"
+      ],
+      "date_display": "15 November 1632 · Échiré, Notre-Dame",
+      "locator": "Fichier Origine 241986, supplied AD 79 baptism copy. Cropped entry; full registerfolio reference not supplied by the index.",
+      "reading": "The entry names Jeanne, daughter of Pierre Guiet and Gabrielle Roquier, and visibly dates the baptism 15 November 1632. Handwriting is partly faint; no full transcription is claimed.",
+      "limits": "Supplied record crop, not full registerfolio. Baptism date does not establish a distinct birth date. This supports Jeanne’s parents, not the entire connecting route from Alice.",
+      "sha256": "b9670e09957c3486b886234c79c2fd2db1689a1ea49fdd2f78103432a162e3b2",
+      "byte_count": 169818
+    },
+    {
+      "key": "GO-D2",
+      "title": "Marie Gobeil’s baptism names Jean and Jeanne",
+      "file": "/workspace/scratch/c7aa575aff0a/work/expansion2/gobeil-documents/Marie-Gobeil-Baptism-1655-parents.jpg",
+      "source_keys": [
+        "FO241813"
+      ],
+      "source_url": "https://www.fichierorigine.com/fr/repertoire/gobeil-4",
+      "source_image_url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/241813.jpg",
+      "kind": "Birth & baptism",
+      "label": "Original parish-record crop",
+      "person_keys": [
+        "GO03",
+        "GO04"
+      ],
+      "date_display": "25 January 1655 · Saint-Liguaire",
+      "locator": "Fichier Origine 241813; supplied AD 79 baptism copy for Marie Gobeil, daughter of Jean Gobeil and Jeanne Guyet.",
+      "reading": "The contemporary baptism entry names Marie and her parents Jehan Gobeil and Jeanne Guyet. The supplied copy corroborates that couple in France; the child Marie is not added to the direct paternal line.",
+      "limits": "Cropped entry, not full registerfolio. The day/month are readable; the exact 1655 year and parish identification are supplied by the linked specialist index. It does not name Pierre Gobeil or Michel Gobeil.",
+      "sha256": "8f9c3ea07b6a69d7dbc46b7fdd159d58703df06717784149ec29e470560cc7fa",
+      "byte_count": 90842
+    },
+    {
+      "key": "GO-D3",
+      "title": "Jeanne’s parents marry at Échiré · source page",
+      "file": "/workspace/scratch/c7aa575aff0a/work/expansion2/gobeil-documents/Pierre-Guyet-Gabrielle-Roquier-Marriage-1632-source.jpg",
+      "source_keys": [
+        "FO241986"
+      ],
+      "source_url": "https://www.fichierorigine.com/fr/repertoire/guyet/-guiet",
+      "source_image_url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/241986_DA.pdf",
+      "kind": "Marriage & indexes",
+      "label": "Archival research dossier",
+      "person_keys": [
+        "GO09",
+        "GO10",
+        "GO04"
+      ],
+      "date_display": "21 January 1632 · Échiré, Notre-Dame · dossier p.2",
+      "locator": "AD 79, Échiré, Mariages 1621–1667, E dépôt 72 /2 E 106-2, image 10/64; FO 241986 archival dossier, page 2, provided by David Bourgeois and André Desaulniers-Hébert.",
+      "reading": "A source page preserves two fragments of the original 21 January 1632 marriage and its archive reference. The fragments name Pierre Guyet, a maréchal and widower of Jeanne Bon, and Gabrielle Roquier, widow of Jacques Rambault. Jeanne is their daughter in the separate baptism entry later that year.",
+      "limits": "Modern source page containing original-record reproductions, not an intact registerfolio. This marriage alone does not name Jeanne as their child.",
+      "group": "guyet-1632-marriage",
+      "page": 1,
+      "pageCount": 2,
+      "sha256": "e6039df23f0b159374e2d6c8a5e0d2558acfd292698a934db79d79a314d2b1b0",
+      "byte_count": 226837
+    },
+    {
+      "key": "GO-D4",
+      "title": "Jeanne’s parents marry at Échiré · record detail",
+      "file": "/workspace/scratch/c7aa575aff0a/work/expansion2/gobeil-documents/Pierre-Guyet-Gabrielle-Roquier-Marriage-1632-detail.jpg",
+      "source_keys": [
+        "FO241986"
+      ],
+      "source_url": "https://www.fichierorigine.com/fr/repertoire/guyet/-guiet",
+      "source_image_url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/241986_DA.pdf",
+      "kind": "Marriage & indexes",
+      "label": "Original parish-record detail",
+      "person_keys": [
+        "GO09",
+        "GO10"
+      ],
+      "date_display": "21 January 1632 · Échiré, Notre-Dame",
+      "locator": "Two native archival fragments extracted from FO 241986 dossier page 2, placed vertically without resampling; AD 79 marriage image 10/64.",
+      "reading": "The first fragment identifies Pierre Guyet and Gabrielle Roquier and their previous spouses; the second continues the marriage entry and witnesses. It is not a complete transcription.",
+      "limits": "A two-fragment extraction, not a full original registerpage. Refer to the preceding source page for archivecitation and context.",
+      "group": "guyet-1632-marriage",
+      "page": 2,
+      "pageCount": 2,
+      "sha256": "eba37891c27d43cd9e7ddede99ad632567b13edb9154effca674c0132e6b9c4c",
+      "byte_count": 91297
+    }
+  ],
+  "existing_person_updates": [
+    {
+      "person_id": "P357",
+      "birth_display": "Baptized 25 July 1705, community",
+      "note": "Exact NosOrigines 86578 labels 25 July 1705 as Baptême, not Naissance; preserve baptism versus birth distinction.",
+      "source_keys": [
+        "NO86578"
+      ]
+    }
+  ],
+  "stopped_at": [
+    {
+      "root_person_id": "P10",
+      "terminal_key": "GO07",
+      "stop_note": "The Gobeil father line reaches Michel Gobeil, named in the specialist compiler’s account of Pierre’s parentage. Michel’s own parents and dates have not been established. The last two generations are supported by compiled research; the connecting Québec generations still need original-record checks."
+    }
+  ],
+  "research_queue": [
+    {
+      "person_keys": [
+        "GO05",
+        "GO06"
+      ],
+      "task": "Retrieve Pierre Gobeil/Catherine Chaignaud 18 February 1623 marriage/contract at Saint-Liguaire; directly test Michel/Vincente parentage and resolve Catherine’s father name."
+    },
+    {
+      "person_keys": [
+        "GO03"
+      ],
+      "task": "Retrieve Jean Gobeil 14 October 1627 baptism and 1654 marriage contract; verify how parish/datecontext corresponds to current FOrecords."
+    },
+    {
+      "person_id": "P357",
+      "task": "Retrieve Barthélémy 1705 baptism and 1727 marriage, then Barthélémy 1668 baptism/1697 marriage; references in NosOrigines remain finding leads until reviewed."
+    }
+  ],
+  "verification_notes": [
+    "No exact external-ID matches were found among the existing 447 identities for these 10 proposed people.",
+    "Do not merge the three successive men named Barthélémy:1705(current P 357),1668(new GO 01),and about 1734(current P 189).",
+    "No dates are invented for Pierre Gobeil,Michel Gobeil,Catherine Chaignaud or Vincente Benoist.",
+    "NosOrigines principal 86578 labels 25 July 1705 as Baptême; a corrected existing display is suggested.",
+    "Jeanne Guyet’s baptism was visually read and names Pierre Guiet and Gabrielle Roquier. It supports this specific local parentage only.",
+    "Gobeil gains four father generations; the two oldest men lack dates. Do not claim the line is definitively the farthest solely from that count."
+  ]
+}

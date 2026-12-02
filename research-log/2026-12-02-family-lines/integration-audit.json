@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-02",
+  "new_people": [
+    "P448",
+    "P449",
+    "P450",
+    "P451",
+    "P452",
+    "P453",
+    "P454",
+    "P455",
+    "P456",
+    "P457",
+    "P458",
+    "P459",
+    "P460",
+    "P461",
+    "P462",
+    "P463",
+    "P464",
+    "P465",
+    "P466",
+    "P467",
+    "P468",
+    "P469",
+    "P470",
+    "P471",
+    "P472",
+    "P473",
+    "P474",
+    "P475",
+    "P476",
+    "P477",
+    "P478",
+    "P479",
+    "P480",
+    "P481",
+    "P482",
+    "P483",
+    "P484",
+    "P485",
+    "P486",
+    "P487",
+    "P488",
+    "P489",
+    "P490",
+    "P491",
+    "P492",
+    "P493",
+    "P494",
+    "P495",
+    "P496",
+    "P497",
+    "P498",
+    "P499",
+    "P500",
+    "P501",
+    "P502",
+    "P503",
+    "P504",
+    "P505",
+    "P506",
+    "P507",
+    "P508",
+    "P509",
+    "P510",
+    "P511",
+    "P512"
+  ],
+  "new_parent_links": [
+    "R457",
+    "R458",
+    "R459",
+    "R460",
+    "R461",
+    "R462",
+    "R463",
+    "R464",
+    "R465",
+    "R466",
+    "R467",
+    "R468",
+    "R469",
+    "R470",
+    "R471",
+    "R472",
+    "R473",
+    "R474",
+    "R475",
+    "R476",
+    "R477",
+    "R478",
+    "R479",
+    "R480",
+    "R481",
+    "R482",
+    "R483",
+    "R484",
+    "R485",
+    "R486",
+    "R487",
+    "R488",
+    "R489",
+    "R490",
+    "R491",
+    "R492",
+    "R493",
+    "R494",
+    "R495",
+    "R496",
+    "R497",
+    "R498",
+    "R499",
+    "R500",
+    "R501",
+    "R502",
+    "R503",
+    "R504",
+    "R505",
+    "R506",
+    "R507",
+    "R508",
+    "R509",
+    "R510",
+    "R511",
+    "R512",
+    "R513",
+    "R514",
+    "R515",
+    "R516",
+    "R517",
+    "R518",
+    "R519",
+    "R520",
+    "R521",
+    "R522",
+    "R523",
+    "R524",
+    "R525",
+    "R526"
+  ],
+  "key_map": {
+    "ML-M1": "P448",
+    "ML-M2": "P449",
+    "ML-M3": "P450",
+    "ML-M4": "P451",
+    "ML-M5": "P452",
+    "ML-M6": "P453",
+    "ML-L1": "P454",
+    "ML-L2": "P455",
+    "ML-L3": "P456",
+    "ML-L4": "P457",
+    "ML-L5": "P458",
+    "ML-L6": "P459",
+    "CHEVAL71591": "P460",
+    "COUSINEAU71592": "P461",
+    "CHEVAL_THOMAS": "P462",
+    "NEVE_GILETTE": "P463",
+    "ROYER_JEAN_SENIOR": "P464",
+    "PAIS_MARIE": "P465",
+    "PAIS_JEAN": "P466",
+    "DODIER_RENEE": "P467",
+    "GO01": "P468",
+    "GO02": "P469",
+    "GO03": "P470",
+    "GO04": "P471",
+    "GO05": "P472",
+    "GO06": "P473",
+    "GO07": "P474",
+    "GO08": "P475",
+    "GO09": "P476",
+    "GO10": "P477",
+    "C-AIME-LAVIGNE": "P478",
+    "C-JEANNETTE-VILLENEUVE": "P479",
+    "C-RENE-LAVIGNE": "P480",
+    "C-CARMELINE-BERUBE": "P481",
+    "C-AMEDE-LEBLANC": "P482",
+    "C-ARTHUR-LEBLANC": "P483",
+    "C-GRAZIELLA-HINSE": "P484",
+    "C-ERNEST-MALTAIS": "P485",
+    "C-BLANCHE-BILODEAU": "P486",
+    "C-FRANCOISE-DESAULNIERS": "P487",
+    "C-HECTOR-MALTAIS": "P488",
+    "C-ADELARD-MALTAIS": "P489",
+    "C-HENRI-MALTAIS": "P490",
+    "C-JEAN-ROYER-1859": "P491",
+    "C-ELISE-ROYER": "P492",
+    "C-ACHILLE-ROYER": "P493",
+    "C-ZELIA-OUELLETTE": "P494",
+    "C-ADELARD-ROYER": "P495",
+    "C-MARIEANNE-TAILLEFER": "P496",
+    "C-ANDRE-ROYER": "P497",
+    "C-LUCILLE-BILODEAU": "P498",
+    "C-HENRI-ROYER": "P499",
+    "C-COLOMBE-GRAVEL": "P500",
+    "C-OMER-ROYER": "P501",
+    "C-JOSEPHINE-BEAUDOIN": "P502",
+    "C-PHILIPPE-ROYER": "P503",
+    "C-EMILIENNE-VILLENEUVE": "P504",
+    "C-WILFRID-ROYER": "P505",
+    "C-ELIZABETH-CHARBONNEAU": "P506",
+    "C-MARCEL-ROYER": "P507",
+    "C-MADELEINE-LAVIGNE": "P508",
+    "C-EMILE-STJACQUES": "P509",
+    "C-EUGENIE-CALAGE": "P510",
+    "C-WILFRID-VALLEE": "P511",
+    "C-ALMA-MAGNAN": "P512"
+  },
+  "image_files": [
+    {
+      "file": "fo-nicolas-rivard.jpg",
+      "sha256": "0700dc59ce15ae4286f4c66969cb5aee6dad9bcf6bdc39e402c412da7ff7f910",
+      "bytes": 48150
+    },
+    {
+      "file": "rivard-1648-engagement.jpg",
+      "sha256": "baa7ceca6956597715a3a5f502849f769031a25a958145806d2739edaa259866",
+      "bytes": 239182
+    },
+    {
+      "file": "Jacques-Cheval-burial-1757-detail.jpg",
+      "sha256": "48daacf8971061f13f6d717dae30ffa22c66d4a263ea825ff330067ed4b10ee8",
+      "bytes": 88471
+    },
+    {
+      "file": "Jacques-Cheval-burial-1757-source-page1.jpg",
+      "sha256": "1b9689a2feeca53de754436ad987ea5b74180c5de9a1a73d3f1f2e92541d3f85",
+      "bytes": 136101
+    },
+    {
+      "file": "Jean-Royer-baptism-1634-detail.png",
+      "sha256": "531a65557d3678dcca67117b6d3b1d41d072365c2a3d348c4352c611b35248bb",
+      "bytes": 199697
+    },
+    {
+      "file": "Marie-Pais-baptism-1610-detail.png",
+      "sha256": "2a549396662800328af3da34eb7a247fa74e3abe3702d32d23f5c606f11430a9",
+      "bytes": 120312
+    },
+    {
+      "file": "Jeanne-Guyet-Baptism-1632.jpg",
+      "sha256": "b9670e09957c3486b886234c79c2fd2db1689a1ea49fdd2f78103432a162e3b2",
+      "bytes": 169818
+    },
+    {
+      "file": "Marie-Gobeil-Baptism-1655-parents.jpg",
+      "sha256": "8f9c3ea07b6a69d7dbc46b7fdd159d58703df06717784149ec29e470560cc7fa",
+      "bytes": 90842
+    },
+    {
+      "file": "Pierre-Guyet-Gabrielle-Roquier-Marriage-1632-source.jpg",
+      "sha256": "e6039df23f0b159374e2d6c8a5e0d2558acfd292698a934db79d79a314d2b1b0",
+      "bytes": 226837
+    },
+    {
+      "file": "Pierre-Guyet-Gabrielle-Roquier-Marriage-1632-detail.jpg",
+      "sha256": "eba37891c27d43cd9e7ddede99ad632567b13edb9154effca674c0132e6b9c4c",
+      "bytes": 91297
+    },
+    {
+      "file": "beaumont-379-aime-lavigne-family.jpg",
+      "sha256": "cbb29cf1dcd97190ad8ff3b4da797f1717d907797b8881fbd68f08ea6bc21cc3",
+      "bytes": 283969
+    },
+    {
+      "file": "beaumont-382-rene-lavigne-family.jpg",
+      "sha256": "ce793a7560ea8ad1f1f3acec83275a1c2294d5fb1ecd4ae4d0527bae1ab6cb1f",
+      "bytes": 448096
+    },
+    {
+      "file": "beaumont-384-amede-leblanc-bicycle.jpg",
+      "sha256": "70ac2644a1ed1e373fecafed205687a963ddc6fd58843805339489b79a80e57e",
+      "bytes": 193322
+    },
+    {
+      "file": "beaumont-385-arthur-leblanc-family.jpg",
+      "sha256": "ae1cee44a64daecf35f2dcdeb27a06b6b8ca4aee57ca97f65b2f2392f610a274",
+      "bytes": 231209
+    },
+    {
+      "file": "beaumont-432-ernest-blanche-wedding.jpg",
+      "sha256": "841d66bba6229d90eaf552bcaa6dc0b3dd871d5e7f5695e462f674ffc65867fa",
+      "bytes": 343641
+    },
+    {
+      "file": "beaumont-432-ernest-maltais-sons.jpg",
+      "sha256": "8bbb072812600779bb5e10f376a12d767337e6f1d4e5169d9087097c099df07e",
+      "bytes": 314319
+    },
+    {
+      "file": "beaumont-432-ernest-francoise-bobby.jpg",
+      "sha256": "6681d9156ee2f0c04bd68e1367328f9e7f0f10e066ee4a8dcd27d29336e9e3ba",
+      "bytes": 206539
+    },
+    {
+      "file": "beaumont-468-achille-zelia-royer.jpg",
+      "sha256": "ff3880469ad121d3613d2588cbd24025337d03a88eb44955260b4fc7253a4f54",
+      "bytes": 323690
+    },
+    {
+      "file": "beaumont-469-adelard-marieanne-family.jpg",
+      "sha256": "00689c71c60c82216d1391b515ac6d0ff026582b8de34c16bf38643e770bf819",
+      "bytes": 275899
+    },
+    {
+      "file": "beaumont-471-andre-lucille-family.jpg",
+      "sha256": "f6890ce00628f3c07c8eda89e94d9773b63587142d0e28076ed3e757db22fce1",
+      "bytes": 541365
+    },
+    {
+      "file": "beaumont-474-jean-elise-family.jpg",
+      "sha256": "a42accd79814f19d72b71cc136de277028fbdbcc2678509c0e41077fc58c65fe",
+      "bytes": 390385
+    },
+    {
+      "file": "beaumont-476-henri-colombe-family.jpg",
+      "sha256": "cd72de9c1f1aabc1119dce47f7e71db5411afc57d8bd08bca505784c0d09b948",
+      "bytes": 191175
+    },
+    {
+      "file": "beaumont-477-marcel-madeleine-family.jpg",
+      "sha256": "812c50aab32103e9f59cc2d52cda499b5f15d27b534a9bf6e46fb33bc9227b10",
+      "bytes": 592947
+    },
+    {
+      "file": "beaumont-478-omer-josephine-royer.jpg",
+      "sha256": "da0762c7e7fb91db2d7c50ae25375c85e6cf2221e7db5f41be61a02c421725ca",
+      "bytes": 245807
+    },
+    {
+      "file": "beaumont-479-philippe-emilienne-royer.jpg",
+      "sha256": "5fe6ad88011111109ed7d5db3ae21f02df5bdd6a79b6582f531f35277d46c348",
+      "bytes": 298792
+    },
+    {
+      "file": "beaumont-482-wilfrid-elizabeth-wedding.jpg",
+      "sha256": "e0961fe040b18a68830b0a88c4954eb652088de7224e512a4a483634c3a034a4",
+      "bytes": 610851
+    },
+    {
+      "file": "beaumont-483-wilfrid-elizabeth-family.jpg",
+      "sha256": "d3968d626c513d278ce1f503dd76cd25b6073306846b4d3622f945a9837b23eb",
+      "bytes": 369971
+    },
+    {
+      "file": "beaumont-484-emile-stjacques-farm.jpg",
+      "sha256": "e61aedf337187c502ed8333e3c3f5bb9391c5db2e3a5e0a8b0c1d7f0ae7ad662",
+      "bytes": 436603
+    },
+    {
+      "file": "beaumont-511-wilfrid-alma-vallee-wedding.jpg",
+      "sha256": "bee7663fec5a4f7280491ce97c5719f7d35de973e98bf807bea3d930d5d2d9b2",
+      "bytes": 292732
+    },
+    {
+      "file": "beaumont-512-wilfrid-alma-anniversary.jpg",
+      "sha256": "caf0e096ed7604688424c4f1f50054429a42776e053f426150d832299ecb4ebb",
+      "bytes": 253165
+    },
+    {
+      "file": "book-386.jpg",
+      "sha256": "bf40cf6b116483915035e6b31290ed13f8e5c95ca4e20145f0f25aa2294fd835",
+      "bytes": 671106
+    },
+    {
+      "file": "book-387.jpg",
+      "sha256": "a24e71599aab00f315ccc0825bfeacf3399d86a340bc0e06ea9c8ba7e116517f",
+      "bytes": 862414
+    },
+    {
+      "file": "book-388.jpg",
+      "sha256": "268779f599eb4b80b4d34d787cb00f9566fa50bfca096148e82b6788f0ae5ef5",
+      "bytes": 623111
+    },
+    {
+      "file": "book-389.jpg",
+      "sha256": "27a0656cbf27f3a3c79ce5b9ba68292e06dd1eb4511eaf5477304b7a5c64f047",
+      "bytes": 821357
+    },
+    {
+      "file": "book-472.jpg",
+      "sha256": "40bc274aa960f512444d6ca4df40ff64679a2b51d8875e89ad06f65de6bd4fda",
+      "bytes": 782775
+    },
+    {
+      "file": "book-475.jpg",
+      "sha256": "ffaae2a1811a2e781f5f92101d01fe797c7e3790a3e46207f00303680890a975",
+      "bytes": 623849
+    },
+    {
+      "file": "book-478.jpg",
+      "sha256": "1017c31c866534a521c2696ee0507311d827fca66d9d5d4713fc2a483f0d3e7a",
+      "bytes": 621346
+    },
+    {
+      "file": "book-479.jpg",
+      "sha256": "1ccb19a00bc38ee266d072e02c02c060ac98fbff0993c5c77fff0b8e836275f4",
+      "bytes": 843695
+    },
+    {
+      "file": "book-480.jpg",
+      "sha256": "7692f3649dfd8cf75c3158d05de6e0f33168c8f70762502a10e243661dc24102",
+      "bytes": 702160
+    },
+    {
+      "file": "book-481.jpg",
+      "sha256": "986927b6afde2fd59c16d47a531d27c1cb6fcc32cb826dbb1db77d10086ac2fe",
+      "bytes": 828028
+    },
+    {
+      "file": "book-482.jpg",
+      "sha256": "03c7242e661074039183e80fe4f2ad4a676a5dc3281a8bea6ada743c8c5a6f42",
+      "bytes": 742609
+    },
+    {
+      "file": "book-483.jpg",
+      "sha256": "d143a593958e315b3c54f863788330517651e5d14d4defb3b91ff8380012657a",
+      "bytes": 747788
+    },
+    {
+      "file": "book-486.jpg",
+      "sha256": "91f7aeb92b449d5391286a095902dfb19576209a75d95ac354bde31c020bc41a",
+      "bytes": 622382
+    },
+    {
+      "file": "book-487.jpg",
+      "sha256": "e422d6f21d73cfe50fb014a66d321f079fe894de4dbbd9444286a3a74e242a99",
+      "bytes": 835282
+    },
+    {
+      "file": "book-516.jpg",
+      "sha256": "11c82a1142efa73509e978e30b2bf2b32feff2fd84d94ee93b3a922c1cc42aab",
+      "bytes": 728469
+    }
+  ],
+  "corrections": [
+    "IMG11: replaced unsupported Gendron surname with book-supported Eugénie Coffee, née Calage (printed p.509, French and English). Nellie’s mother remains Évangéline Picard."
+  ],
+  "source_key_map": {
+    "NO89331": "S240",
+    "NO71591": "S241",
+    "NO71592": "S242",
+    "CHEVAL_RPCQ": "S243",
+    "CHEVAL_DCB": "S244",
+    "CHEVAL_FO_REPRO": "S245",
+    "CHEVAL_BURIAL": "S246",
+    "FO400055": "S33",
+    "ROYER_DOSSIER": "S247",
+    "ROYER_DOSSIER5": "S248",
+    "NO86578": "S249",
+    "NO8185": "S250",
+    "NO8226": "S251",
+    "FO241813": "S252",
+    "FO241986": "S253"
+  },
+  "counts": {
+    "people": 512,
+    "sources": 253,
+    "parent_links": 526,
+    "photos": 34,
+    "extension_document_images": 25
+  }
+}
