@@ -1,6 +1,6 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-03-checklist",
+  "version": "2026-12-03-resumed-review",
   "as_of": "2026-12-03",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
@@ -207,7 +207,7 @@
       "birth_display": "25 / 26 October 1864",
       "death_display": "21 December 1934, cemetery-index lead",
       "aliases": "Alfred Adélard Maltais",
-      "notes": "Parents named in original 1895 marriage. Baptism date needs original check. 1926 census, Wetaskiwin 54, subdistrict 50, page 6 — Adélard and Alice Maltais household: Very strong couple match: Adélard61 and Alice50 in Beaumont’s township match birth years1864/1875 and the Beaumont family. Their children Ernest, Irene, Laurent, Gerard, Raymond, Marcel also match independent index/book family leads. Thomas is not enumerated in this household; this page alone does not establish his parentage. Birthplace entries are overwritten; avoid exact province claims. Household continues on page7 with daughter Marcelle, age7.",
+      "notes": "Parents named in original 1895 marriage. Baptism date needs original check. 1926 census, Wetaskiwin 54, subdistrict 50, page 6 — Adélard and Alice Maltais household: Very strong couple match: Adélard61 and Alice50 in Beaumont’s township match birth years1864/1875 and the Beaumont family. Their children Ernest, Irene, Laurent, Gerard, Raymond, Marcel also match independent index/book family leads. Thomas is not enumerated in this household; this page alone does not establish his parentage. Birthplace entries are overwritten; avoid exact province claims. Household continues on page7 with daughter Marcelle, age7. An official 1881 index candidate (S283) gives Adelard Maltais, age 16, Bagotville Village, page 4, family 18; the original household remains unreviewed.",
       "source_ids": [
         "S01",
         "S03",
@@ -215,7 +215,8 @@
         "S28",
         "S30",
         "S123",
-        "S278"
+        "S278",
+        "S283"
       ]
     },
     {
@@ -433,7 +434,7 @@
       "birth_display": "22 October 1825, candidate community identity",
       "death_display": "Buried 14 June 1897, candidate community identity",
       "aliases": "Marie-Luce Gauthier; Gauthier dit Larouche, identity to verify",
-      "notes": "1895 original names Luce Larouche. The Gauthier profile is a candidate identity. Update 2 December 2026: NosOrigines says the death date is not stated in the burial. The SHLSJ summary labels 14 June as death and burial. Retain the distinction until the original is inspected. Unconnected parent candidates: Jean Gauthier and Adélaïde Otis. Do not connect until the 22 October 1845 Baie-Saint-Paul marriage original is reviewed and this candidate identified with Luce Larouche. NosOrigines labels her Gauthier / Larouche and quotes the burial of Luce Larouche, spouse of Joseph Maltais. This supports an alias lead only.",
+      "notes": "1895 original names Luce Larouche. The Gauthier profile is a candidate identity. Update 2 December 2026: NosOrigines says the death date is not stated in the burial. The SHLSJ summary labels 14 June as death and burial. Retain the distinction until the original is inspected. Unconnected parent candidates: Jean Gauthier and Adélaïde Otis. Do not connect until the 22 October 1845 Baie-Saint-Paul marriage original is reviewed and this candidate identified with Luce Larouche. NosOrigines labels her Gauthier / Larouche and quotes the burial of Luce Larouche, spouse of Joseph Maltais. This supports an alias lead only. Review of the saved 1895 marriage on 3 December confirms Luce Larouche is expressly named as Adélard’s mother. That act names neither of Luce’s parents and does not write Gauthier for her. Her earlier ancestry therefore remains unresolved; the proposed Jean Gauthier–Adélaïde Otis couple is a research lead, not a verified parent connection.",
       "source_ids": [
         "S04",
         "S19",
@@ -15177,7 +15178,7 @@
       "url": "https://numerique.banq.qc.ca/patrimoine/details/52327/3985706?docref=z6f0JqYgRWuhg1kVbsdZvA",
       "locator": "Saint-Alphonse-de-Liguori, Bagotville, 2 July 1895, M3. Begins leaf 9 recto and continues leaf 9 verso. Spreads D008B-009A and D009B-010A.",
       "local_files": "evidence/Adelard-Alice-Marriage-1895-1.jpg | evidence/Adelard-Alice-Marriage-1895-2.jpg",
-      "evaluation": "Parents read as Joseph Maltais and Luce Larouche, Alexandre Gobeil and Mathilde Lachance. Gauthier/Larouche and Pépin/Lachance identities need supporting records.",
+      "evaluation": "Parents read as Joseph Maltais and Luce Larouche, Alexandre Gobeil and Mathilde Lachance. Gauthier/Larouche and Pépin/Lachance identities need supporting records. Re-read from both saved spreads on 3 December 2026: Adélard is described as the adult son of Joseph Maltais, cultivator, and Luce Larouche; Alice as the minor daughter of Alexandre Gobeil, cultivator, and Mathilde Lachance. The continuation names the two fathers as marriage witnesses. Neither Luce’s parents nor the surname Gauthier is supplied. This confirms the existing parent identifications without resolving Luce’s earlier ancestry.",
       "accessed": "2026-12-01"
     },
     {
@@ -17969,9 +17970,32 @@
       "evaluation": "A quoted 1938 letter places Joseph and Luce’s 22 October 1845 marriage at Grande-Baie; community indexes give Baie-Saint-Paul. Search both parishes. The article supplies original letter locator P002-D10-P3; the letter and marriage act remain unviewed. This does not settle the Larouche/Gauthier identity or parents.",
       "local_files": "",
       "accessed": "2026-12-03"
+    },
+    {
+      "id": "S283",
+      "title": "Adélard Maltais, age 16, Bagotville, 1881 — official index lead",
+      "type": "Official census index; candidate identity; original image unreviewed",
+      "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=21813753&ST=SCTB",
+      "locator": "Library and Archives Canada, Census of Canada, 1881, Quebec, district 76, Chicoutimi and Saguenay, subdistrict N, Bagotville Village, p.4, family18; RG31-C-1, container21, reel C-13208, image e008152759; current item21813753. Record description read 3 December2026.",
+      "local_files": "",
+      "evaluation": "The official index lists Adelard Maltais, male, age16, Quebec-born, Catholic, French origin, occupation Farmer’s Son. Age and Bagotville locality make this a promising candidate for P09; his household has not been read. The index’s calculated birth year1865 is not an independently recorded birth date and does not replace the working1864 date. Do not infer that Joseph or Luce appears on this page, do not assign a census-image checkmark, and do not use this index to establish Luce’s Gauthier identity or parents. The original image must be reviewed before household claims are added.",
+      "accessed": "2026-12-03"
     }
   ],
   "research_queue": [
+    {
+      "id": "Q-MAL1881",
+      "priority": "High",
+      "person_ids": [
+        "P09",
+        "P21",
+        "P22"
+      ],
+      "record": "Read Adélard’s 1881 Bagotville household",
+      "target": "District76, subdistrictN, Bagotville Village, p.4, family18; reel C-13208, image e008152759; official index item21813753 (S283).",
+      "current_status": "Official index read; original household unreviewed. The 16-year-old is a candidate for P09. A subsequent 1891 Luce Maltais search encountered an explicit automated-access restriction; no further requests made to the blocked archive.",
+      "purpose": "Check every household member and age against Joseph, Luce and the independently reviewed 1895 marriage. Preserve names exactly as written and do not treat co-residence as explicit parentage."
+    },
     {
       "id": "Q-GOBDON1855",
       "priority": "High",
@@ -18079,8 +18103,8 @@
       ],
       "record": "Joseph Maltais and Luce’s 1845 marriage",
       "target": "22 October 1845: compare Baie-Saint-Paul and Saint-Alexis-de-la-Grande-Baie parish registers; the latter locality is reported in a quoted 1938 letter (S282).",
-      "current_status": "Exact act unreviewed. Published locality conflict recorded; original letter locator P002-D10-P3. Luce’s proposed Gauthier parents remain unconnected.",
-      "purpose": "Resolve Gauthier/Larouche identity before extending Joseph’s line."
+      "current_status": "Exact act unreviewed. Published locality conflict recorded; original letter locator P002-D10-P3. Luce’s proposed Gauthier parents remain unconnected. The saved 1895 M3 has been re-read: Luce Larouche is the groom’s mother, but her parents and the Gauthier alias are absent. New 1881 index lead S283 locates Adélard, not a verified Joseph/Luce household.",
+      "purpose": "Identify Luce across records and verify the parents of both spouses before extending the earlier lines."
     },
     {
       "id": "Q07",

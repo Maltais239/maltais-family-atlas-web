@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-03",
+  "baseline_commit": "6537e10",
+  "scope": "Independent visual re-reading of the saved 1895 marriage and seven recent census household detail images; official 1881 index lookup. No new original image obtained.",
+  "reviewed_sources": [
+    "S04",
+    "S273",
+    "S274",
+    "S275",
+    "S276",
+    "S277",
+    "S278",
+    "S279"
+  ],
+  "new_source": {
+    "id": "S283",
+    "title": "Adélard Maltais, age 16, Bagotville, 1881 — official index lead",
+    "type": "Official census index; candidate identity; original image unreviewed",
+    "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=21813753&ST=SCTB",
+    "locator": "Library and Archives Canada, Census of Canada, 1881, Quebec, district 76, Chicoutimi and Saguenay, subdistrict N, Bagotville Village, p.4, family18; RG31-C-1, container21, reel C-13208, image e008152759; current item21813753. Record description read 3 December2026.",
+    "local_files": "",
+    "evaluation": "The official index lists Adelard Maltais, male, age16, Quebec-born, Catholic, French origin, occupation Farmer’s Son. Age and Bagotville locality make this a promising candidate for P09; his household has not been read. The index’s calculated birth year1865 is not an independently recorded birth date and does not replace the working1864 date. Do not infer that Joseph or Luce appears on this page, do not assign a census-image checkmark, and do not use this index to establish Luce’s Gauthier identity or parents. The original image must be reviewed before household claims are added.",
+    "accessed": "2026-12-03"
+  },
+  "review_findings": [
+    "S04: parents Joseph Maltais/Luce Larouche and Alexandre Gobeil/Mathilde Lachance are clearly written; marriage continuation names both fathers as witnesses. Luce’s parents and Gauthier surname are absent.",
+    "S273: Joseph and Nellie in 1911; ages27/19. Birth-month/year entries remain uncertain and inconsistent; no exact vital dates changed.",
+    "S274: 1851/1852 household includes Eucher Gobeil46, Geneviève Bouchard42 and Alexandre19. Co-residence does not resolve Geneviève/Marguerite conflict in the1855 abstracts.",
+    "S275: Alphonse52 and mother recorded Sophie93. No automatic substitution of Zoé; Anna Marie not in these two rows.",
+    "S276: John66, Elizabeth59, Wilfred25 and Philip22; Caouette couple also present. Existing identity and age cautions retained.",
+    "S277: Thomas31, wife recorded Amanda/Armanda25, sons Leo G. and Marc each1. Same ages do not by themselves prove twinhood.",
+    "S278: Adélard66, Alice55, Charles27, Laurent21, Gérard19, Raymond16, daughters Marcell14 and Gabriell12. Thomas absent.",
+    "S279: Joseph48, Nellie39, Émile17, Léontine16, Raymond14; Raymond explicitly a son. No dit surname in this entry."
+  ],
+  "unreviewed_other_lead": {
+    "title": "Joseph Maltais in 1851 official index",
+    "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=23295276&ST=SCTB",
+    "locator": "Canada East, district27 Saguenay county, subdistrict371 Bagot, p.109, line39; reel C-1140; image e002316170; item23295276.",
+    "status": "Index alone, no age displayed. Schedule type and identity unresolved. Do not identify as P21 or assert Luce/children present. Not added as a person-linked source."
+  },
+  "access_outcome": "LAC initially returned the1881Adelard and1851Joseph descriptions; the next1891Luce search rendered an explicit automated-request restriction at /eng/home/nobots. Stopped without attempting verification, alternate archive routes or further archive requests. BAnQ was not retried; no FamilySearch authentication attempted. Search found no independently hosted original for this household.",
+  "ancestry_decision": "Keep Luce’s proposed parents Jean Gauthier and Adélaïde Otis unconnected until the identity bridge and parentage are supported. No new people, relationships, exact vital dates or primary-coverage checkmarks."
+}
