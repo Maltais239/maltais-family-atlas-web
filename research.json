@@ -1,7 +1,7 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-02-photos-and-family-lines",
-  "as_of": "2026-12-02",
+  "version": "2026-12-03-census",
+  "as_of": "2026-12-03",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
     "P01",
@@ -17,7 +17,7 @@
       "branch": "St. Jacques",
       "birth_display": "20 June 1916",
       "death_display": "1991, chart",
-      "aliases": "Joseph Raymond St. Jacques; Raymond St. Jacques; Raymond St. Jacques dit Cheval; Raymond St-Jacques dit Cheval; Raymond Cheval dit St. Jacques",
+      "aliases": "Joseph Raymond St. Jacques",
       "notes": "Grandfather identified by Darren. Parents supported by Beaumont history. 1926 census, Wetaskiwin 54, subdistrict 50, page 1 — Joseph and Nellie St-Jacques family: Very strong household match: Joseph and Nellie with son Raymond, age 9 at 1 June 1926, agrees with his 20 June 1916 birth; Nellie age 34 and U.S. birth also agree with the reviewed 1901 Vallée daughter. The book names the same couple and children. Joseph age 43 implies about 1882/1883 and differs slightly from the current 2 December 1883 date. Census ages are reported, not independent birth proof. Birthplace entries for Joseph and the children are overwritten; do not rely on a precise province without further inspection. Nellie’s maiden surname is not written on this census.",
       "source_ids": [
         "S01",
@@ -26,23 +26,15 @@
         "S09",
         "S13",
         "S122",
-        "S125",
-        "S263"
+        "S263",
+        "S279"
       ],
-      "display_name": "Raymond St. Jacques dit Cheval",
+      "display_name": "Raymond St. Jacques",
       "name_variants": [
-        "Raymond St. Jacques",
-        "Raymond St. Jacques dit Cheval",
-        "Raymond St-Jacques dit Cheval",
-        "Raymond Cheval dit St. Jacques"
+        "Raymond St. Jacques"
       ],
-      "name_variant_source_ids": [
-        "S125"
-      ],
-      "name_variant_note": "The dit surname is shown using the family’s naming tradition. The recorded name and alternate surname order remain available for research; exact usage must be checked in each original record.",
       "display_aliases": [
-        "Joseph Raymond St. Jacques",
-        "Raymond Cheval dit St. Jacques"
+        "Joseph Raymond St. Jacques"
       ]
     },
     {
@@ -83,7 +75,8 @@
         "S06",
         "S07",
         "S29",
-        "S44"
+        "S44",
+        "S277"
       ]
     },
     {
@@ -92,7 +85,7 @@
       "branch": "Lavigne",
       "birth_display": "28 February 1906",
       "death_display": "1998, cemetery-index candidate",
-      "aliases": "Amanda H. Maltais; Amanda Lavigne; Amanda Lavigne dite Rivard; Amanda Lavigne dit Rivard; Amanda Rivard dite Lavigne; Amanda Rivard dit Lavigne",
+      "aliases": "Amanda H. Maltais",
       "notes": "Grandmother identified by Darren. Exact birth from French Beaumont account. 1926 census, Wetaskiwin 54, subdistrict 50, page 9 — Albert and Nellie Lavigne with Amanda: Very strong household match for Albert and Amanda: fatherAlbert, daughterAmanda20, and siblingsRené/Aimé/Léon/Angéline match the Beaumont history. WifeNellie41 and U.S. birth strengthen the 1901 NellieLeBlanc candidate for Hélène, but her maiden name is not on this census; retain alias as a supported candidate until the marriage is reviewed. Albert’s age55 implies roughly1870/1871 and conflicts with current15September1869 date. Retain both until vital evidence is reviewed. Wife’s name is Nellie, not Hélène; exact alias linkage remains to be confirmed through the marriage. Birthplace province entries are heavily overwritten for Albert and children. Angéline’s age digit should be re-read before publishing an exact age.",
       "source_ids": [
         "S01",
@@ -101,22 +94,13 @@
         "S21",
         "S44",
         "S124",
-        "S125"
+        "S277"
       ],
-      "display_name": "Amanda Lavigne dite Rivard",
+      "display_name": "Amanda Lavigne",
       "name_variants": [
-        "Amanda Lavigne",
-        "Amanda Lavigne dite Rivard",
-        "Amanda Lavigne dit Rivard",
-        "Amanda Rivard dite Lavigne",
-        "Amanda Rivard dit Lavigne"
+        "Amanda Lavigne"
       ],
-      "name_variant_source_ids": [
-        "S125"
-      ],
-      "name_variant_note": "The dit surname is shown using the family’s naming tradition. The recorded name and alternate surname order remain available for research; exact usage must be checked in each original record.",
       "display_aliases": [
-        "Amanda Rivard dite Lavigne",
         "Amanda H. Maltais (married name)"
       ]
     },
@@ -135,7 +119,9 @@
         "S42",
         "S122",
         "S125",
-        "S263"
+        "S263",
+        "S273",
+        "S279"
       ],
       "display_name": "Joseph St. Jacques dit Cheval",
       "name_variants": [
@@ -166,7 +152,9 @@
         "S02",
         "S10",
         "S13",
-        "S122"
+        "S122",
+        "S273",
+        "S279"
       ]
     },
     {
@@ -174,9 +162,9 @@
       "name": "Alphonse Royer",
       "branch": "Royer",
       "birth_display": "1871 / 1874 and census reading unresolved",
-      "death_display": "March 1955",
+      "death_display": "20 March 1955, death-index candidate",
       "aliases": "David Alphonse Royer, chart",
-      "notes": "Book gives 20 August 1874. Chart gives 1871. Baptism needed before choosing.",
+      "notes": "Book gives 20 August 1874. Chart gives 1871. Baptism needed before choosing. The typed government index names David Alphonse Royer, death 20 March 1955, Edmonton; record identity 55 / 08 / 002-637. The YB column reads 71. This is a strong candidate for Alphonse, whose chart uses David Alphonse and whose family account gives March 1955. It supports the chart’s 1871 birth-year reading but does not settle the conflict with the book’s 1874 date. M 91 is a sex/status code, not age 91. The cross-reference 55 0730 is not substituted for the record-identity number. This is an index finding aid, not the full death registration; parents and spouse are not named.",
       "source_ids": [
         "S01",
         "S02",
@@ -190,7 +178,9 @@
         "S259",
         "S260",
         "S261",
-        "S262"
+        "S262",
+        "S269",
+        "S275"
       ]
     },
     {
@@ -224,7 +214,8 @@
         "S04",
         "S28",
         "S30",
-        "S123"
+        "S123",
+        "S278"
       ]
     },
     {
@@ -242,7 +233,8 @@
         "S30",
         "S31",
         "S123",
-        "S268"
+        "S268",
+        "S278"
       ]
     },
     {
@@ -459,7 +451,8 @@
       "source_ids": [
         "S04",
         "S31",
-        "S268"
+        "S268",
+        "S274"
       ]
     },
     {
@@ -816,7 +809,8 @@
       "notes": "1855 marriage abstract names father of Alexandre. Update 2 December 2026: Distinguish the father born 1804 from his son Eucher-Eugène born 1828. A search snippet incorrectly presented the father with his son’s birth date.",
       "source_ids": [
         "S31",
-        "S66"
+        "S66",
+        "S274"
       ]
     },
     {
@@ -829,7 +823,8 @@
       "notes": "1855 marriage abstract names mother of Alexandre.",
       "source_ids": [
         "S31",
-        "S67"
+        "S67",
+        "S274"
       ]
     },
     {
@@ -1063,7 +1058,8 @@
         "S32",
         "S33",
         "S34",
-        "S247"
+        "S247",
+        "S270"
       ]
     },
     {
@@ -1077,7 +1073,8 @@
       "source_ids": [
         "S32",
         "S33",
-        "S34"
+        "S34",
+        "S270"
       ]
     },
     {
@@ -6944,7 +6941,8 @@
       "notes": "Added from the cited paternal-line research. The source and any earlier connecting uncertainties are shown with the parent relationships. The cited source reports this parental couple’s marriage as 9 January 1685, community at Cap-de-la-Madeleine, Québec.",
       "source_ids": [
         "S236",
-        "S237"
+        "S237",
+        "S272"
       ],
       "external_ids": [
         "NosOrigines:36265"
@@ -6980,7 +6978,8 @@
       "source_ids": [
         "S237",
         "S238",
-        "S239"
+        "S239",
+        "S272"
       ],
       "external_ids": [
         "NosOrigines:36170",
@@ -7000,7 +6999,8 @@
       "aliases": "Catherine St-Pere; Catherine Saint Pere",
       "notes": "Previously married Mathurin Guillet. Her own original baptism/burial images were not inspected. The cited source reports this parental couple’s marriage as before1654, compiled at Québec; exact place unresolved.",
       "source_ids": [
-        "S237"
+        "S237",
+        "S272"
       ],
       "external_ids": [
         "NosOrigines:36171"
@@ -7219,7 +7219,8 @@
       "source_ids": [
         "S250",
         "S252",
-        "S251"
+        "S251",
+        "S271"
       ],
       "external_ids": [
         "NosOrigines:8226"
@@ -7237,7 +7238,8 @@
       "source_ids": [
         "S250",
         "S253",
-        "S252"
+        "S252",
+        "S271"
       ],
       "external_ids": [
         "NosOrigines:8227",
@@ -7540,7 +7542,8 @@
       "notes": "Brother of Alphonse Royer and Pierre Royer. The p. 474 narrative names his parents as Jean Royer and Zoé Brochu; linked to the existing Jean-Baptiste Royer and Zoé Brochu profiles by the spouse and children context. Married Élise Royer at Lambton in 1882. Their family came west in 1894. Distinct from his father Jean-Baptiste and older Royer ancestors of the same name.",
       "source_ids": [
         "S01",
-        "S258"
+        "S258",
+        "S276"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7556,7 +7559,8 @@
       "notes": "Wife of Jean Royer (1859), married at Lambton in 1882 according to the family account. Called Elizabeth in the p. 474 caption and Élise/Elise in the narrative. This profile preserves those source spellings without assigning an unverified parentage.",
       "source_ids": [
         "S01",
-        "S258"
+        "S258",
+        "S276"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7739,7 +7743,8 @@
       "source_ids": [
         "S01",
         "S258",
-        "S262"
+        "S262",
+        "S276"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -7770,7 +7775,8 @@
       "notes": "Son of Jean and Élise Royer. Married Elizabeth Charbonneau in 1932. Her own account on pp. 482–483 says 21 November; p. 474 says 21 October. The 1932 photo caption does not resolve the month. He farmed with his brother Philippe and served as choir director.",
       "source_ids": [
         "S01",
-        "S258"
+        "S258",
+        "S276"
       ],
       "external_ids": [],
       "added_in": "wider-family-2026-12-02",
@@ -17813,6 +17819,116 @@
       "local_files": "dist/assets/e008152788.jpg; dist/assets/1881-Gobeil-page42.jpg; dist/assets/1881-Gobeil-household.jpg",
       "evaluation": "In 1881 the St. Alphonse census records Alexandre Gobeil, 47, a married farmer, and Mathilde, 43, followed by eleven younger Gobeils, including Alice, age 5, at line 23. They share family 150, dwelling 127. This is consistent with the Bagotville Gobeil household independently named in the 1895 Adélard Maltais–Alice Gobeil marriage. The 1881 form does not state relationships to the head or Mathilde’s maiden surname; co-residence is corroboration rather than a substitute for that marriage record. The recorded adult ages should remain as recorded and do not establish exact birth dates. The native image pairs nonconsecutive printed leaves 36 and 42; this household is on page 42.",
       "accessed": "2026-12-02"
+    },
+    {
+      "id": "S269",
+      "title": "David Alphonse Royer · 1955 death-index candidate",
+      "type": "Original government index · image reviewed",
+      "url": "https://www.provincialarchives.alberta.ca/sites/default/files/2018-11/deaths-r-1955-1959.pdf",
+      "locator": "Provincial Archives of Alberta, Vital Statistics death index, surnames R, 1955–1959, PDF p.7, Royer David Alphonse; record identity 55 / 08 / 002-637; 20 March 1955, Edmonton.",
+      "local_files": "dist/assets/1955-Royer-death-index-page7.jpg; dist/assets/1955-Royer-death-index-entry.jpg",
+      "evaluation": "The typed government index names David Alphonse Royer, death 20 March 1955, Edmonton; record identity 55 / 08 / 002-637. The YB column reads 71. This is a strong candidate for Alphonse, whose chart uses David Alphonse and whose family account gives March 1955. It supports the chart’s 1871 birth-year reading but does not settle the conflict with the book’s 1874 date. M 91 is a sex/status code, not age 91. The cross-reference 55 0730 is not substituted for the record-identity number. This is an index finding aid, not the full death registration; parents and spouse are not named.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S270",
+      "title": "Jean Royer and Marie Targer marry, 1663",
+      "type": "Original parish-record reproduction · image reviewed",
+      "url": "https://sggtr.com/images/Heritage/40_2_Ete_2018/v40no2.pdf#page=28",
+      "locator": "Château-Richer, parish of La Visitation-de-Notre-Dame, marriage of Jean Royer and Marie Targer, 22 November 1663; manuscript reproduction in Hélène Rodier, “Jean Royer et Marie Targer à l’Île d’Orléans,” Héritage 40(2), summer 2018, p.28, Illustration 1, credited “Archives de l’auteur.”",
+      "local_files": "dist/assets/Royer-Targer-marriage-1663-manuscript.jpg",
+      "evaluation": "A reproduced parish entry names Jean Royer and Marie Targer and dates their marriage to 22 November 1663. Th. Morel signs as priest. Partial visual reading only; witnesses and formula are not fully transcribed. The published reproduction is a cropped entry, without the surrounding register leaf or a supplied archival call number. The article’s modern sidebar supplies parents, but those parents are not visibly named in this short manuscript entry, so the sidebar is not treated as original parentage evidence. Earlier connecting generations remain provisional.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S271",
+      "title": "Jean Gobeil and Jeanne Guiet · 1681 census transcript",
+      "type": "Archival census transcript · image reviewed",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2474/866",
+      "locator": "Library and Archives Canada, Archives des Colonies, series G1, volume 460, part 3, 1681 census; archival transcript microfilm C-2474, p.462; Canadiana Héritage, reel c2474, image 866. The original-record route is microfilm F-765.",
+      "local_files": "dist/assets/1681-gobeil-c2474-866-native.jpg; dist/assets/1681-gobeil-transcript-household.jpg",
+      "evaluation": "This is a later archival handwritten transcript of the 1681 census on reel C-2474, not the enumerator’s original 1681 handwriting. Jean Gobeil 57; Jeanne Guiet 47; under Enfans: Laurens 9 and Marguerite 11. Five arpents appear in the land column. These reported ages differ from the compiled 1627/1632 baptisms; they are not new exact birth dates. Barthélémy is not named in this bounded household, so it does not independently establish his relationship. The image supports this household only; the full ancestral chain still requires separate checks.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S272",
+      "title": "Nicolas Rivart’s family · 1681 census transcript",
+      "type": "Archival census transcript · image reviewed",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2474/518",
+      "locator": "Library and Archives Canada, Archives des Colonies, series G1, volume 460, part 3, 1681 census; archival transcript microfilm C-2474, p.121; Canadiana Héritage, reel c2474, image 518. The original-record route is microfilm F-765.",
+      "local_files": "dist/assets/1681-rivard-c2474-518-native.jpg; dist/assets/1681-rivard-transcript-household.jpg",
+      "evaluation": "This is a later archival handwritten transcript of the 1681 census on reel C-2474, not the enumerator’s original 1681 handwriting. Nicolas Rivart 60; Catherine 45 (surname uncertain in this handwritten copy); under Enfans: Nicolas 28, Jeanne 25, Julien 24, François 22, Pierre 20, Madeleine 18, Michel 16, Jean 13, Catherine 7 and Anthoine 5. The household is a strong candidate for Nicolas Rivard and Catherine Saint-Père; her surname is not silently normalized from the uncertain handwriting. Pierre’s age is consistent with about 1661; no dit surname appears in these entries. The image supports this household only; the full ancestral chain still requires separate checks.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S273",
+      "title": "Joseph and Nellie St. Jacques in Beaumont, 1911",
+      "type": "Original census · household image reviewed",
+      "url": "http://data2.collectionscanada.gc.ca/1911/pdf/e001933084.pdf",
+      "locator": "Library and Archives Canada, Census of Canada, 1911, Alberta, district 6, Strathcona, enumeration subdistrict 37, p. 4, lines 20–21, dwelling 33, family 34; schedule 1, RG31, reel T-20332; digital image e001933084. Native image extracted unchanged from official one-page PDF; accessed 3 December 2026.",
+      "local_files": "dist/assets/e001933084-native-0.jpeg; dist/assets/1911-StJacques-household.jpg",
+      "evaluation": "The original page names Joseph St Jacques, married head, age 27, farmer born in Quebec, and Nellie, his wife, age 19, born in the United States, at section 32, township 50, range 24. This closely matches the couple in the Beaumont history, their 1910 marriage account and their already reviewed 1926 household. No children are listed in this two-person household. Raymond was not yet born. The handwritten birth-month/year entries appear Dec 1882 and Dec 1892, but the final year digits are not fully clear and the ages/known dates disagree; preserve the image and do not replace the existing birth dates. Nellie’s maiden name is not supplied by the census.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S274",
+      "title": "Alexandre Gobeil with Eucher and Geneviève, 1851/1852",
+      "type": "Original census · household image reviewed",
+      "url": "https://data2.collectionscanada.ca/e/e093/e002315314.jpg",
+      "locator": "Library and Archives Canada, Census of 1851 (enumerated in Canada East in 1852), Canada East, Saguenay county, district 27, subdistrict 371, Township of Bagot, nominal schedule, p.1a, lines20–29; microfilm C-1138; image e002315314.",
+      "local_files": "dist/assets/e002315314.jpg; dist/assets/1851-Gobeil-household.jpg",
+      "evaluation": "Strong household match to existing Alexandre Gobeil and his compiled parents Eucher/Eugène Gobeil and Geneviève Bouchard. Exact adult pair plus young Alexandre and Bagot locality corroborate the existing1855 marriage abstract. Partial visual transcription: Eucher Gobeil, 46; Geneviève Bouchard, 42; Alexandre Gobeil, 19. Partial transcription only. The age column is age at next birthday, not an exact birth date. The schedule does not expressly label parent-child relationships. Do not promote the connecting parentage to proved solely from co-residence. Household/family number is not visible on part a; no number supplied. The official district list places Bagot under district27Saguenay, even though the handwritten header is damaged/ambiguous.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S275",
+      "title": "Alphonse Royer and a mother recorded as Sophie, 1926",
+      "type": "Original census · household image reviewed",
+      "url": "https://data2.collectionscanada.ca/1926/jpg/e011266868.jpg",
+      "locator": "Library and Archives Canada, Census of the Prairie Provinces, 1926, Alberta, district54Wetaskiwin, subdistrict49, Black Mud, p.8, lines21–22; image e011266868. Section20, Township50, Range23, W4.",
+      "local_files": "dist/assets/e011266868.jpg; dist/assets/1926-Alphonse-Royer-household.jpg",
+      "evaluation": "Alphonse52, widowed, in the Beaumont/Black Mud area matches the known Alphonse1874 working birth and wife death1923. Mother93 is consistent in age with Zoé1833 but the given name appears Sophie. Partial visual transcription: Royer Alphonse, 52; [Royer] Sophie, 93. Do not silently change Sophie to Zoé. Link the page to Alphonse; maternal identity remains a candidate because of the given-name conflict. Revised/crossed household-number entries are ambiguous, so no exact dwelling/family number is asserted. No daughter Anna Marie appears in these two rows; absence here does not establish her residence elsewhere.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S276",
+      "title": "John and Elizabeth Royer with their family, 1926",
+      "type": "Original census · household image reviewed",
+      "url": "https://data2.collectionscanada.ca/1926/jpg/e011266874.jpg",
+      "locator": "Library and Archives Canada, Census of the Prairie Provinces, 1926, Alberta, district54Wetaskiwin, subdistrict50, Blackmud, p.4, lines1–6, residence31, family32; image e011266874. Section26, Township50, Range24, W4.",
+      "local_files": "dist/assets/e011266874.jpg; dist/assets/1926-Jean-Elizabeth-Royer-household.jpg",
+      "evaluation": "Strong household match to Jean/Élise (Elizabeth) Royer: corresponding couple, Blackmud residence and sons Wilfrid/Philippe match the Beaumont account. John/Elizabeth are preserved as recorded names; no change to canonical display names required. Partial visual transcription: Royer John, 66; Royer Elizabeth, 59; Royer Wilfred, 25; Royer Philip, 22; Caouette Celestin, 31; Caouette Amanda, 37. Ages remain as recorded and differ from some compiled birth years. Caouette given names are a partial visual reading, not a complete transcription; no new cousin profiles/relationships should be created solely from this partial reading. The first two birthplace cells have later overmarking; do not infer specific birthplaces from those marks.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S277",
+      "title": "Thomas and Amanda Maltais with their one-year-old sons, 1931",
+      "type": "Original census · household image reviewed",
+      "url": "https://data2.archives.ca/dm16/d16/1931/e011759618.jpg",
+      "locator": "Library and Archives Canada, Census of Canada, 1931, Alberta, district 226 Wetaskiwin, subdistrict 58, Black Mud No. 488, Form 1B, p. 9, lines 35–38, dwelling 94, family 96; RG31/R233, microfilm T-27360; digital image e011759618. Native scan and identity detail reviewed 3 December 2026.",
+      "local_files": "dist/assets/e011759618.jpg; dist/assets/1931-Thomas-Amanda-Maltais-detail.jpg",
+      "evaluation": "The 1931 census names Thomas Maltais, 31, born in Quebec, with wife Amanda, 25, born in Alberta, and sons Leo G. and Marc, each age one. Their residence is SW4-50-24-W4 in Black Mud No. 488. This strongly identifies Darren's grandparents and the two boys described in the family history. The page does not give Amanda's maiden name or Thomas's parents' names. The boys' identical ages do not alone establish an exact birth date or that they were twins. Amanda’s handwritten given name could read Armanda; the display name follows the independently known identity.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S278",
+      "title": "Adélard and Alice Maltais's household, 1931",
+      "type": "Original census · household image reviewed",
+      "url": "https://data2.archives.ca/dm16/d16/1931/e011759611.jpg",
+      "locator": "Library and Archives Canada, Census of Canada, 1931, Alberta, district 226 Wetaskiwin, subdistrict 58, Black Mud No. 488, Form 1B, p. 2, lines 4–11, dwelling 9, family 10; RG31/R233, microfilm T-27360; digital image e011759611. Native scan and identity detail reviewed 3 December 2026.",
+      "local_files": "dist/assets/e011759611.jpg; dist/assets/1931-Adelard-Alice-Maltais-detail.jpg",
+      "evaluation": "Adélard Maltais, 66, and Alice, 55, are enumerated with Charles, Laurent, Gérard, Raymond and two daughters recorded as Marcell and Gabriell. The dwelling is NW16-50-24-W4. Spouses were born in Quebec; Charles is recorded Quebec-born and the younger children Alberta-born. The household fits the already reviewed 1926 family. Thomas is not in this household; his separate 1931 entry does not itself establish his parentage. Keep the enumerator's spellings and ages separate from normalized names and exact birth dates.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S279",
+      "title": "Raymond St. Jacques, fourteen, with Joseph and Nellie, 1931",
+      "type": "Original census · household image reviewed",
+      "url": "https://data2.archives.ca/dm16/d16/1931/e011759616.jpg",
+      "locator": "Library and Archives Canada, Census of Canada, 1931, Alberta, district 226 Wetaskiwin, subdistrict 58, Black Mud No. 488, Form 1B, p. 7, lines 7–11, dwelling 67, family 68; RG31/R233, microfilm T-27360; digital image e011759616. Native scan and identity detail reviewed 3 December 2026.",
+      "local_files": "dist/assets/e011759616.jpg; dist/assets/1931-Joseph-Nellie-StJacques-detail.jpg",
+      "evaluation": "Joseph St. Jacques, 48, is listed with wife Nellie, 39, and children Émile, 17, Léontine, 16, and Raymond, 14. Joseph was born in Quebec, Nellie in the United States, and the children in Alberta. Nellie's immigration column reads 1896. The census explicitly calls Raymond a son of the household head, corroborating the previously reviewed 1926 entry. It does not name Nellie's maiden surname or give exact birth dates. The original uses St. Jacques without a dit name.",
+      "accessed": "2026-12-03"
     }
   ],
   "research_queue": [
@@ -17920,7 +18036,7 @@
       ],
       "record": "Thomas and Amanda’s 1931 census household",
       "target": "LAC. Alberta. Search Thomas Maltais and Amanda, with twins Marc and Léo.",
-      "current_status": "Indexed match located. Original page pending.",
+      "current_status": "Original 1931 scan reviewed and preserved: Wetaskiwin226/subdistrict58/p9/lines35–38, e011759618. Thomas31, Amanda25, sons LeoG. and Marc each1.",
       "purpose": "Capture district, subdistrict, page, lines, household and image."
     },
     {
@@ -17933,7 +18049,7 @@
       ],
       "record": "Joseph, Nellie and Raymond in 1926 and 1931",
       "target": "Wetaskiwin district in 1926. Begin district 54, subdistrict 50 if residence was township 50, range 24 W4.",
-      "current_status": "1926 indexed Raymond match located.",
+      "current_status": "Original 1911 couple, 1926 family and 1931 family images reviewed and preserved. Raymond14 appears as son in1931, e011759616, p7/lines7–11.",
       "purpose": "Verify household and residences against original images."
     },
     {
@@ -17946,7 +18062,7 @@
       ],
       "record": "Alphonse and Anna Marie’s later census entries",
       "target": "Beaumont, Youville Convent and Achille/Zélia Royer households. Search 1921, 1926 and 1931.",
-      "current_status": "Search targets identified.",
+      "current_status": "Alphonse’s1926 page reviewed: widowed52 with mother recorded Sophie93; Zoé identity uncertain. AnnaMarie not in those two rows. Not located in bounded1931subdistrict58 search; no institutional-placement inference.",
       "purpose": "Trace Anna Marie’s childhood across households and institutions."
     },
     {

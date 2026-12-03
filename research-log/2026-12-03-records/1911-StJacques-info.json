@@ -1,0 +1,63 @@
+{
+  "status": "original census image visually reviewed; strong household match",
+  "year": 1911,
+  "people": [
+    "P05",
+    "P06"
+  ],
+  "title": "Joseph and Nellie St. Jacques in Beaumont, 1911",
+  "source_url": "http://data2.collectionscanada.gc.ca/1911/pdf/e001933084.pdf",
+  "discovery_url": "https://westendvancouver.wordpress.com/biographies-a-m/biographies-m/mccaul-charles-coursolles-1858-1928/",
+  "image_id": "e001933084",
+  "province": "Alberta",
+  "district_name": "Strathcona",
+  "district_number": "6",
+  "subdistrict_number": "37",
+  "subdistrict_description": "Townships 47, 48, 49, 50 in range 24 west of the 4th Meridian, including Village of Millet, also Beaumont",
+  "page": "4",
+  "lines": "20–21",
+  "dwelling": "33",
+  "family": "34",
+  "location_written": "32–50–24 (section–township–range)",
+  "reel": "T-20332",
+  "schedule": "1 (population)",
+  "full_file": "e001933084-native-0.jpeg",
+  "detail_file": "1911-StJacques-household.jpg",
+  "header_file": "1911-StJacques-header.jpg",
+  "original_pdf": "e001933084.pdf",
+  "transcription": [
+    {
+      "line": 20,
+      "surname": "St Jacques",
+      "given_name": "Joseph",
+      "sex": "M",
+      "relationship": "Head",
+      "marital_status": "M",
+      "month": "Dec",
+      "year": "1882 [?]",
+      "age": "27",
+      "birthplace": "Q",
+      "occupation": "Farmer"
+    },
+    {
+      "line": 21,
+      "surname": "[ditto]",
+      "given_name": "Nellie",
+      "sex": "F",
+      "relationship": "Wife",
+      "marital_status": "M",
+      "month": "Dec",
+      "year": "1892 [?]",
+      "age": "19",
+      "birthplace": "U.S.A."
+    }
+  ],
+  "reading": "The original page names Joseph St Jacques, married head, age 27, farmer born in Quebec, and Nellie, his wife, age 19, born in the United States, at section 32, township 50, range 24. This closely matches the couple in the Beaumont history, their 1910 marriage account and their already reviewed 1926 household. No children are listed in this two-person household. Raymond was not yet born. The handwritten birth-month/year entries appear Dec 1882 and Dec 1892, but the final year digits are not fully clear and the ages/known dates disagree; preserve the image and do not replace the existing birth dates. Nellie’s maiden name is not supplied by the census.",
+  "citation": "Library and Archives Canada, Census of Canada, 1911, Alberta, district 6, Strathcona, enumeration subdistrict 37, p. 4, lines 20–21, dwelling 33, family 34; schedule 1, RG31, reel T-20332; digital image e001933084. Native image extracted unchanged from official one-page PDF; accessed 3 December 2026.",
+  "limits": [
+    "Exact birth dates not resolved by this census.",
+    "Census does not give Nellie’s maiden surname.",
+    "This record corroborates the couple; do not infer children or full ancestral chain."
+  ],
+  "asset_notes": "Native grayscale JPEG3827×2421 extracted with PyMuPDF from official PDF. Household/header are crops of same page, not additional independent records."
+}

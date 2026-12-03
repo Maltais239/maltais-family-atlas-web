@@ -53,3 +53,5 @@ body:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opac
 /* Archive provenance and conflicting photograph identifications. */
 .album-filters{grid-template-columns:minmax(180px,1.6fr) repeat(4,minmax(120px,1fr))}.album-source-link{font-size:.875rem;color:var(--ink);text-underline-offset:3px;padding:7px 0}.identity-notice{border-left:3px solid #aa7438;background:#f5e8cc;padding:10px 12px;font-size:.9rem;line-height:1.5;color:#63481f}.identity-notice strong{font-weight:600}.record-context .outline-button{margin-bottom:14px}
 @media(max-width:1250px){.album-filters{grid-template-columns:1fr 1fr}.album-filters input{grid-column:1/-1}}@media(max-width:650px){.album-filters{grid-template-columns:1fr}.album-filters input{grid-column:auto}}
+
+.census-doc-filters{display:flex;flex-wrap:wrap}.census-doc-filters input{flex:1 1 240px;min-width:0}.census-doc-filters select{flex:0 1 190px;min-width:145px}@media(max-width:650px){.census-doc-filters input{flex-basis:100%}.census-doc-filters select{flex:1 1 140px}}

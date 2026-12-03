@@ -1,0 +1,88 @@
+{
+  "research_date": "2026-12-03",
+  "collection": "Library and Archives Canada, Census of Canada, 1931, Alberta, district 226 Wetaskiwin, subdistrict 58, municipality of Black Mud No. 488, Form 1B; RG31/R233; microfilm T-27360",
+  "finding_aid_url": "https://data2.archives.ca/pdf/pdf002/31-80_5744023_AB_open.pdf",
+  "finding_aid_locator": "Page 61 of 62: subdistrict 58, township 50 range 24 west of the fourth meridian; images e011759609–e011759619. Image e011759609 is the handwritten cover, identifying Beaumont and pages 1–10.",
+  "access_method": "Official finding-aid image IDs combined with the publicly observed LAC native-image route /dm16/d16/1931/. Each selected full native image and household crop was visually reviewed. Catalogue search was not accessible through web search; no unseen catalogue result is claimed.",
+  "census_date": "1931-06-01",
+  "records": [
+    {
+      "key": "1931-thomas-amanda-maltais",
+      "people": ["P03", "P04"],
+      "title": "Thomas and Amanda Maltais with their one-year-old sons, 1931",
+      "image_id": "e011759618",
+      "url": "https://data2.archives.ca/dm16/d16/1931/e011759618.jpg",
+      "page": 9,
+      "lines": "35–38",
+      "dwelling": 94,
+      "family": 96,
+      "place_of_abode": "SW quarter of section 4, township 50, range 24, west of the fourth meridian",
+      "full_file": "e011759618.jpg",
+      "detail_file": "1931-Thomas-Amanda-Maltais-detail.jpg",
+      "band_file": "1931-Thomas-Amanda-Maltais-band.jpg",
+      "transcription": [
+        {"line":35,"name":"Maltais Thomas","relationship":"head","sex":"M","marital_status":"M","age":31,"birthplace":"Quebec","father_birthplace":"Quebec","mother_birthplace":"Quebec"},
+        {"line":36,"name":"[Maltais] Amanda","relationship":"wife","sex":"F","marital_status":"M","age":25,"birthplace":"Alberta","father_birthplace":"Quebec","mother_birthplace":"United States"},
+        {"line":37,"name":"[Maltais] Leo G.","relationship":"son","sex":"M","marital_status":"S","age":1,"birthplace":"Alberta","father_birthplace":"Quebec","mother_birthplace":"Alberta"},
+        {"line":38,"name":"[Maltais] Marc","relationship":"son","sex":"M","marital_status":"S","age":1,"birthplace":"Alberta","father_birthplace":"Quebec","mother_birthplace":"Alberta"}
+      ],
+      "match_status": "Very strong match: spouse pair, ages 31 and 25, children Leo and Marc both age 1, local geography and parents' birthplaces agree with the existing family history. The census explicitly labels wife and sons.",
+      "reading": "The 1931 census names Thomas Maltais, 31, born in Quebec, with wife Amanda, 25, born in Alberta, and sons Leo G. and Marc, each age one. Their residence is SW4-50-24-W4 in Black Mud No. 488. This strongly identifies Darren's grandparents and the two boys described in the family history. The page does not give Amanda's maiden name or Thomas's parents' names. The boys' identical ages do not alone establish an exact birth date or that they were twins.",
+      "citation": "Library and Archives Canada, Census of Canada, 1931, Alberta, district 226 Wetaskiwin, subdistrict 58, Black Mud No. 488, Form 1B, p. 9, lines 35–38, dwelling 94, family 96; RG31/R233, microfilm T-27360; digital image e011759618. Native scan and identity detail reviewed 3 December 2026."
+    },
+    {
+      "key": "1931-adelard-alice-maltais",
+      "people": ["P09", "P10"],
+      "title": "Adélard and Alice Maltais's household, 1931",
+      "image_id": "e011759611",
+      "url": "https://data2.archives.ca/dm16/d16/1931/e011759611.jpg",
+      "page": 2,
+      "lines": "4–11",
+      "dwelling": 9,
+      "family": 10,
+      "place_of_abode": "NW quarter of section 16, township 50, range 24, west of the fourth meridian",
+      "full_file": "e011759611.jpg",
+      "detail_file": "1931-Adelard-Alice-Maltais-detail.jpg",
+      "band_file": "1931-Adelard-Alice-Maltais-band.jpg",
+      "transcription": [
+        {"line":4,"name":"Maltais Adelard","relationship":"head","sex":"M","marital_status":"M","age":66,"birthplace":"Quebec"},
+        {"line":5,"name":"[Maltais] Alice","relationship":"wife","sex":"F","marital_status":"M","age":55,"birthplace":"Quebec"},
+        {"line":6,"name":"[Maltais] Charles","relationship":"son","sex":"M","marital_status":"S","age":27,"birthplace":"Quebec"},
+        {"line":7,"name":"[Maltais] Laurent","relationship":"son","sex":"M","marital_status":"S","age":21,"birthplace":"Alberta"},
+        {"line":8,"name":"[Maltais] Gerard","relationship":"son","sex":"M","marital_status":"S","age":19,"birthplace":"Alberta"},
+        {"line":9,"name":"[Maltais] Raymond","relationship":"son","sex":"M","marital_status":"S","age":16,"birthplace":"Alberta"},
+        {"line":10,"name":"[Maltais] Marcell [as written]","relationship":"daughter","sex":"F","marital_status":"S","age":14,"birthplace":"Alberta"},
+        {"line":11,"name":"[Maltais] Gabriell [as written]","relationship":"daughter","sex":"F","marital_status":"S","age":12,"birthplace":"Alberta"}
+      ],
+      "match_status": "Very strong match to the reviewed 1926 Adélard/Alice household: same couple, approximate five-year progression of ages and several matching children.",
+      "reading": "Adélard Maltais, 66, and Alice, 55, are enumerated with Charles, Laurent, Gérard, Raymond and two daughters recorded as Marcell and Gabriell. The dwelling is NW16-50-24-W4. Spouses were born in Quebec; Charles is recorded Quebec-born and the younger children Alberta-born. The household fits the already reviewed 1926 family. Thomas is not in this household; his separate 1931 entry does not itself establish his parentage. Keep the enumerator's spellings and ages separate from normalized names and exact birth dates.",
+      "citation": "Library and Archives Canada, Census of Canada, 1931, Alberta, district 226 Wetaskiwin, subdistrict 58, Black Mud No. 488, Form 1B, p. 2, lines 4–11, dwelling 9, family 10; RG31/R233, microfilm T-27360; digital image e011759611. Native scan and identity detail reviewed 3 December 2026."
+    },
+    {
+      "key": "1931-joseph-nellie-stjacques",
+      "people": ["P05", "P06", "P01"],
+      "title": "Raymond St. Jacques, fourteen, with Joseph and Nellie, 1931",
+      "image_id": "e011759616",
+      "url": "https://data2.archives.ca/dm16/d16/1931/e011759616.jpg",
+      "page": 7,
+      "lines": "7–11",
+      "dwelling": 67,
+      "family": 68,
+      "place_of_abode": "NW quarter of section 26, township 50, range 24, west of the fourth meridian",
+      "full_file": "e011759616.jpg",
+      "detail_file": "1931-Joseph-Nellie-StJacques-detail.jpg",
+      "band_file": "1931-Joseph-Nellie-StJacques-band.jpg",
+      "transcription": [
+        {"line":7,"name":"St. Jacques Joseph","relationship":"head","sex":"M","marital_status":"M","age":48,"birthplace":"Quebec"},
+        {"line":8,"name":"[St. Jacques] Nellie","relationship":"wife","sex":"F","marital_status":"M","age":39,"birthplace":"United States","immigration_year":1896},
+        {"line":9,"name":"[St. Jacques] Emile","relationship":"son","sex":"M","marital_status":"S","age":17,"birthplace":"Alberta"},
+        {"line":10,"name":"[St. Jacques] Leontine","relationship":"daughter","sex":"F","marital_status":"S","age":16,"birthplace":"Alberta"},
+        {"line":11,"name":"[St. Jacques] Raymond","relationship":"son","sex":"M","marital_status":"S","age":14,"birthplace":"Alberta"}
+      ],
+      "match_status": "Very strong match: Joseph/Nellie spouse pair, the same children as 1926, age progression and U.S. birthplace for Nellie. Raymond's age fourteen on 1 June agrees with 20 June 1916 birth.",
+      "reading": "Joseph St. Jacques, 48, is listed with wife Nellie, 39, and children Émile, 17, Léontine, 16, and Raymond, 14. Joseph was born in Quebec, Nellie in the United States, and the children in Alberta. Nellie's immigration column reads 1896. The census explicitly calls Raymond a son of the household head, corroborating the previously reviewed 1926 entry. It does not name Nellie's maiden surname or give exact birth dates. The original uses St. Jacques without a dit name.",
+      "citation": "Library and Archives Canada, Census of Canada, 1931, Alberta, district 226 Wetaskiwin, subdistrict 58, Black Mud No. 488, Form 1B, p. 7, lines 7–11, dwelling 67, family 68; RG31/R233, microfilm T-27360; digital image e011759616. Native scan and identity detail reviewed 3 December 2026."
+    }
+  ],
+  "unresolved": "Anna Marie Royer and Alphonse Royer were not found by name in the reviewed subdistrict-58 pages. This bounded negative search is not proof of absence from the area or institutional placement. Subdistrict 57 remains to search."
+}

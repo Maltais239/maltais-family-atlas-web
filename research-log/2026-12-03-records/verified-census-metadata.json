@@ -1,0 +1,144 @@
+[
+  {
+    "key": "census1851-gobeil",
+    "people": [
+      "P23",
+      "P47",
+      "P48"
+    ],
+    "title": "Alexandre Gobeil with Eucher and Geneviève, 1851/1852",
+    "year": "1851/1852",
+    "type": "Original census page",
+    "native_file": "/workspace/scratch/c7aa575aff0a/work/more-records/recovered/e002315314.jpg",
+    "detail_file": "/workspace/scratch/c7aa575aff0a/work/more-records/recovered/1851-Gobeil-household.jpg",
+    "page_file": "/workspace/scratch/c7aa575aff0a/work/more-records/recovered/1851-Gobeil-page1.jpg",
+    "url": "https://data2.collectionscanada.ca/e/e093/e002315314.jpg",
+    "citation": "Library and Archives Canada, Census of 1851 (enumerated in Canada East in 1852), Canada East, Saguenay county, district 27, subdistrict 371, Township of Bagot, nominal schedule, p.1a, lines20–29; microfilm C-1138; image e002315314.",
+    "partial_transcription": [
+      {
+        "line": 20,
+        "name": "Eucher Gobeil",
+        "occupation": "Cultivateur",
+        "age_as_recorded": 46
+      },
+      {
+        "line": 21,
+        "name": "Geneviève Bouchard",
+        "age_as_recorded": 42
+      },
+      {
+        "line": 22,
+        "name": "Alexandre Gobeil",
+        "age_as_recorded": 19
+      }
+    ],
+    "rationale": "Strong household match to existing Alexandre Gobeil and his compiled parents Eucher/Eugène Gobeil and Geneviève Bouchard. Exact adult pair plus young Alexandre and Bagot locality corroborate the existing1855 marriage abstract.",
+    "limits": "Partial transcription only. The age column is age at next birthday, not an exact birth date. The schedule does not expressly label parent-child relationships. Do not promote the connecting parentage to proved solely from co-residence. Household/family number is not visible on part a; no number supplied. The official district list places Bagot under district27Saguenay, even though the handwritten header is damaged/ambiguous.",
+    "official_locator_url": "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/pre-confederation/1851/districts/canada-east-quebec.html",
+    "read_visually": true,
+    "accessed": "2026-12-03",
+    "native_sha256": "ec21c7d81cf26d31691bb7bb76f0438983b0f7326c34a7aa7f246feac6053e3a"
+  },
+  {
+    "key": "census1926-alphonse-royer",
+    "people": [
+      "P07"
+    ],
+    "candidate_people": [
+      "P18"
+    ],
+    "title": "Alphonse Royer and a mother recorded as Sophie, 1926",
+    "year": "1926",
+    "type": "Original census page",
+    "native_file": "/workspace/scratch/c7aa575aff0a/work/more-records/recovered/e011266868.jpg",
+    "detail_file": "/workspace/scratch/c7aa575aff0a/work/more-records/recovered/1926-Alphonse-Royer-household.jpg",
+    "url": "https://data2.collectionscanada.ca/1926/jpg/e011266868.jpg",
+    "citation": "Library and Archives Canada, Census of the Prairie Provinces, 1926, Alberta, district54Wetaskiwin, subdistrict49, Black Mud, p.8, lines21–22; image e011266868. Section20, Township50, Range23, W4.",
+    "partial_transcription": [
+      {
+        "line": 21,
+        "name": "Royer Alphonse",
+        "relationship": "Head",
+        "sex": "M",
+        "marital_status": "V (widowed)",
+        "age_as_recorded": 52,
+        "birthplace": "Quebec"
+      },
+      {
+        "line": 22,
+        "name": "[Royer] Sophie",
+        "relationship": "mother",
+        "sex": "F",
+        "marital_status": "V (widowed)",
+        "age_as_recorded": 93,
+        "birthplace": "Quebec"
+      }
+    ],
+    "rationale": "Alphonse52, widowed, in the Beaumont/Black Mud area matches the known Alphonse1874 working birth and wife death1923. Mother93 is consistent in age with Zoé1833 but the given name appears Sophie.",
+    "limits": "Do not silently change Sophie to Zoé. Link the page to Alphonse; maternal identity remains a candidate because of the given-name conflict. Revised/crossed household-number entries are ambiguous, so no exact dwelling/family number is asserted. No daughter Anna Marie appears in these two rows; absence here does not establish her residence elsewhere.",
+    "official_locator_url": "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/prairie-provinces/1926/districts/alberta.html",
+    "read_visually": true,
+    "accessed": "2026-12-03",
+    "native_sha256": "253f6b80571177cd0d9e601c5121a7f20aeff740b0bf7b6c9921beb741d81888"
+  },
+  {
+    "key": "census1926-jean-elizabeth-royer",
+    "people": [
+      "P491",
+      "P492",
+      "P505",
+      "P503"
+    ],
+    "title": "John and Elizabeth Royer with their family, 1926",
+    "year": "1926",
+    "type": "Original census page",
+    "native_file": "/workspace/scratch/c7aa575aff0a/work/more-records/recovered/e011266874.jpg",
+    "detail_file": "/workspace/scratch/c7aa575aff0a/work/more-records/recovered/1926-Jean-Elizabeth-Royer-household.jpg",
+    "url": "https://data2.collectionscanada.ca/1926/jpg/e011266874.jpg",
+    "citation": "Library and Archives Canada, Census of the Prairie Provinces, 1926, Alberta, district54Wetaskiwin, subdistrict50, Blackmud, p.4, lines1–6, residence31, family32; image e011266874. Section26, Township50, Range24, W4.",
+    "partial_transcription": [
+      {
+        "line": 1,
+        "name": "Royer John",
+        "relationship": "head",
+        "age_as_recorded": 66
+      },
+      {
+        "line": 2,
+        "name": "Royer Elizabeth",
+        "relationship": "wife",
+        "age_as_recorded": 59
+      },
+      {
+        "line": 3,
+        "name": "Royer Wilfred",
+        "relationship": "son",
+        "age_as_recorded": 25
+      },
+      {
+        "line": 4,
+        "name": "Royer Philip",
+        "relationship": "son",
+        "age_as_recorded": 22
+      },
+      {
+        "line": 5,
+        "name": "Caouette Celestin",
+        "relationship": "son in law",
+        "age_as_recorded": 31
+      },
+      {
+        "line": 6,
+        "name": "Caouette Amanda",
+        "relationship": "daughter",
+        "age_as_recorded": 37
+      }
+    ],
+    "rationale": "Strong household match to Jean/Élise (Elizabeth) Royer: corresponding couple, Blackmud residence and sons Wilfrid/Philippe match the Beaumont account. John/Elizabeth are preserved as recorded names; no change to canonical display names required.",
+    "limits": "Ages remain as recorded and differ from some compiled birth years. Caouette given names are a partial visual reading, not a complete transcription; no new cousin profiles/relationships should be created solely from this partial reading. The first two birthplace cells have later overmarking; do not infer specific birthplaces from those marks.",
+    "official_locator_url": "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/prairie-provinces/1926/districts/alberta.html",
+    "read_visually": true,
+    "accessed": "2026-12-03",
+    "native_sha256": "786a87aee78f4fcf45161331554d43aaadf8c9c3523aec4b3e6c384202aff754"
+  }
+]

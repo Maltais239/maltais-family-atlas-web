@@ -168,7 +168,7 @@
     return compactStart?2:8;
   }
   const startingGenerations=initialGenerations();
-  const state = {page:'generations',view:'fan',root:'ROOT',selected:'P03',generations:startingGenerations,fanGenerations:startingGenerations,pedigreeGenerations:Math.min(startingGenerations,8),detail:'records',zoom:1,panX:0,panY:0,history:[],place:'beaumont',sourceQuery:'',sourceFilter:'all',sourceFocus:null,documentQuery:'',documentType:'all',documentBranch:'all',albumQuery:'',albumBranch:'all',albumKind:'all',albumScope:'all',albumSource:'all',notes:storedNotes()};
+  const state = {page:'generations',view:'fan',root:'ROOT',selected:'P03',generations:startingGenerations,fanGenerations:startingGenerations,pedigreeGenerations:Math.min(startingGenerations,8),detail:'records',zoom:1,panX:0,panY:0,history:[],place:'beaumont',sourceQuery:'',sourceFilter:'all',sourceFocus:null,documentQuery:'',documentType:'all',documentBranch:'all',documentYear:'all',albumQuery:'',albumBranch:'all',albumKind:'all',albumScope:'all',albumSource:'all',notes:storedNotes()};
   let visibleSlots = [];
   let toastTimer;
   let lastImageFocus;
@@ -344,7 +344,7 @@
         let fontSize=compact&&state.generations<=3?(slot.depth===1?34:slot.depth===2?32:27):state.generations<=4?(slot.depth===1?25:slot.depth===2?28:26):slot.depth===1?20:slot.depth===2?20:slot.depth===3?23:slot.depth===4?20:slot.depth===5?17:15;
         if(slot.depth===2&&person.display_name)fontSize*=.88;
         const limit=radial?Math.max(9,Math.floor((outer-inner-12)/(fontSize*.48))):slot.depth===1?12:15;
-        const nameLines={P01:['Raymond','St. Jacques','dit Cheval'],P02:['Anna Marie','Royer'],P03:['Thomas','Maltais'],P04:['Amanda','Lavigne','dite Rivard']};
+        const nameLines={P01:['Raymond','St. Jacques'],P02:['Anna Marie','Royer'],P03:['Thomas','Maltais'],P04:['Amanda','Lavigne']};
         let displayName=person?shortName(person):'Research pending';
         if(slot.depth>=5){const parts=displayName.split(/\s+dit(?:e)?\s+/i)[0].split(' ');const surname=parts.at(-2)==='St.'?parts.slice(-2).join(' '):parts.at(-1);displayName=parts.length>1?parts[0].charAt(0)+'. '+surname:displayName;}
         let lines=person && slot.depth===2 && nameLines[person.id] ? nameLines[person.id] : wrappedName(displayName,slot.depth===2?11:limit);
@@ -743,21 +743,26 @@
     if(/burial|death/i.test(record.title+' '+record.type))return 'burial';
     return 'marriage';
   }
+  function censusYear(record) {
+    return documentCategory(record)==='census' ? String(record.census_year || (record.date.match(/\b(?:16|17|18|19)\d{2}\b/) || [])[0] || '') : '';
+  }
   function filteredDocuments() {
     const query=normalize(state.documentQuery);
     const branchIds=state.documentBranch==='all'?null:ancestorsOf(state.documentBranch);
     return RECORDS.map((record,index)=>({record,index})).filter(({record})=>{
       const text=[record.title,record.date,record.type,...record.people.map(id=>people.get(id)?.name || '')].join(' ');
-      return (!query||normalize(text).includes(query))&&(state.documentType==='all'||documentCategory(record)===state.documentType)&&(!branchIds||record.people.some(id=>branchIds.has(id)||people.get(id)?.branch===people.get(state.documentBranch)?.branch));
+      return (state.documentYear==='all'||censusYear(record)===state.documentYear)&&(!query||normalize(text).includes(query))&&(state.documentType==='all'||documentCategory(record)===state.documentType)&&(!branchIds||record.people.some(id=>branchIds.has(id)||people.get(id)?.branch===people.get(state.documentBranch)?.branch));
     });
   }
   function renderDocuments() {
     const originals=RECORDS.filter(record=>/Original/.test(record.type)).length;
-    $('#content-view').innerHTML=`<div class="document-hero"><p class="page-intro">Open the actual pages behind the family story. Read a baptism, compare a census household, or return to a Beaumont family account. Each document keeps its citation and research limits.</p><div class="document-stats"><span><strong>${RECORDS.length}</strong> document images</span><span><strong>${originals}</strong> original record images</span><span>4 family branches</span></div></div><div class="document-filters"><label class="sr-only" for="document-search">Search documents</label><input id="document-search" type="search" placeholder="Search a person, place or document" value="${escape(state.documentQuery)}"><label class="sr-only" for="document-type">Document type</label><select id="document-type"><option value="all">All documents</option><option value="baptism">Birth & baptism</option><option value="marriage">Marriage & indexes</option><option value="burial">Death & burial</option><option value="census">Census pages</option><option value="book">Beaumont book</option><option value="chart">Family chart</option><option value="notarial">Migration & notarial</option><option value="research">Research & dossiers</option></select><label class="sr-only" for="document-branch">Family branch</label><select id="document-branch"><option value="all">All families</option><option value="P01">St. Jacques</option><option value="P02">Royer</option><option value="P03">Maltais</option><option value="P04">Lavigne</option></select></div><p id="document-count" class="document-count" aria-live="polite"></p><div id="document-grid" class="document-grid"></div><p class="story-research-note">The expanded family lines include research leads and selected archival images. Each document explains what it supports; the remaining connecting generations still need original-record checks. Book pages are family recollections; an index entry is a finding aid to a full registration.</p>`;
-    $('#document-type').value=state.documentType;$('#document-branch').value=state.documentBranch;
+    const censusYears=[...new Set(RECORDS.map(censusYear).filter(Boolean))].sort((a,b)=>parseInt(a)-parseInt(b));
+    $('#content-view').innerHTML=`<div class="document-hero"><p class="page-intro">Open the actual pages behind the family story. Read a baptism, compare a census household, or return to a Beaumont family account. Each document keeps its citation and research limits.</p><div class="document-stats"><span><strong>${RECORDS.length}</strong> document images</span><span><strong>${originals}</strong> original record images</span><span>4 family branches</span></div></div><div class="document-filters census-doc-filters"><label class="sr-only" for="document-search">Search documents</label><input id="document-search" type="search" placeholder="Search a person, place or document" value="${escape(state.documentQuery)}"><label class="sr-only" for="document-type">Document type</label><select id="document-type"><option value="all">All documents</option><option value="baptism">Birth & baptism</option><option value="marriage">Marriage & indexes</option><option value="burial">Death & burial</option><option value="census">Census pages</option><option value="book">Beaumont book</option><option value="chart">Family chart</option><option value="notarial">Migration & notarial</option><option value="research">Research & dossiers</option></select><label class="sr-only" for="document-branch">Family branch</label><select id="document-branch"><option value="all">All families</option><option value="P01">St. Jacques</option><option value="P02">Royer</option><option value="P03">Maltais</option><option value="P04">Lavigne</option></select><label class="sr-only" for="document-year">Census year</label><select id="document-year"><option value="all">All census years</option>${censusYears.map(year=>`<option value="${escape(year)}">${escape(year)} census</option>`).join('')}</select></div><p id="document-count" class="document-count" aria-live="polite"></p><div id="document-grid" class="document-grid"></div><p class="story-research-note">The expanded family lines include research leads and selected archival images. Each document explains what it supports; the remaining connecting generations still need original-record checks. Book pages are family recollections; an index entry is a finding aid to a full registration.</p>`;
+    $('#document-type').value=state.documentType;$('#document-branch').value=state.documentBranch;$('#document-year').value=state.documentYear;
     $('#document-search').oninput=event=>{state.documentQuery=event.target.value;renderDocumentCards();};
     $('#document-type').onchange=event=>{state.documentType=event.target.value;renderDocumentCards();};
     $('#document-branch').onchange=event=>{state.documentBranch=event.target.value;renderDocumentCards();};
+    $('#document-year').onchange=event=>{state.documentYear=event.target.value;renderDocumentCards();};
     renderDocumentCards();
   }
   function renderDocumentCards() {

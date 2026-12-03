@@ -2,12 +2,12 @@
 
 Family history for Darren Maltais, built around Raymond St. Jacques and Anna Marie Royer, Thomas Maltais and Amanda Lavigne, and their extended families.
 
-## Current edition — 2 December 2026
+## Current edition — 3 December 2026
 
-- 513 people, 528 parent relationships and 268 cited sources.
+- 513 people, 528 parent relationships and 279 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 67 document images, including 32 original-record images (some are details or reproductions, not independent records).
+- 88 document images, including 49 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -33,3 +33,11 @@ Ten PAA online photograph reference copies retain exact catalogue references, pr
 One new independent census record adds Alice Gobeil, age five, in Alexandre and Mathilde’s 1881 St. Alphonse household. The native scan, full relevant leaf and household detail are three views of that one record. It corroborates the existing 1895 marriage, without changing birth dates or promoting census co-residence into explicit parentage.
 
 The Jeannine Goudreau fonds (PR3378), including the two 1990 Royer genealogies PR2010.0066/54–55, is recorded as an undigitized research lead. Precise parish-record targets and access failures are in `research-log/2026-12-02-primary-records/`; no blocked image was treated as reviewed evidence.
+
+## More census households — 3 December 2026
+
+Seven newly reviewed census households preserve full native pages and household details: Bagot Gobeils in1851/1852; Joseph/Nellie St.Jacques in1911; Alphonse and Jean/Elizabeth Royer households in1926; Thomas/Amanda, Adélard/Alice and Joseph/Nellie/Raymond households in1931. The1931 Thomas/Amanda page lists LéoG. and Marc, each one year old. Exact citations, readings and conflicts are in `research-log/2026-12-03-records/`. The Documents view can now filter census images by year. Existing1901 and1881 pages remain available. Further1891,1871 and1861 targets remain open.
+
+Two1681 household scans are explicitly labelled later archival handwritten transcripts on C-2474, with F-765 recorded as the original-manuscript route. A1663 Royer–Targer marriage entry is preserved from a published reproduction, without treating the modern sidebar as original parentage evidence. A1955 DavidAlphonseRoyer government death-index candidate records20March1955, Edmonton; it remains a finding aid to the registration. The1926 mother recorded as Sophie is not silently renamed Zoé.
+
+Grandparents RaymondSt.Jacques and AmandaLavigne use plain display names, including the fan. Other relatives’ existing name variants remain. No browser-compatibility changes were made. The other chat’s handoff is retained as a research guide; its unreviewed leads are not promoted into claims. One misleading1891 asset was rejected after visual review.
