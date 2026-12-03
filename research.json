@@ -1,6 +1,6 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-03-census",
+  "version": "2026-12-03-checklist",
   "as_of": "2026-12-03",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
@@ -422,7 +422,8 @@
       "notes": "Named as Adélard’s father in 1895 marriage. Earlier identity requires 1845 marriage.",
       "source_ids": [
         "S04",
-        "S19"
+        "S19",
+        "S282"
       ]
     },
     {
@@ -437,7 +438,8 @@
         "S04",
         "S19",
         "S28",
-        "S77"
+        "S77",
+        "S282"
       ]
     },
     {
@@ -447,12 +449,14 @@
       "birth_display": "5 January 1832, community",
       "death_display": "9 January 1908, community",
       "aliases": "",
-      "notes": "Named as Alice’s father in 1895 marriage. 1881 census, St. Alphonse, p.42: Alexandre 47, Mathilde 43 and Alice 5 share family 150, dwelling 127. This corroborates the household named in the existing 1895 marriage; the census does not explicitly state relationships or Mathilde’s maiden name, and reported ages do not replace exact birth dates.",
+      "notes": "Named as Alice’s father in 1895 marriage. 1881 census, St. Alphonse, p.42: Alexandre 47, Mathilde 43 and Alice 5 share family 150, dwelling 127. This corroborates the household named in the existing 1895 marriage; the census does not explicitly state relationships or Mathilde’s maiden name, and reported ages do not replace exact birth dates. A later 1959 correction names Marguerite Bouchard as Alexandre’s mother, conflicting with the Geneviève reading; the original 1855 act is still needed (S280).",
       "source_ids": [
         "S04",
         "S31",
         "S268",
-        "S274"
+        "S274",
+        "S280",
+        "S281"
       ]
     },
     {
@@ -466,7 +470,8 @@
       "source_ids": [
         "S04",
         "S31",
-        "S268"
+        "S268",
+        "S280"
       ]
     },
     {
@@ -810,7 +815,9 @@
       "source_ids": [
         "S31",
         "S66",
-        "S274"
+        "S274",
+        "S280",
+        "S281"
       ]
     },
     {
@@ -820,11 +827,13 @@
       "birth_display": "27 February 1810, community",
       "death_display": "8 December 1865, community",
       "aliases": "",
-      "notes": "1855 marriage abstract names mother of Alexandre.",
+      "notes": "1855 marriage abstract names mother of Alexandre. A later 1959 correction names Marguerite Bouchard as Alexandre’s mother, conflicting with the Geneviève reading; the original 1855 act is still needed (S280).",
       "source_ids": [
         "S31",
         "S67",
-        "S274"
+        "S274",
+        "S280",
+        "S281"
       ]
     },
     {
@@ -8466,11 +8475,12 @@
       "parent_id": "P48",
       "relationship": "mother",
       "source_ids": [
-        "S31"
+        "S31",
+        "S280"
       ],
       "evidence_status": "Published register abstract",
       "locator": "5 February 1855, printed p.84",
-      "caveat": ""
+      "caveat": " Conflicting published mother names: Geneviève / Marguerite Bouchard; original 1855 marriage and 1832 baptism needed."
     },
     {
       "id": "R045",
@@ -15437,7 +15447,7 @@
       "url": "https://shistoriquesaguenay.com/wp-content/uploads/2023/03/Saguenayensia_vol_01_no_04_1959_complet.pdf#page=17",
       "locator": "Saguenayensia, file vol_01_no_04_1959_complet.pdf. Printed p.84, entry dated 5 February 1855, Chicoutimi.",
       "local_files": "",
-      "evaluation": "Names Eugène Gobeil/Geneviève Bouchard and Jean-Baptiste Pépin dit Lachance/Marie-Anne Bouchard. Original marriage pending.",
+      "evaluation": "Names Eugène Gobeil/Geneviève Bouchard and Jean-Baptiste Pépin dit Lachance/Marie-Anne Bouchard. Original marriage pending. Later correction S280 instead names Marguerite Bouchard; original act required to resolve the mother’s name.",
       "accessed": "2026-12-01"
     },
     {
@@ -17929,9 +17939,78 @@
       "local_files": "dist/assets/e011759616.jpg; dist/assets/1931-Joseph-Nellie-StJacques-detail.jpg",
       "evaluation": "Joseph St. Jacques, 48, is listed with wife Nellie, 39, and children Émile, 17, Léontine, 16, and Raymond, 14. Joseph was born in Quebec, Nellie in the United States, and the children in Alberta. Nellie's immigration column reads 1896. The census explicitly calls Raymond a son of the household head, corroborating the previously reviewed 1926 entry. It does not name Nellie's maiden surname or give exact birth dates. The original uses St. Jacques without a dit name.",
       "accessed": "2026-12-03"
+    },
+    {
+      "id": "S280",
+      "title": "Alexandre Gobeil: correction to the 1855 marriage abstract",
+      "type": "Published parish-register abstract and erratum; original act unviewed",
+      "url": "https://shistoriquesaguenay.com/wp-content/uploads/2023/03/Saguenayensia_vol_01_no_06_1959_complet.pdf#page=15",
+      "locator": "Léonidas Bélanger, “Les mariages de la région,” Saguenayensia 1(6), November–December 1959, p.135 (PDF p.15), correcting the 5 February 1855 entry in 1(4), p.84.",
+      "evaluation": "The correction names Eucher Gobeil and Marguerite Bouchard. The existing abstract and bride-side index give Geneviève. Preserve this conflict pending the original Chicoutimi marriage, 5 February 1855, p.03. This published correction is not a reviewed original act.",
+      "local_files": "",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S281",
+      "title": "Gobeil donation, 31 January 1855: notarial index lead",
+      "type": "Notarial finding aid; original and transcription unviewed",
+      "url": "https://sgcf.com/Uploads/2025_Contrats_transcrits_A_K.pdf#page=632",
+      "locator": "Société généalogique canadienne-française, Fonds Marcel-Trudel, Liste des contrats transcrits, 2025, document/image 15293; Louis-Zéphirin Rousseau, donation, 31 January 1855, four pages.",
+      "evaluation": "The index lists Alexandre Gobeil and Eugène Gobeil under document 15293, with Geneviève indexed as BOUCAHRD under the same number. Their identities, relationship and property terms require the act. No original or transcription has been read and no purchase made.",
+      "local_files": "",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S282",
+      "title": "Joseph Maltais and Luce: a second parish to check for 1845",
+      "type": "Historical article quoting a family letter; original letter and marriage unviewed",
+      "url": "https://shistoriquesaguenay.com/wp-content/uploads/2025/06/Saguenayensia_vol_58_no_03_2017_complet.pdf",
+      "locator": "Donald Maltais, “Le clan Maltais et les premiers moulins du Saguenay,” Saguenayensia 58(3), 2017, pp.22–39; relevant quotation pp.23–24, note 3 p.39. Original letter: Société historique du Saguenay, P002-D10-P3, 3 January 1938, to Mgr Victor Tremblay.",
+      "evaluation": "A quoted 1938 letter places Joseph and Luce’s 22 October 1845 marriage at Grande-Baie; community indexes give Baie-Saint-Paul. Search both parishes. The article supplies original letter locator P002-D10-P3; the letter and marriage act remain unviewed. This does not settle the Larouche/Gauthier identity or parents.",
+      "local_files": "",
+      "accessed": "2026-12-03"
     }
   ],
   "research_queue": [
+    {
+      "id": "Q-GOBDON1855",
+      "priority": "High",
+      "person_ids": [
+        "P23",
+        "P47",
+        "P48"
+      ],
+      "record": "Gobeil donation of 31 January 1855",
+      "target": "Notary Louis-Zéphirin Rousseau; SGCF Fonds Marcel-Trudel document15293, four pages.",
+      "current_status": "Index only (S281); original and transcript unviewed. No purchase made.",
+      "purpose": "Establish identities and any stated family or property relationships."
+    },
+    {
+      "id": "Q-GOB1827",
+      "priority": "High",
+      "person_ids": [
+        "P47",
+        "P48"
+      ],
+      "record": "Eucher and Geneviève’s 1827 marriage image",
+      "target": "Saint-Étienne, La Malbaie, 9 January 1827; SHLSJ refs544/1002.",
+      "current_status": "Register abstracts disagree over the groom’s mother. Original unreviewed.",
+      "purpose": "Verify the next older parental couple after Alexandre’s connection is checked."
+    },
+    {
+      "id": "Q-GOB1855",
+      "priority": "Highest",
+      "person_ids": [
+        "P23",
+        "P24",
+        "P47",
+        "P48"
+      ],
+      "record": "Alexandre and Mathilde’s 1855 marriage image",
+      "target": "Saint-François-Xavier, Chicoutimi, 5 February 1855, Drouin p.03; SHLSJ refs7656/38650.",
+      "current_status": "Original unreviewed. Published mother-name conflict Geneviève/Marguerite Bouchard (S280).",
+      "purpose": "Read the four parents and compare the existing 1851 household before accepting the maternal link."
+    },
     {
       "id": "Q01",
       "priority": "Highest",
@@ -17999,8 +18078,8 @@
         "P22"
       ],
       "record": "Joseph Maltais and Luce’s 1845 marriage",
-      "target": "Reported 22 October 1845, Baie-Saint-Paul. Drouin/BAnQ.",
-      "current_status": "Community genealogy lead.",
+      "target": "22 October 1845: compare Baie-Saint-Paul and Saint-Alexis-de-la-Grande-Baie parish registers; the latter locality is reported in a quoted 1938 letter (S282).",
+      "current_status": "Exact act unreviewed. Published locality conflict recorded; original letter locator P002-D10-P3. Luce’s proposed Gauthier parents remain unconnected.",
       "purpose": "Resolve Gauthier/Larouche identity before extending Joseph’s line."
     },
     {

@@ -4,7 +4,7 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 3 December 2026
 
-- 513 people, 528 parent relationships and 279 cited sources.
+- 513 people, 528 parent relationships and 282 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
 - 88 document images, including 49 original-record images (some are details or reproductions, not independent records).
@@ -41,3 +41,13 @@ Seven newly reviewed census households preserve full native pages and household 
 Two1681 household scans are explicitly labelled later archival handwritten transcripts on C-2474, with F-765 recorded as the original-manuscript route. A1663 Royer–Targer marriage entry is preserved from a published reproduction, without treating the modern sidebar as original parentage evidence. A1955 DavidAlphonseRoyer government death-index candidate records20March1955, Edmonton; it remains a finding aid to the registration. The1926 mother recorded as Sophie is not silently renamed Zoé.
 
 Grandparents RaymondSt.Jacques and AmandaLavigne use plain display names, including the fan. Other relatives’ existing name variants remain. No browser-compatibility changes were made. The other chat’s handoff is retained as a research guide; its unreviewed leads are not promoted into claims. One misleading1891 asset was rejected after visual review.
+
+## Source checklist and older research — 3 December 2026
+
+Sources now opens a person-by-person research checklist, with a separate Source archive view. Filter all ancestors, earlier ancestors, close family or everyone; filter by family group and coverage, open saved images directly, and download the current selection as CSV. Each profile has a Check source coverage link. The direct checklist URL uses `?view=checklist`.
+
+The file-level audit distinguishes a person’s own birth/baptism, own marriage and own death/burial from being named as a parent, a census appearance, an index finding aid, candidate identity, later transcript or photograph. Across all513 profiles,40 have at least one audited original-record appearance:6 ownbirth/baptism subjects,6 ownmarriage subjects,1 owndeath/burial subject and21 census subjects, with overlap between categories. Grandparent marriage indexes do not check the full marriage-act box. The six ownmarriage subjects include three couples; two pages of an act remain one event.
+
+The older Gobeil research now records the Geneviève/MargueriteBouchard conflict in the1855marriage abstracts and1959correction. A31January1855donation indexed under AlexandreGobeil, EugèneGobeil andGenevièveBOUCAHRD is a new finding-aid target, not a reviewed original. ForJosephMaltais/Luce, a2017article quoting a1938letter adds Grande-Baie as an alternate1845marriage search locality beside Baie-Saint-Paul; originalletter locatorP002-D10-P3 is retained. None of these leads adds proved parentage or a new original image. Detailed audits, precise targets and access outcomes are in `research-log/2026-12-03-checklist/`.
+
+Run `node scripts/check-source-checklist.cjs` from the source checkout to verify role mappings and references, then `python build.py` for the web data and standalone HTML.

@@ -1,0 +1,112 @@
+{
+  "research_date": "2026-12-03",
+  "result": "No new original parish act image retrieved or reviewed. Newly documented transcription conflict and a precise notarial lead. Do not upgrade parentage.",
+  "people": [
+    "P23",
+    "P24",
+    "P47",
+    "P48"
+  ],
+  "priority_targets": [
+    {
+      "event": "Marriage Alexandre Gobeil and Mathilde Lachance/Pépin",
+      "date": "1855-02-05",
+      "parish": "Saint-François-Xavier, Chicoutimi",
+      "locator": "Drouin 1855, p.03 (SHLSJ7656 and38650)",
+      "purpose": "Read actual groom father/mother and bride parents. Mother Geneviève/Marguerite conflict must be resolved from record and broader evidence.",
+      "image_reviewed": false
+    },
+    {
+      "event": "Marriage Eucher Gobeil and Geneviève Bouchard",
+      "date": "1827-01-09",
+      "parish": "Saint-Étienne, La Malbaie",
+      "locator": "SHLSJ Genaise544 and1002. Precise original folio not located.",
+      "purpose": "Name parents for the next earlier Gobeil generation after1855connection is checked.",
+      "image_reviewed": false
+    }
+  ],
+  "transcription_conflict": {
+    "existing_S31": "Existing dataset cites Léonidas Bélanger, Les mariages de la région, Saguenayensia1(4), July–August1959,p.84; describes Eugène Gobeil/Geneviève Bouchard. This existing reading was not independently re-read from an image this pass.",
+    "errata": {
+      "title": "Léonidas Bélanger, Les mariages de la région, corrections aux notes publiées",
+      "citation": "Saguenayensia1(6), November–December1959,p.135 (PDFpage15), correction to volume1number4p.84,1855entry5February.",
+      "url": "https://shistoriquesaguenay.com/wp-content/uploads/2023/03/Saguenayensia_vol_01_no_06_1959_complet.pdf#page=15",
+      "reading": "Corrects the AlexandreGobeil entry to father EucherGobeil and mother MargueriteBouchard.",
+      "source_type": "Modern parish-register abstract/erratum, not original1855act",
+      "web_ref": "turn690122784view1",
+      "text_reviewed": true,
+      "image_saved": false
+    },
+    "SHLSJ_bride": {
+      "url": "https://www.shlsj.org/genaise/fiches-completes?lastName=lachance&page=55",
+      "reference": "7656",
+      "mother_of_groom": "Geneviève Bouchard",
+      "source_type": "Register abstract"
+    },
+    "SHLSJ_groom": {
+      "url": "https://www.shlsj.org/genaise/fiches-completes?fatherFirstName=eucher&page=1",
+      "reference": "38650",
+      "mother_of_groom": "Marguerite Bouchard",
+      "source_type": "Register abstract"
+    },
+    "interpretation": "Preserve both readings. Original1855marriage and Alexandre’s1832baptism are needed. Existing1851household Eucher/Geneviève/Alexandre is corroboration, not resolution by majority."
+  },
+  "new_notarial_finding_aid": {
+    "parties_as_indexed": [
+      "Alexandre Gobeil",
+      "Eugène Gobeil"
+    ],
+    "type": "Donation",
+    "date": "1855-01-31",
+    "notary": "Louis-Zéphirin Rousseau",
+    "index_document_number": "15293",
+    "index_page_count": "4",
+    "index_url": "https://sgcf.com/Uploads/2025_Contrats_transcrits_A_K.pdf#page=632",
+    "collection": "SGCF Fonds Marcel-Trudel, Liste des contrats transcrits (March2025update)",
+    "image_reviewed": false,
+    "transcript_reviewed": false,
+    "identity_status": "Candidate relevance: both names occur under same document number five days before proposed1855marriage. Index alone does not establish identities, relationship or property.",
+    "service_url": "https://www.sgcf.com/acte-notarie-transcrit",
+    "service_terms_observed": "Official service advertises10CADfor a transcribed act plus original copy totaling10pagesorless; no purchase or contact made.",
+    "web_refs": [
+      "turn217439007search36",
+      "turn741229120search0"
+    ]
+  },
+  "other_conflict": {
+    "event": "1827marriage",
+    "groom_abstract544": "EucherGobeil, fatherBarthélémyGobeil, motherMarieTremblay; brideGenevièveBouchard, parentsDidaceBouchard/MadeleinePerron.",
+    "bride_abstract1002": "GenevièveBouchard has DidaceBouchard/MadeleinePerron; spouseEucher fatherBarthélémy but spouse mother incorrectly repeats MadeleinePerron, conflicting with544.",
+    "consequence": "Another reason to inspect original rather than adopt abstract fields mechanically.",
+    "urls": [
+      "https://www.shlsj.org/genaise/fiches-completes?lastName=gob&page=16",
+      "https://www.shlsj.org/genaise/fiches-completes?fatherFirstName=did&lastName=bouchard&page=1"
+    ]
+  },
+  "access_log": [
+    {
+      "site": "BAnQ",
+      "status": "Previously explicitRadwareBotManagerblock documented in repository; respected and not retried thispass."
+    },
+    {
+      "url": "https://fam-tree.net/CathyTree/LaChance/17000/16038.php",
+      "status": "Webopen failed; ordinaryHTTP503. No image obtained."
+    },
+    {
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-HWP1?cc=1321742&wc=HCFF-VZ9%3A13637701%2C13637702%2C15866501",
+      "status": "Adjacent1856originalreference only, not target1855image; ordinaryHTTP403. No viewer or image reviewed."
+    },
+    {
+      "site": "FamilySearch waypoint",
+      "status": "Webretrieval rendered collection citylist/JavaScript-requiredmessage, not518-image register. No particular1855image located."
+    },
+    {
+      "site": "GenealogyQuebec",
+      "status": "Publicnamepage confirms1855marriage category atChicoutimi, but buttons invoke name search rather than expose a record ID/image. No subscriber operation attempted."
+    },
+    {
+      "site": "Saguenayensia PDFs",
+      "status": "Webtextavailable forerratum; ordinaryPDFdownload403. Webscreenshot returned only source reference, not retrievableimagebytes. Parent notified of exactPDFpage forpossiblebrowserpreservation."
+    }
+  ]
+}

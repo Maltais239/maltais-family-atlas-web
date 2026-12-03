@@ -37,6 +37,7 @@ html=html.replace('<script src="maps.js"></script>','<script>'+(dist/'maps.js').
 html=html.replace('<script src="census.js"></script>','<script>'+(dist/'census.js').read_text().replace('</script','<\\/script')+'</script>')
 html=html.replace('<script src="extension.js"></script>','<script>'+(dist/'extension.js').read_text().replace('</script','<\\/script')+'</script>')
 html=html.replace('<script src="offline.js"></script>','<script>'+(dist/'offline.js').read_text().replace('</script','<\\/script')+'</script>')
+html=html.replace('<script src="checklist.js"></script>','<script>'+(dist/'checklist.js').read_text().replace('</script','<\\/script')+'</script>')
 html=html.replace('<script src="app.js"></script>','<script>'+(dist/'app.js').read_text().replace('</script','<\\/script')+'</script>')
 html=html.replace('href="assets/research-report.pdf" target="_blank" rel="noopener"','href="#" id="download-report" download="Maltais-Family-Research.pdf"')
 html=html.replace('Read the first research report (1 December)','Download the first research report (1 December)')

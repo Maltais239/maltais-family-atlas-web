@@ -1,0 +1,50 @@
+{
+  "research_date": "2026-12-03",
+  "people": [
+    "P21",
+    "P22"
+  ],
+  "target": "Joseph Maltais and Luce Larouche / Marie-Luce Gauthier, marriage reportedly 22 October 1845",
+  "result": "No new original act image obtained; no parentage or naming confidence upgraded.",
+  "new_finding": {
+    "title": "Le clan Maltais et les premiers moulins du Saguenay",
+    "author": "Donald Maltais",
+    "publication": "Saguenayensia, volume58, number3(2017), printedpp22–39; relevant quoted letter near printedpp23–24; note3 on p39.",
+    "url": "https://shistoriquesaguenay.com/wp-content/uploads/2025/06/Saguenayensia_vol_58_no_03_2017_complet.pdf",
+    "source_type": "Modern historical article quoting a 3 January 1938 family letter; not the original 1845 parish act",
+    "evidence_note": "The quoted letter places Joseph/José’s 22 October 1845 marriage to Luce Gauthier-Larouche at Grande-Baie, while community marriage indexes give Baie-Saint-Paul. Treat both places as search targets until the original is read. The article identifies Joseph with the Bagotville man who died in 1902.",
+    "text_access": "Full PDF text opened through web search; direct PDF byte download returned HTTP403. No article page or original letter image has been saved.",
+    "web_refs": [
+      "turn755758770view2",
+      "turn652039783view1"
+    ],
+    "original_letter_locator": "Société historique du Saguenay, P002-D10-P3: letter to Mgr Victor Tremblay, 3 January1938; cited in article note3. Original letter unviewed."
+  },
+  "existing_targets": [
+    {
+      "event": "1845 marriage",
+      "place_lead": "Saint-Pierre-et-Saint-Paul, Baie-Saint-Paul",
+      "familysearch_waypoint": "https://www.familysearch.org/fr/search/image/index?owc=HCMG-C68%3A13625901%3Fcc%3D1321742&cc=1321742",
+      "year_range": "BMS1830–1847; exact image/folio unresolved"
+    },
+    {
+      "event": "1845 marriage alternate locality",
+      "place_lead": "Saint-Alexis-de-la-Grande-Baie",
+      "status": "New locality to test from quoted1938letter; exact1845act unresolved"
+    },
+    {
+      "event": "Luce Larouche burial",
+      "date_lead": "1897-06-14",
+      "place": "Saint-Alphonse-de-Liguori, Bagotville",
+      "locator": "Drouin register1897,p11; FamilySearch image index428",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899S-X7VD?i=428&cc=1321742",
+      "caveat": "Reported burial date only; original must establish whether separate death date is omitted and whether recorded age is74."
+    }
+  ],
+  "access_limits": [
+    "Previous explicit BAnQ Radware bot block respected; no BAnQ request or alternate blocked-site route attempted.",
+    "FamilySearch public viewer shell opened, but further observation reached ident.familysearch.org. Automatic approval review denied access to the authentication origin because public-record lookup authority did not cover observation of possible sign-in/session information. Stopped immediately; no sign-in attempted, no original image reviewed, no workaround.",
+    "Direct public FamilySearch ARK request returned HTTP403; no bot-detection inference made from status alone."
+  ],
+  "next_methodical_step": "Obtain the 1845 parish act from either correctly identified parish and compare both spouses, parents, witnesses and exact spelling with the reviewed1895 Adélard Maltais–Alice Gobeil marriage. Until then, keep Luce’s candidate parents Jean Gauthier/Adélaïde Otis unconnected."
+}
