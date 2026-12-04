@@ -1,0 +1,23 @@
+{
+  "version": "2026-12-04-royer-lambton",
+  "people": 515,
+  "parent_links": 530,
+  "sources": 294,
+  "document_images": 97,
+  "original_record_images": 58,
+  "checklist_events": 43,
+  "people_with_original": 57,
+  "own_event_counts": {
+    "birth": 9,
+    "marriage": 14,
+    "death": 2,
+    "census": 21
+  },
+  "story_count": 4,
+  "qualified_parent_ids": [
+    "P38",
+    "P114"
+  ],
+  "preserved_baseline": true,
+  "all_checks_passed": true
+}

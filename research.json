@@ -1,6 +1,6 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-04-lavigne-originals",
+  "version": "2026-12-04-royer-lambton",
   "as_of": "2026-12-04",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
@@ -362,14 +362,15 @@
       "birth_display": "29 November 1823, community",
       "death_display": "1881, chart",
       "aliases": "Jean Royer",
-      "notes": "Father of Alphonse. Older branch is provisional. Original marriage M10, Saint-Charles, 17 July 1855 (S287), names groom Jean Royer and bride Zoé Brochu. His father is deceased Clément Royer; his mother is Élisabeth Pépin dite Lachance. The compiled Isabelle/Élisabeth identity needs a separate bridge. The record does not itself prove Alphonse’s parentage.",
+      "notes": "Father of Alphonse. Older branch is provisional. Original marriage M10, Saint-Charles, 17 July 1855 (S287), names groom Jean Royer and bride Zoé Brochu. His father is deceased Clément Royer; his mother is Élisabeth Pépin dite Lachance. The compiled Isabelle/Élisabeth identity needs a separate bridge. The record does not itself prove Alphonse’s parentage. Original burial S294 names Joseph Royer as son of deceased Jean Royer and Zoé Brochu of Lambton. Jean was deceased by 25 August 1882; no exact death date is established. Joseph’s own identity is not added as a new node.",
       "source_ids": [
         "S01",
         "S02",
         "S11",
         "S14",
         "S17",
-        "S287"
+        "S287",
+        "S294"
       ]
     },
     {
@@ -379,7 +380,7 @@
       "birth_display": "10 May 1833, community",
       "death_display": "",
       "aliases": "Zoé Brochu (recorded in 1855 marriage); Zoe Brochu; Zoria Royer (family identification)",
-      "notes": "1901 census and chart supply alternative year. Mother of Alphonse. Family identifies her as Zoria, not Sophie (S290). The original 1855 marriage writes Zoé Brochu and names André Brochu and deceased Angèle Baucher dit Morency as parents. These recorded and family name forms are retained together.",
+      "notes": "1901 census and chart supply alternative year. Mother of Alphonse. Family identifies her as Zoria, not Sophie (S290). The original 1855 marriage writes Zoé Brochu and names André Brochu and deceased Angèle Baucher dit Morency as parents. These recorded and family name forms are retained together. Original burial S294 names Joseph Royer as son of deceased Jean Royer and Zoé Brochu of Lambton. Jean was deceased by 25 August 1882; no exact death date is established. Joseph’s own identity is not added as a new node.",
       "source_ids": [
         "S01",
         "S02",
@@ -388,7 +389,8 @@
         "S17",
         "S255",
         "S287",
-        "S290"
+        "S290",
+        "S294"
       ]
     },
     {
@@ -15406,6 +15408,21 @@
       "status": "Strongly supported inference from original records",
       "locator": "Gentilly 1821 marriage, 1826 baptism and 1852 marriage",
       "notes": "Matching child, parent pair, parish and adult age support the identity across the Lavigne-only and Rivard dit Lavigne acts. Does not independently verify Albert’s parentage or every earlier ancestor."
+    },
+    {
+      "id": "C065",
+      "person_ids": [
+        "P17",
+        "P18"
+      ],
+      "field": "named parents in son’s burial",
+      "value": "Joseph Royer: died 23 August 1882; buried 25 August 1882, Lambton, aged 15 years 8 months",
+      "source_ids": [
+        "S294"
+      ],
+      "status": "Original record reviewed; matching parent-pair identification",
+      "locator": "Saint-Vital-de-Lambton, 25 August 1882, S14, right page; FamilySearch 1881–1899 volume, image 48 of 653.",
+      "notes": "Marginal insertion names deceased Jean Royer and Zoé Brochu. Jean’s death precedes the burial; exact date remains unknown. Does not verify Alphonse’s parentage."
     }
   ],
   "sources": [
@@ -18348,6 +18365,16 @@
       "local_files": "assets/Uldoric-Rivard-Lavigne-Baptism-1826.jpg",
       "evaluation": "The act baptizes Uldaric, born this day, legitimate son of Alexis Rivard dit Lavigne, cultivateur, and Julie Poisson, residing in the parish. Margin uses Uldaric Rivard dit Lavigne. Godparents are named Alexis Poisson and Geneviève Rivard dite Lavigne; they are not mapped to existing people without further identity checks. Compared with S288 (1852 marriage of adult Uldaric Lavigne, son of Alexis Lavigne and deceased Julie Poisson), this is strong original-record support for the Lavigne/Rivard identity in P25/P51. That comparison is an inference across two acts, not a claim that the 1852 act itself writes Rivard. It does not establish Albert’s parentage. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ/FamilySearch provenance.",
       "accessed": "2026-12-04"
+    },
+    {
+      "id": "S294",
+      "title": "Joseph Royer, son of Jean Royer and Zoé Brochu — original burial, 1882",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-Z9XP?wc=HCKW-PTL%3A15261501%2C15261502%2C13624703%26cc%3D1321742&cc=1321742&lang=en&i=47&groupId=1321742",
+      "locator": "Saint-Vital-de-Lambton, 25 August 1882, S14, right page; FamilySearch 1881–1899 volume, image 48 of 653.",
+      "local_files": "assets/Joseph-Royer-Burial-1882.jpg",
+      "evaluation": "Joseph Royer died the day before yesterday, aged fifteen years and eight months, and was buried 25 August 1882. The marginal insertion names him as legitimate son of deceased Jean Royer, cultivator, and Zoé Brochu of this parish. Thus death was 23 August, distinct from burial on 25 August. The parent pair matches the 1855 marriage S287. This supports the family’s Lambton locality but does not establish Alphonse’s baptism or parentage. Witness Jean Royer is not identified with the deceased father or any existing node. Full spread saved unchanged through FamilySearch’s enabled Download control; BAnQ attribution. The marginal insertion was reviewed at full resolution.",
+      "accessed": "2026-12-04"
     }
   ],
   "research_queue": [
@@ -18447,7 +18474,7 @@
       ],
       "record": "Alphonse Royer baptism, about 1871–1874",
       "target": "Saint-Charles-de-Bellechasse, Québec. New locality lead: Saint-Vital-de-Lambton, from the other-chat O04 findings.",
-      "current_status": "Book, chart and census dates conflict. Bounded Saint-Charles checks around August in 1871 (images 98–100), 1872 (image 114), and 1874 (145–146) did not locate the target. The 1901 year looks possibly 1872 on reread; no birth-year correction adopted without baptism. These checks are not an exhaustive parish search. Lambton 1871 images 22–24 were checked in this pass without an identified Alphonse baptism; this is a bounded nonmatch, not proof of absence. The indexed Alphonse Roy 1874 has no parentage evidence here. Joseph Royer’s reported 23 August 1882 church-record entry still needs the original before using it as a household bridge.",
+      "current_status": "Book, chart and census dates conflict. Bounded Saint-Charles checks around August in 1871 (images 98–100), 1872 (image 114), and 1874 (145–146) did not locate the target. The 1901 year looks possibly 1872 on reread; no birth-year correction adopted without baptism. These checks are not an exhaustive parish search. Lambton 1871 images 22–24 were checked in this pass without an identified Alphonse baptism; this is a bounded nonmatch, not proof of absence. The indexed Alphonse Roy 1874 has no parentage evidence here. Joseph Royer’s reported 23 August 1882 church-record entry still needs the original before using it as a household bridge. Follow-up S294 now verifies Joseph’s death 23 August and burial 25 August 1882 at Lambton, naming deceased Jean Royer and Zoé Brochu. Use Lambton as a supported family-locality lead; Alphonse remains unverified.",
       "purpose": "Resolve David/Alphonse name, birth date and parents."
     },
     {

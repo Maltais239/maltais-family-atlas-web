@@ -4,10 +4,10 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 4 December 2026
 
-- 515 people, 530 parent relationships and 293 cited sources.
+- 515 people, 530 parent relationships and 294 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 96 document images, including 57 original-record images (some are details or reproductions, not independent records).
+- 97 document images, including 58 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -77,3 +77,5 @@ Four historical story cards reuse cited research and actual documents. They dist
 Added the full Gentilly originals for Alexis Rivard dit Lavigne/Julie Poisson’s marriage (9 October 1821, S292) and Uldaric’s birth and baptism (5 July 1826, S293). Their comparison with the 1852 marriage strongly supports the Lavigne/Rivard surname connection. Three earlier named-parent links now have original support. The mother Isabelle Roireaux versus compiled Marie-Élisabeth remains an explicit identity question. Albert’s connecting baptism remains open.
 
 The returned O01–O08 findings were reviewed; their indexes and proposed matches remain retrieval leads. See `research-log/2026-12-04-lavigne-originals/review.md`.
+
+Joseph Royer’s original Lambton burial S294 distinguishes death (23 August 1882) from burial (25 August). His parents are deceased Jean Royer and Zoé Brochu. Alphonse’s connecting baptism remains open.
