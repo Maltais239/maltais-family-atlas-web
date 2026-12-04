@@ -1,0 +1,32 @@
+[
+  {
+    "file": "assets/Jean-Royer-Zoe-Brochu-Marriage-1855.jpg",
+    "bytes": 1192257,
+    "dimensions": [
+      3777,
+      2786
+    ],
+    "sha256": "f4f158c6c3c43146daf1287164349ce8eb4a244b78588cb21e38ed59495c8220",
+    "preservation": "Unaltered retrieved JPEG; only separate scratch review crops were made."
+  },
+  {
+    "file": "assets/Uldoric-Lavigne-Marguerite-Dubois-Marriage-1852.jpg",
+    "bytes": 911763,
+    "dimensions": [
+      3640,
+      2543
+    ],
+    "sha256": "84b0c51f794c3ade6f30fc0049193cc58312b5e782e9924be704e723e640cd80",
+    "preservation": "Unaltered retrieved JPEG; only separate scratch review crops were made."
+  },
+  {
+    "file": "assets/Marie-Targer-Baptism-1642.jpg",
+    "bytes": 36002,
+    "dimensions": [
+      700,
+      158
+    ],
+    "sha256": "3a2e8f751431ef131e62fdc0b4b9585f8a29edf0c5d7465b62c95c594cbae9ad",
+    "preservation": "Unaltered retrieved JPEG; only separate scratch review crops were made."
+  }
+]

@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-04",
+  "version": "2026-12-04-direct-lines-stories",
+  "baseline": "d310bbceb83a2d2159e1737d49ac590d41b6d575",
+  "handoffs": [
+    "Maltais-Historical-Stories-Handoff-2026-12-03.md",
+    "Maltais-Notarial-Newspaper-Handoff-2026-12-04.md"
+  ],
+  "new_sources": [
+    {
+      "id": "S287",
+      "title": "Jean Royer and Zoé Brochu — original marriage, 1855",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-N9CK-V?wc=HCYY-T38%3A19341401%2C19341402%2C20073901%26cc%3D1321742&cc=1321742&lang=en&i=279&groupId=1321742",
+      "locator": "Saint-Charles, Bellechasse, 17 July 1855, M10, handwritten p.102; FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1843–1865, image 280 of 504, upper left.",
+      "local_files": "assets/Jean-Royer-Zoe-Brochu-Marriage-1855.jpg",
+      "evaluation": "The act names Jean Royer, adult son of deceased Clément Royer and Élisabeth Pépin dite Lachance, and Zoé Brochu, adult daughter of André Brochu and deceased Angèle Baucher dit Morency. A crossed given name beside Jean is not used to establish an additional forename. The existing groom profile is Jean-Baptiste Royer; exact baptism and dates remain unverified. The father wording is de feu Clément, not Jean Clément. The mother is written Élisabeth, whereas P38 is compiled as Isabelle; that identity bridge stays provisional. Zoé is the recorded marriage name, retained beside the family correction Zoria. This record does not establish that Alphonse is their child; his baptism remains a separate target. No ambiguous witness identity is mapped. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S288",
+      "title": "Uldoric Lavigne and Marguerite Dubois — original marriage, 1852",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-ZNHB?wc=HCZV-GP8%3A13624501%2C17108201%2C17857501%26cc%3D1321742&cc=1321742&lang=en&i=531&groupId=1321742",
+      "locator": "Saint-Édouard-de-Gentilly, 3 August 1852, M14, upper left; FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1838–1856, image 532 of 671.",
+      "local_files": "assets/Uldoric-Lavigne-Marguerite-Dubois-Marriage-1852.jpg",
+      "evaluation": "Groom Uldaric Lavigne, cultivator and adult son of Alexis Lavigne and deceased Julie Poisson; bride Marguerite Dubois, adult daughter of Pierre Dubois and deceased Marie Reine Provencher. The record verifies the named parent pair but writes Lavigne, without Rivard. Identification of Alexis Lavigne with compiled Alexis Rivard (P51) still needs the earlier marriage or another explicit surname bridge. It does not establish Albert’s birth or parentage. Exact vital dates for the parents remain qualified. No uncertain witness roles are assigned. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S289",
+      "title": "Marie Targer — baptism excerpt from La Rochelle",
+      "type": "Original parish-register excerpt reproduced by Fichier Origine",
+      "url": "https://www.fichierorigine.com/fr/repertoire/targer-1",
+      "locator": "Fichier Origine 243888, Copie d’acte, AD-17; supplied JPEG excerpt, 700 × 158 pixels. The compiled record places it at La Rochelle, Temple de la Villeneuve, baptism 2 March 1642.",
+      "local_files": "assets/Marie-Targer-Baptism-1642.jpg",
+      "evaluation": "The excerpt names Marie, daughter of Daniel Targer and Louise Martin, and includes a birth notation for 22 February. The supplied crop has no complete register leaf or independent year/baptism-date context; 1642 and the baptism date are supplied by the specialist index. It is an excerpt, not a full page. Parents are not added as new tree nodes in this pass. Darren’s intermediate Royer links remain provisional. Original download link: https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/243888.jpg",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S290",
+      "title": "Family correction — Zoria Brochu (Royer)",
+      "type": "Family identification supplied by Darren Maltais",
+      "url": "",
+      "locator": "Family correction relayed in the 4 December 2026 research handoff: name Zoria, not Sophie.",
+      "local_files": "",
+      "evaluation": "Use Zoria as the family-preferred name. Retain Zoé as a documented variant in the 1855 marriage (S287) and earlier sources. Withdraw the prior confident Sophie reading of the 1926 census; do not create a Sophie alias. The 1926 handwriting and the full identity comparison remain qualified rather than being silently rewritten as an independently verified transcription.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S291",
+      "title": "Jean Royer and Marie Targer — indexed 1663 marriage contract",
+      "type": "Published index of transcribed notarial acts",
+      "url": "https://www.sgq.qc.ca/client_file/upload/Bases-de-donnees/PDF/Index_des_actes_notaries_transcrits-2022-11-05.pdf#page=2",
+      "locator": "Société de généalogie de Québec, Index des actes notariés transcrits, 5 November 2022, p.2, Claude Auber section: 1663-10-09, Mariage Jean Royer et Marie Targer.",
+      "local_files": "",
+      "evaluation": "The index entry was read again on 4 December 2026. It establishes a precise retrieval lead, not the contents of the original contract or its existing transcription. Dowry, witnesses, financial terms and signatures have not been read. The older Royer descent is not upgraded.",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "story_people": [
+    "P45",
+    "P460",
+    "P456",
+    "P66"
+  ],
+  "new_people": [],
+  "new_relationships": [],
+  "upgraded_relationships": [
+    "R033",
+    "R035",
+    "R036",
+    "R048",
+    "R049",
+    "R050"
+  ],
+  "qualified_relationships": [
+    "R034",
+    "R047"
+  ],
+  "new_queue": [
+    [
+      "Q-LAV1821",
+      [
+        "P51",
+        "P52"
+      ],
+      "Alexis Lavigne / Rivard and Julie Poisson marriage",
+      "Saint-Édouard-de-Gentilly, reported 9 October 1821, 1801–1828 volume, FamilySearch image 485 lead.",
+      "Original not yet reviewed; bridge the surname explicitly."
+    ],
+    [
+      "Q-STJ1873",
+      [
+        "P13",
+        "P14"
+      ],
+      "Michel St. Jacques and Célina Labrosse marriage",
+      "Compiled lead 8 September 1873, Saint-Benoît.",
+      "Saint-Benoît 1860–1876 image 324 is an unrelated act, not this couple; its scan was excluded. Original target remains open."
+    ],
+    [
+      "Q-STORY-MILLS",
+      [
+        "P45",
+        "P21"
+      ],
+      "Maltais mill deeds and family letter",
+      "S282 references: 1838 obligations before Isidore Lévesque; Société historique du Saguenay P002-D10-P3, 3 January 1938; confirm exact notarial minutes from footnotes.",
+      "Published history reviewed; original loan acts, letter, title deeds and maps not retrieved."
+    ],
+    [
+      "Q-STORY-1812",
+      [
+        "P45"
+      ],
+      "Marcel Maltais military and land-scrip lead, collateral",
+      "E21,S64,SS4, dossier10251, scrip1738, 15 August1845; reported 4th battalion of incorporated militia.",
+      "No Marcel node added, brotherhood and personal service records still to verify. No named battle established."
+    ],
+    [
+      "Q-ROY-CONTRACT1663",
+      [
+        "P65",
+        "P66"
+      ],
+      "Royer–Targer marriage contract",
+      "9 October1663, Claude Auber/Aubert; SGQ transcribed-acts index p.2 (S291); SGCF index document2040, 3pages (handoff lead).",
+      "Index entry re-read; original and full transcription not yet read. Dowry and witnesses unknown."
+    ],
+    [
+      "Q-ROY-INVENTORY1688",
+      [
+        "P65",
+        "P66"
+      ],
+      "Tourneroche, Targer and Royer heirs estate inventory",
+      "Paul Vachon, 26 June1688, published repertory vol.II p.81; BAnQ Québec CN301,S266.",
+      "Handoff’s indexed lead, not a retrieved inventory. Contents, heirs, valuations and debts unknown."
+    ],
+    [
+      "Q-ROY-LAND1661",
+      [
+        "P65"
+      ],
+      "Jean Royer land transactions",
+      "Paul Vachon: 3January1661 concession (grantor discrepancy Charles/Jean de Lauzon); 10August1662 Laval concession; 15August1668 Houde sale; 15November1673 Turcot exchange; 25July1688 Berthelot/Tourneroche concession p.82.",
+      "Index/compiled leads only. Verify date, parties, land dimensions and any grantor discrepancy in originals."
+    ],
+    [
+      "Q-ROY-REMARRIAGE1676",
+      [
+        "P66"
+      ],
+      "Marie Targer remarriage and household",
+      "Reported 17February1676, Robert Tourneroche, Sainte-Famille. Also investigate reported Marie-Madeleine Baugis baptism7February1662 independently.",
+      "No original remarriage, acknowledgment or guardianship retrieved; do not infer contents or parentage."
+    ],
+    [
+      "Q-CHEVAL-COURT",
+      [
+        "P460"
+      ],
+      "Jacques-Joseph Cheval court and estate records",
+      "DCB bibliography: Montréal audiences1739f110;1741ff43,76;1742f39;1744ff400,446; Danré de Blanzy18June/7August1743; inventory closure22June1743; Nouvelle-France judicial/notarial no2125; ordinance9July1749.",
+      "Bibliography read; actual pleadings and inventory unviewed. Being a litigant does not establish wrongdoing. September/December1749 commission discrepancy remains open."
+    ],
+    [
+      "Q-GOB-LAND1688",
+      [
+        "P470"
+      ],
+      "Jean Gobeil land sale",
+      "Paul Vachon,16March1688 sale to Claude Paneton; repertory vol.II p.80.",
+      "Handoff index lead only; verify person and property in original."
+    ],
+    [
+      "Q-GOB-MIGRATION",
+      [
+        "P470",
+        "P471"
+      ],
+      "Gobeil family migration and two daughters named Marie",
+      "1666/1667 census, Niort/Saint-Liguaire baptisms, La Rochelle engagements. Reuse existing S252–S253 and S271.",
+      "No named vessel proved. Distinguish the two reported Marie baptisms; do not duplicate existing originals."
+    ],
+    [
+      "Q-RIV-LOUISIANA",
+      [
+        "P456",
+        "P457"
+      ],
+      "Antoine Rivard in French Louisiana, collateral",
+      "Francogene TRI0194 lead: Mobile before17August1704; New Orleans burial12February1729.",
+      "No new person or direct-ancestor assertion. Verify collateral relationship and original Gulf records."
+    ],
+    [
+      "Q-ACAD-REFUGEE",
+      [
+        "P404"
+      ],
+      "François Comeau Acadian displacement",
+      "Reported Port-Royal marriage22February1724; son Maurice at Port-Lajoye23August1756; Québec burial28April1758.",
+      "Originals/refugee lists not retrieved. No specific deportation, ship, cause of death or personal route proved."
+    ],
+    [
+      "Q-MAL-CONTRACT1753",
+      [
+        "P69"
+      ],
+      "Jean-Baptiste Malteste immigration and marriage contract",
+      "12November1753, deposited27May1754, Gilbert Boucault de Godefus; compare Combourg and Poitiers origin accounts.",
+      "Precise compiled retrieval lead; no named ship or birthplace conflict resolved."
+    ],
+    [
+      "Q-NEWS-ALBERTA",
+      [
+        "P09",
+        "P07",
+        "P08",
+        "P03",
+        "P04",
+        "P01",
+        "P02",
+        "P05",
+        "P06",
+        "P10",
+        "P18"
+      ],
+      "Bounded Alberta newspaper searches",
+      "Peel/Internet Archive: La Survivance1928–1967; Courrier de l’Ouest1905–1915; Bulletin; EPL obituary index. Windows: Adélard21Dec1934; Alphonse20Mar1955; Louise5Nov1923; Thomas/Amanda1929; Raymond/Anna1–21June1937; Alice27Nov1961.",
+      "Dates are candidates or book leads unless otherwise sourced. No matching article or clipping has yet been retrieved. Use Zoria/Zoé; no Sophie alias."
+    ]
+  ],
+  "excluded_candidates": [
+    "Saint-Benoît image324,1873,is unrelated to Michel/Célina; earlier progress assertion corrected, file excluded."
+  ],
+  "limits": [
+    "No new JosephStJacques,AlbertLavigne or AlphonseRoyer baptism found.",
+    "No full Targer register leaf; index supplies year and baptism date.",
+    "No contents of1663contract,1688inventory,courtfiles or newspaper clipping retrieved.",
+    "No named vessel,battle or royal ancestry established."
+  ]
+}

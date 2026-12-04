@@ -1,7 +1,7 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-03-parish-originals",
-  "as_of": "2026-12-03",
+  "version": "2026-12-04-direct-lines-stories",
+  "as_of": "2026-12-04",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
     "P01",
@@ -362,30 +362,33 @@
       "birth_display": "29 November 1823, community",
       "death_display": "1881, chart",
       "aliases": "Jean Royer",
-      "notes": "Father of Alphonse. Older branch is provisional.",
-      "source_ids": [
-        "S01",
-        "S02",
-        "S11",
-        "S14",
-        "S17"
-      ]
-    },
-    {
-      "id": "P18",
-      "name": "Zoé Brochu",
-      "branch": "Royer",
-      "birth_display": "10 May 1833, community",
-      "death_display": "",
-      "aliases": "Zoe Brochu",
-      "notes": "1901 census and chart supply alternative year. Mother of Alphonse.",
+      "notes": "Father of Alphonse. Older branch is provisional. Original marriage M10, Saint-Charles, 17 July 1855 (S287), names groom Jean Royer and bride Zoé Brochu. His father is deceased Clément Royer; his mother is Élisabeth Pépin dite Lachance. The compiled Isabelle/Élisabeth identity needs a separate bridge. The record does not itself prove Alphonse’s parentage.",
       "source_ids": [
         "S01",
         "S02",
         "S11",
         "S14",
         "S17",
-        "S255"
+        "S287"
+      ]
+    },
+    {
+      "id": "P18",
+      "name": "Zoria Brochu",
+      "branch": "Royer",
+      "birth_display": "10 May 1833, community",
+      "death_display": "",
+      "aliases": "Zoé Brochu (recorded in 1855 marriage); Zoe Brochu; Zoria Royer (family identification)",
+      "notes": "1901 census and chart supply alternative year. Mother of Alphonse. Family identifies her as Zoria, not Sophie (S290). The original 1855 marriage writes Zoé Brochu and names André Brochu and deceased Angèle Baucher dit Morency as parents. These recorded and family name forms are retained together.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S11",
+        "S14",
+        "S17",
+        "S255",
+        "S287",
+        "S290"
       ]
     },
     {
@@ -490,12 +493,13 @@
       "birth_display": "5 July 1826, community",
       "death_display": "",
       "aliases": "Ulderic Lavigne; candidate Rivard dit Lavigne; Uldoric Lavigne; Uldoric Lavigne dit Rivard; Uldoric Rivard dit Lavigne; Ulderic Lavigne dit Rivard",
-      "notes": "Book names father of Albert. Community parents are Rivard/Poisson, original needed.",
+      "notes": "The family history names him as Albert’s father. His original 1852 marriage M14 (S288) writes Uldaric Lavigne and names Alexis Lavigne and deceased Julie Poisson as parents. The record does not state Rivard; that surname bridge remains provisional.",
       "source_ids": [
         "S01",
         "S21",
         "S22",
-        "S125"
+        "S125",
+        "S288"
       ],
       "display_name": "Uldoric Lavigne dit Rivard",
       "name_variants": [
@@ -520,11 +524,12 @@
       "birth_display": "2 December 1827, community",
       "death_display": "",
       "aliases": "",
-      "notes": "Book names mother of Albert.",
+      "notes": "Book names mother of Albert. Original 1852 marriage M14 (S288) names her parents Pierre Dubois and deceased Marie Reine Provencher.",
       "source_ids": [
         "S01",
         "S21",
-        "S22"
+        "S22",
+        "S288"
       ]
     },
     {
@@ -685,11 +690,12 @@
       "birth_display": "12 February 1764, community",
       "death_display": "1 April 1841, community",
       "aliases": "",
-      "notes": "Candidate father of Jean-Baptiste.",
+      "notes": "Candidate father of Jean-Baptiste. The 1855 marriage names deceased Clément Royer as groom Jean’s father. An initial reading Jean Clément was corrected to de feu Clément. No additional given name is established.",
       "source_ids": [
         "S02",
         "S17",
-        "S24"
+        "S24",
+        "S287"
       ]
     },
     {
@@ -699,11 +705,12 @@
       "birth_display": "30 March 1784, community",
       "death_display": "2 April 1862, community",
       "aliases": "Isabelle Pépin dite Lachance",
-      "notes": "Chart gives a different birth year. Original needed.",
+      "notes": "Chart gives a different birth year. Original needed. The 1855 original names the groom’s mother Élisabeth Pépin dite Lachance, rather than Isabelle. This may be the compiled person, but the identification remains provisional pending an earlier original; Élisabeth is not silently treated as a proven alias.",
       "source_ids": [
         "S02",
         "S17",
-        "S58"
+        "S58",
+        "S287"
       ]
     },
     {
@@ -713,11 +720,12 @@
       "birth_display": "10 June 1797, community",
       "death_display": "",
       "aliases": "",
-      "notes": "Candidate father of Zoé.",
+      "notes": "Candidate father of Zoé. Named as André Brochu, father of Zoé, in original marriage M10 (S287).",
       "source_ids": [
         "S02",
         "S17",
-        "S59"
+        "S59",
+        "S287"
       ]
     },
     {
@@ -727,11 +735,12 @@
       "birth_display": "8 May 1801, community",
       "death_display": "7 August 1838, community",
       "aliases": "Baucher dit Morency",
-      "notes": "Candidate mother of Zoé.",
+      "notes": "Candidate mother of Zoé. Named as deceased Angèle Baucher dit Morency, mother of Zoé, in original marriage M10 (S287).",
       "source_ids": [
         "S02",
         "S17",
-        "S60"
+        "S60",
+        "S287"
       ]
     },
     {
@@ -798,7 +807,8 @@
         "S19",
         "S26",
         "S47",
-        "S285"
+        "S285",
+        "S282"
       ]
     },
     {
@@ -880,11 +890,12 @@
       "birth_display": "2 February 1800, community",
       "death_display": "Buried 13 November 1890, community",
       "aliases": "Rivard dit Lavigne; Alexis Rivard; Alexis Rivard dit Lavigne; Alexis Lavigne dit Rivard",
-      "notes": "Community tree names father of Uldoric. Identity needs original 1852 marriage.",
+      "notes": "Original 1852 marriage of Uldaric Lavigne (S288) names the groom’s father as Alexis Lavigne and his mother as deceased Julie Poisson. This supplies the parent names but does not yet prove that Alexis Lavigne is the compiled Alexis Rivard in this profile. Retrieve the 1821 marriage as the next identity check.",
       "source_ids": [
         "S22",
         "S70",
-        "S125"
+        "S125",
+        "S288"
       ],
       "display_name": "Alexis Rivard dit Lavigne",
       "name_variants": [
@@ -907,10 +918,11 @@
       "birth_display": "Baptized 15 November 1802, community",
       "death_display": "Buried 20 May 1840, community",
       "aliases": "",
-      "notes": "Community tree names mother of Uldoric.",
+      "notes": "Community tree names mother of Uldoric. Named as deceased Julie Poisson, Uldaric’s mother, in original 1852 marriage M14 (S288). Exact vital dates remain compiled.",
       "source_ids": [
         "S22",
-        "S71"
+        "S71",
+        "S288"
       ]
     },
     {
@@ -920,10 +932,11 @@
       "birth_display": "9 September 1801, community",
       "death_display": "",
       "aliases": "",
-      "notes": "Community tree names father of Marguerite.",
+      "notes": "Community tree names father of Marguerite. Named as Pierre Dubois, Marguerite’s father, in original 1852 marriage M14 (S288).",
       "source_ids": [
         "S22",
-        "S72"
+        "S72",
+        "S288"
       ]
     },
     {
@@ -933,10 +946,11 @@
       "birth_display": "29 May 1805, community",
       "death_display": "",
       "aliases": "",
-      "notes": "Community tree names mother of Marguerite.",
+      "notes": "Community tree names mother of Marguerite. Named as deceased Marie Reine Provencher, Marguerite’s mother, in original 1852 marriage M14 (S288).",
       "source_ids": [
         "S22",
-        "S72"
+        "S72",
+        "S288"
       ]
     },
     {
@@ -1079,7 +1093,8 @@
         "S33",
         "S34",
         "S247",
-        "S270"
+        "S270",
+        "S291"
       ]
     },
     {
@@ -1094,7 +1109,9 @@
         "S32",
         "S33",
         "S34",
-        "S270"
+        "S270",
+        "S289",
+        "S291"
       ]
     },
     {
@@ -8377,11 +8394,12 @@
       "relationship": "father",
       "source_ids": [
         "S02",
-        "S17"
+        "S17",
+        "S287"
       ],
-      "evidence_status": "Community/chart lead",
-      "locator": "",
-      "caveat": ""
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Charles M10, 17 July 1855, FamilySearch image 280",
+      "caveat": "Groom recorded Jean Royer; bride Zoé Brochu, family-preferred Zoria. Their exact vital dates and the later Alphonse parent link remain separate questions."
     },
     {
       "id": "R034",
@@ -8390,11 +8408,12 @@
       "relationship": "mother",
       "source_ids": [
         "S02",
-        "S17"
+        "S17",
+        "S287"
       ],
-      "evidence_status": "Community/chart lead",
-      "locator": "",
-      "caveat": ""
+      "evidence_status": "Original named parent; compiled identity provisional",
+      "locator": "Saint-Charles M10, 17 July 1855",
+      "caveat": "Original names Élisabeth Pépin dite Lachance. Existing profile is Isabelle Pépin. A separate record is needed to bridge these forms; this exact identification is not marked proved."
     },
     {
       "id": "R035",
@@ -8403,11 +8422,12 @@
       "relationship": "father",
       "source_ids": [
         "S02",
-        "S17"
+        "S17",
+        "S287"
       ],
-      "evidence_status": "Community/chart lead",
-      "locator": "",
-      "caveat": ""
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Charles M10, 17 July 1855, FamilySearch image 280",
+      "caveat": "Groom recorded Jean Royer; bride Zoé Brochu, family-preferred Zoria. Their exact vital dates and the later Alphonse parent link remain separate questions."
     },
     {
       "id": "R036",
@@ -8416,11 +8436,12 @@
       "relationship": "mother",
       "source_ids": [
         "S02",
-        "S17"
+        "S17",
+        "S287"
       ],
-      "evidence_status": "Community/chart lead",
-      "locator": "",
-      "caveat": ""
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Charles M10, 17 July 1855, FamilySearch image 280",
+      "caveat": "Groom recorded Jean Royer; bride Zoé Brochu, family-preferred Zoria. Their exact vital dates and the later Alphonse parent link remain separate questions."
     },
     {
       "id": "R037",
@@ -8551,11 +8572,12 @@
       "parent_id": "P51",
       "relationship": "father",
       "source_ids": [
-        "S22"
+        "S22",
+        "S288"
       ],
-      "evidence_status": "Community lead",
-      "locator": "",
-      "caveat": "Resolve Lavigne/Rivard surname and parent identity in 1852 marriage."
+      "evidence_status": "Original named parent; compiled identity provisional",
+      "locator": "Gentilly M14, 3 August 1852",
+      "caveat": "The act names Alexis Lavigne, husband of Julie Poisson. Identification with Alexis Rivard in this profile needs an explicit surname bridge; do not treat Rivard as read in this act."
     },
     {
       "id": "R048",
@@ -8563,11 +8585,12 @@
       "parent_id": "P52",
       "relationship": "mother",
       "source_ids": [
-        "S22"
+        "S22",
+        "S288"
       ],
-      "evidence_status": "Community lead",
-      "locator": "",
-      "caveat": "Resolve Lavigne/Rivard surname and parent identity in 1852 marriage."
+      "evidence_status": "Original record reviewed",
+      "locator": "Gentilly M14, 3 August 1852, FamilySearch image 532",
+      "caveat": "Names the parent directly. Own vital dates and earlier ancestry are not established by this marriage."
     },
     {
       "id": "R049",
@@ -8575,11 +8598,12 @@
       "parent_id": "P53",
       "relationship": "father",
       "source_ids": [
-        "S22"
+        "S22",
+        "S288"
       ],
-      "evidence_status": "Community lead",
-      "locator": "",
-      "caveat": ""
+      "evidence_status": "Original record reviewed",
+      "locator": "Gentilly M14, 3 August 1852, FamilySearch image 532",
+      "caveat": "Names the parent directly. Own vital dates and earlier ancestry are not established by this marriage."
     },
     {
       "id": "R050",
@@ -8587,11 +8611,12 @@
       "parent_id": "P54",
       "relationship": "mother",
       "source_ids": [
-        "S22"
+        "S22",
+        "S288"
       ],
-      "evidence_status": "Community lead",
-      "locator": "",
-      "caveat": ""
+      "evidence_status": "Original record reviewed",
+      "locator": "Gentilly M14, 3 August 1852, FamilySearch image 532",
+      "caveat": "Names the parent directly. Own vital dates and earlier ancestry are not established by this marriage."
     },
     {
       "id": "R051",
@@ -15266,6 +15291,51 @@
       "status": "Original image viewed; no local copy",
       "locator": "Lines 17–22; FamilySearch image 359; LAC image e008152759",
       "notes": "No relationship-to-head or maiden surname column. Viewer download disabled; no saved scan is represented."
+    },
+    {
+      "id": "C059",
+      "person_ids": [
+        "P17",
+        "P18"
+      ],
+      "field": "marriage and named parents",
+      "value": "17 July 1855, Saint-Charles, M10",
+      "source_ids": [
+        "S287"
+      ],
+      "status": "Original record reviewed; one parent identity provisional",
+      "locator": "FamilySearch image 280, p.102",
+      "notes": "Jean Royer: deceased Clément Royer / Élisabeth Pépin dite Lachance. Zoé Brochu: André Brochu / deceased Angèle Baucher dit Morency. Isabelle–Élisabeth bridge remains unresolved. Does not verify Alphonse’s parentage."
+    },
+    {
+      "id": "C060",
+      "person_ids": [
+        "P25",
+        "P26"
+      ],
+      "field": "marriage and named parents",
+      "value": "3 August 1852, Gentilly, M14",
+      "source_ids": [
+        "S288"
+      ],
+      "status": "Original record reviewed; surname bridge provisional",
+      "locator": "FamilySearch image 532",
+      "notes": "Uldaric Lavigne: Alexis Lavigne / deceased Julie Poisson. Marguerite Dubois: Pierre Dubois / deceased Marie Reine Provencher. The original does not write Rivard. Albert’s connecting baptism remains unreviewed."
+    },
+    {
+      "id": "C061",
+      "person_ids": [
+        "P18"
+      ],
+      "field": "family name correction",
+      "value": "Zoria Brochu (Royer); recorded as Zoé in 1855",
+      "source_ids": [
+        "S290",
+        "S287"
+      ],
+      "status": "Family identification with original name variant",
+      "locator": "Family correction; original 1855 marriage M10",
+      "notes": "Withdraw Sophie as an established name or alias. Keep the earlier 1926 transcription explicitly qualified."
     }
   ],
   "sources": [
@@ -17646,7 +17716,7 @@
       "url": "https://www.fichierorigine.com/fr/repertoire/rivard/-lavigne",
       "locator": "AD61, Tourouvre (Saint-Aubin), NicolasRivard baptism crop linked by FichierOrigine243563. Parents’ names read on the crop; indexed date16June 1617. The full register leaf and year context are not included in the supplied crop.",
       "local_files": "",
-      "evaluation": "This review supports the parent names in Nicolas’s baptism crop. Exact dates for Pierre and Jeanne remain compiled. Original images have not established the earlier Québec connecting links. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities.",
+      "evaluation": "This review supports the parent names in Nicolas’s baptism crop. Exact dates for Pierre and Jeanne remain compiled. Original images have not established the earlier Québec connecting links. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the remaining Uldoric Lavigne/Rivard surname bridge; Joseph/Luce identity is now independently verified in S284–S285.",
       "accessed": "2026-12-02"
     },
     {
@@ -17706,7 +17776,7 @@
       "url": "https://www.biographi.ca/en/bio/cheval_jacques_joseph_3E.html",
       "locator": "Dictionary of Canadian Biography, vol. 3, published 1974. Opening identity; marriage on 3 September 1725 to Marie-Renée Cousineau; second wife Geneviève Leduc. Cites the Saint-Laurent marriage record and Tournai Saint-Nicolas baptism of 13 December 1697.",
       "local_files": "",
-      "evaluation": "Corroborates two parents, baptism place/date and career. This is scholarly research, not an original act. The cited original 1697 and 1725 records were not viewed here.",
+      "evaluation": "Corroborates two parents, baptism place/date and career. This is scholarly research, not an original act. The cited original 1697 and 1725 records were not viewed here. Career paragraphs and bibliography re-read in the French DCB on 4 December 2026. The September/December 1749 commission-date discrepancy is left open. The profile story omits an exact appointment date and makes no claim of a named battle.",
       "accessed": "2026-12-02"
     },
     {
@@ -18021,12 +18091,12 @@
     },
     {
       "id": "S275",
-      "title": "Alphonse Royer and a mother recorded as Sophie, 1926",
+      "title": "Alphonse Royer and his mother — 1926 census",
       "type": "Original census · household image reviewed",
       "url": "https://data2.collectionscanada.ca/1926/jpg/e011266868.jpg",
       "locator": "Library and Archives Canada, Census of the Prairie Provinces, 1926, Alberta, district54Wetaskiwin, subdistrict49, Black Mud, p.8, lines21–22; image e011266868. Section20, Township50, Range23, W4.",
       "local_files": "dist/assets/e011266868.jpg; dist/assets/1926-Alphonse-Royer-household.jpg",
-      "evaluation": "Alphonse52, widowed, in the Beaumont/Black Mud area matches the known Alphonse1874 working birth and wife death1923. Mother93 is consistent in age with Zoé1833 but the given name appears Sophie. Partial visual transcription: Royer Alphonse, 52; [Royer] Sophie, 93. Do not silently change Sophie to Zoé. Link the page to Alphonse; maternal identity remains a candidate because of the given-name conflict. Revised/crossed household-number entries are ambiguous, so no exact dwelling/family number is asserted. No daughter Anna Marie appears in these two rows; absence here does not establish her residence elsewhere.",
+      "evaluation": "Alphonse, widowed, age 52, with his mother age 93 in the Beaumont/Black Mud area. The family identifies the mother as Zoria Brochu (Royer), recorded as Zoé in earlier records and the 1855 marriage. The prior confident reading Sophie is withdrawn and is not an established alias. The tiny handwritten given name still needs careful comparison; retain P18 as a candidate on this particular census event rather than asserting a newly verified transcription. Household-number corrections are ambiguous. Anna Marie is not in these two rows; no institutional-placement inference follows.",
       "accessed": "2026-12-03"
     },
     {
@@ -18091,11 +18161,11 @@
     },
     {
       "id": "S282",
-      "title": "Joseph Maltais and Luce: a second parish to check for 1845",
-      "type": "Historical article quoting a family letter; original letter and marriage unviewed",
+      "title": "François Maltais and the early Saguenay mills — Donald Maltais, 2017",
+      "type": "Published historical research with archival references",
       "url": "https://shistoriquesaguenay.com/wp-content/uploads/2025/06/Saguenayensia_vol_58_no_03_2017_complet.pdf",
       "locator": "Donald Maltais, “Le clan Maltais et les premiers moulins du Saguenay,” Saguenayensia 58(3), 2017, pp.22–39; relevant quotation pp.23–24, note 3 p.39. Original letter: Société historique du Saguenay, P002-D10-P3, 3 January 1938, to Mgr Victor Tremblay.",
-      "evaluation": "A quoted 1938 letter places Joseph and Luce’s 22 October 1845 marriage at Grande-Baie; community indexes give Baie-Saint-Paul. Search both parishes. The article supplies original letter locator P002-D10-P3; the letter and marriage act remain unviewed. This does not settle the Larouche/Gauthier identity or parents. Update: original marriage M20 is now reviewed in the Baie-Saint-Paul register (S285), naming the expected couple and all four parents. Joseph’s Saguenay residence does not by itself relocate the marriage to Grande-Baie.",
+      "evaluation": "The article’s section on François Maltais and his sons was read in full text on 4 December 2026, printed pp.23–24 (PDF pp.24–25). It supplies the historical mill-building narrative and exact archival leads, not original parish evidence for every event. Its Grande-Baie marriage locality quotation is superseded by the original Baie-Saint-Paul M20 (S285). The original letter P002-D10-P3 remains unviewed. No article pages or photographs are copied into the atlas.",
       "local_files": "",
       "accessed": "2026-12-03"
     },
@@ -18138,6 +18208,56 @@
       "local_files": "assets/Luce-Larouche-Burial-1897.jpg",
       "evaluation": "Original S14 records burial on 14 June 1897 of Luce Larouche, spouse of Joseph Maltais, cultivateur, aged soixante quatorze ans (74). It says she died in this parish but does not supply a separate death date. Joseph, François and Adélard Maltais are named as present. Treat 14 June as burial only. The reported age implies approximately 1822–1823 and remains in conflict with the unreviewed 1825 baptism candidate. Full scan downloaded through the enabled viewer control; BAnQ via FamilySearch.",
       "accessed": "2026-12-03"
+    },
+    {
+      "id": "S287",
+      "title": "Jean Royer and Zoé Brochu — original marriage, 1855",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-N9CK-V?wc=HCYY-T38%3A19341401%2C19341402%2C20073901%26cc%3D1321742&cc=1321742&lang=en&i=279&groupId=1321742",
+      "locator": "Saint-Charles, Bellechasse, 17 July 1855, M10, handwritten p.102; FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1843–1865, image 280 of 504, upper left.",
+      "local_files": "assets/Jean-Royer-Zoe-Brochu-Marriage-1855.jpg",
+      "evaluation": "The act names Jean Royer, adult son of deceased Clément Royer and Élisabeth Pépin dite Lachance, and Zoé Brochu, adult daughter of André Brochu and deceased Angèle Baucher dit Morency. A crossed given name beside Jean is not used to establish an additional forename. The existing groom profile is Jean-Baptiste Royer; exact baptism and dates remain unverified. The father wording is de feu Clément, not Jean Clément. The mother is written Élisabeth, whereas P38 is compiled as Isabelle; that identity bridge stays provisional. Zoé is the recorded marriage name, retained beside the family correction Zoria. This record does not establish that Alphonse is their child; his baptism remains a separate target. No ambiguous witness identity is mapped. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S288",
+      "title": "Uldoric Lavigne and Marguerite Dubois — original marriage, 1852",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-ZNHB?wc=HCZV-GP8%3A13624501%2C17108201%2C17857501%26cc%3D1321742&cc=1321742&lang=en&i=531&groupId=1321742",
+      "locator": "Saint-Édouard-de-Gentilly, 3 August 1852, M14, upper left; FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1838–1856, image 532 of 671.",
+      "local_files": "assets/Uldoric-Lavigne-Marguerite-Dubois-Marriage-1852.jpg",
+      "evaluation": "Groom Uldaric Lavigne, cultivator and adult son of Alexis Lavigne and deceased Julie Poisson; bride Marguerite Dubois, adult daughter of Pierre Dubois and deceased Marie Reine Provencher. The record verifies the named parent pair but writes Lavigne, without Rivard. Identification of Alexis Lavigne with compiled Alexis Rivard (P51) still needs the earlier marriage or another explicit surname bridge. It does not establish Albert’s birth or parentage. Exact vital dates for the parents remain qualified. No uncertain witness roles are assigned. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S289",
+      "title": "Marie Targer — baptism excerpt from La Rochelle",
+      "type": "Original parish-register excerpt reproduced by Fichier Origine",
+      "url": "https://www.fichierorigine.com/fr/repertoire/targer-1",
+      "locator": "Fichier Origine 243888, Copie d’acte, AD-17; supplied JPEG excerpt, 700 × 158 pixels. The compiled record places it at La Rochelle, Temple de la Villeneuve, baptism 2 March 1642.",
+      "local_files": "assets/Marie-Targer-Baptism-1642.jpg",
+      "evaluation": "The excerpt names Marie, daughter of Daniel Targer and Louise Martin, and includes a birth notation for 22 February. The supplied crop has no complete register leaf or independent year/baptism-date context; 1642 and the baptism date are supplied by the specialist index. It is an excerpt, not a full page. Parents are not added as new tree nodes in this pass. Darren’s intermediate Royer links remain provisional. Original download link: https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/243888.jpg",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S290",
+      "title": "Family correction — Zoria Brochu (Royer)",
+      "type": "Family identification supplied by Darren Maltais",
+      "url": "",
+      "locator": "Family correction relayed in the 4 December 2026 research handoff: name Zoria, not Sophie.",
+      "local_files": "",
+      "evaluation": "Use Zoria as the family-preferred name. Retain Zoé as a documented variant in the 1855 marriage (S287) and earlier sources. Withdraw the prior confident Sophie reading of the 1926 census; do not create a Sophie alias. The 1926 handwriting and the full identity comparison remain qualified rather than being silently rewritten as an independently verified transcription.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S291",
+      "title": "Jean Royer and Marie Targer — indexed 1663 marriage contract",
+      "type": "Published index of transcribed notarial acts",
+      "url": "https://www.sgq.qc.ca/client_file/upload/Bases-de-donnees/PDF/Index_des_actes_notaries_transcrits-2022-11-05.pdf#page=2",
+      "locator": "Société de généalogie de Québec, Index des actes notariés transcrits, 5 November 2022, p.2, Claude Auber section: 1663-10-09, Mariage Jean Royer et Marie Targer.",
+      "local_files": "",
+      "evaluation": "The index entry was read again on 4 December 2026. It establishes a precise retrieval lead, not the contents of the original contract or its existing transcription. Dowry, witnesses, financial terms and signatures have not been read. The older Royer descent is not upgraded.",
+      "accessed": "2026-12-04"
     }
   ],
   "research_queue": [
@@ -18237,7 +18357,7 @@
       ],
       "record": "Alphonse Royer baptism, about 1871–1874",
       "target": "Saint-Charles-de-Bellechasse, Québec.",
-      "current_status": "Book, chart and census dates conflict.",
+      "current_status": "Book, chart and census dates conflict. Bounded Saint-Charles checks around August in 1871 (images 98–100), 1872 (image 114), and 1874 (145–146) did not locate the target. The 1901 year looks possibly 1872 on reread; no birth-year correction adopted without baptism. These checks are not an exhaustive parish search.",
       "purpose": "Resolve David/Alphonse name, birth date and parents."
     },
     {
@@ -18285,7 +18405,7 @@
       ],
       "record": "Joseph St. Jacques baptism, December 1883",
       "target": "Sainte-Scholastique, Saint-Hermas and neighbouring Mirabel parishes.",
-      "current_status": "Targeted Sainte-Scholastique December pages and index examined without a match.",
+      "current_status": "Targeted Sainte-Scholastique December pages and index examined without a match. Additional bounded Saint-Hermas and Saint-Benoît December-page checks found no identified match; year context for some Saint-Hermas images is uncertain. No new original baptism or parentage upgrade claimed.",
       "purpose": "Confirm parish, full name and Michel/Célina parent link."
     },
     {
@@ -18323,7 +18443,7 @@
       ],
       "record": "Alphonse and Anna Marie’s later census entries",
       "target": "Beaumont, Youville Convent and Achille/Zélia Royer households. Search 1921, 1926 and 1931.",
-      "current_status": "Alphonse’s1926 page reviewed: widowed52 with mother recorded Sophie93; Zoé identity uncertain. AnnaMarie not in those two rows. Not located in bounded1931subdistrict58 search; no institutional-placement inference.",
+      "current_status": "Alphonse’s 1926 page has widowed Alphonse52 and mother93. Family corrects her name to Zoria, with Zoé retained as recorded variant; Sophie is not an established alias. Exact census given-name reading remains qualified. Anna Marie is absent from those two rows; bounded 1931 search still has no match and supports no placement inference.",
       "purpose": "Trace Anna Marie’s childhood across households and institutions."
     },
     {
@@ -18369,7 +18489,7 @@
       ],
       "record": "Uldoric and Marguerite’s 1852 marriage",
       "target": "Gentilly/Bécancour. Reported 3 August 1852.",
-      "current_status": "Community genealogy lead.",
+      "current_status": "Original reviewed and saved as S288, 3 August 1852 M14, image 532. Four parents named. Alexis is written Lavigne, so the compiled Rivard identity still needs the 1821 marriage bridge.",
       "purpose": "Confirm Rivard dit Lavigne surname and parents."
     },
     {
@@ -18391,9 +18511,9 @@
         "P17",
         "P18"
       ],
-      "record": "Jean Royer and Zoé Brochu’s 1855 marriage",
+      "record": "Jean Royer and Zoria (recorded Zoé) Brochu’s 1855 marriage",
       "target": "Saint-Charles-de-Bellechasse. Reported 17 July 1855.",
-      "current_status": "Community genealogy lead.",
+      "current_status": "Original reviewed and saved as S287, 17 July 1855 M10, image 280. Both parent pairs named; Élisabeth/Isabelle Pépin identity remains qualified.",
       "purpose": "Confirm this Royer/Brochu generation."
     },
     {
@@ -18588,7 +18708,7 @@
       ],
       "record": "Albert Lavigne–Hélène LeBlanc marriage and birth records",
       "target": "Reported 1902 marriage; compare the 1926 Albert/Nellie/Amanda household and 1901 LeBlanc family.",
-      "current_status": "Original 1926 household saved. Wife is named Nellie, age41; maiden name not given. Albert age55 differs from reported1869 birth.",
+      "current_status": "Original 1926 household saved. Wife is named Nellie, age41; maiden name not given. Albert age55 differs from reported1869 birth. New finding aid puts Albert at Plessisville, rather than his father’s Gentilly. Saint-Calixte images 352–355 in the 1856–1876 volume were checked around September 1869 without a match. Reported birth date remains a lead, not disproved.",
       "purpose": "Confirm the Nellie/Hélène alias and reconcile ages without treating a census as a vital registration."
     },
     {
@@ -18663,6 +18783,188 @@
       "target": "Joseph baptism candidate: Baie-Saint-Paul, 8 February 1821; Luce baptism candidate: Baie-Saint-Paul, 22 October 1825. Locate Jean Gauthier dit Larouche–Adélaïde Otis marriage and compare the named daughter with Luce’s 1845 marriage.",
       "current_status": "1845 parentage verified, but these earlier originals have not been reviewed. Luce’s census/burial ages disagree with the 1825 candidate.",
       "purpose": "Extend only after checking original parents and resolving same-name/date conflicts."
+    },
+    {
+      "id": "Q-LAV1821",
+      "priority": "High",
+      "person_ids": [
+        "P51",
+        "P52"
+      ],
+      "record": "Alexis Lavigne / Rivard and Julie Poisson marriage",
+      "target": "Saint-Édouard-de-Gentilly, reported 9 October 1821, 1801–1828 volume, FamilySearch image 485 lead.",
+      "current_status": "Original not yet reviewed; bridge the surname explicitly.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-STJ1873",
+      "priority": "High",
+      "person_ids": [
+        "P13",
+        "P14"
+      ],
+      "record": "Michel St. Jacques and Célina Labrosse marriage",
+      "target": "Compiled lead 8 September 1873, Saint-Benoît.",
+      "current_status": "Saint-Benoît 1860–1876 image 324 is an unrelated act, not this couple; its scan was excluded. Original target remains open.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-STORY-MILLS",
+      "priority": "High",
+      "person_ids": [
+        "P45",
+        "P21"
+      ],
+      "record": "Maltais mill deeds and family letter",
+      "target": "S282 references: 1838 obligations before Isidore Lévesque; Société historique du Saguenay P002-D10-P3, 3 January 1938; confirm exact notarial minutes from footnotes.",
+      "current_status": "Published history reviewed; original loan acts, letter, title deeds and maps not retrieved.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-STORY-1812",
+      "priority": "High",
+      "person_ids": [
+        "P45"
+      ],
+      "record": "Marcel Maltais military and land-scrip lead, collateral",
+      "target": "E21,S64,SS4, dossier10251, scrip1738, 15 August1845; reported 4th battalion of incorporated militia.",
+      "current_status": "No Marcel node added, brotherhood and personal service records still to verify. No named battle established.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-ROY-CONTRACT1663",
+      "priority": "High",
+      "person_ids": [
+        "P65",
+        "P66"
+      ],
+      "record": "Royer–Targer marriage contract",
+      "target": "9 October1663, Claude Auber/Aubert; SGQ transcribed-acts index p.2 (S291); SGCF index document2040, 3pages (handoff lead).",
+      "current_status": "Index entry re-read; original and full transcription not yet read. Dowry and witnesses unknown.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-ROY-INVENTORY1688",
+      "priority": "High",
+      "person_ids": [
+        "P65",
+        "P66"
+      ],
+      "record": "Tourneroche, Targer and Royer heirs estate inventory",
+      "target": "Paul Vachon, 26 June1688, published repertory vol.II p.81; BAnQ Québec CN301,S266.",
+      "current_status": "Handoff’s indexed lead, not a retrieved inventory. Contents, heirs, valuations and debts unknown.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-ROY-LAND1661",
+      "priority": "High",
+      "person_ids": [
+        "P65"
+      ],
+      "record": "Jean Royer land transactions",
+      "target": "Paul Vachon: 3January1661 concession (grantor discrepancy Charles/Jean de Lauzon); 10August1662 Laval concession; 15August1668 Houde sale; 15November1673 Turcot exchange; 25July1688 Berthelot/Tourneroche concession p.82.",
+      "current_status": "Index/compiled leads only. Verify date, parties, land dimensions and any grantor discrepancy in originals.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-ROY-REMARRIAGE1676",
+      "priority": "High",
+      "person_ids": [
+        "P66"
+      ],
+      "record": "Marie Targer remarriage and household",
+      "target": "Reported 17February1676, Robert Tourneroche, Sainte-Famille. Also investigate reported Marie-Madeleine Baugis baptism7February1662 independently.",
+      "current_status": "No original remarriage, acknowledgment or guardianship retrieved; do not infer contents or parentage.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-CHEVAL-COURT",
+      "priority": "High",
+      "person_ids": [
+        "P460"
+      ],
+      "record": "Jacques-Joseph Cheval court and estate records",
+      "target": "DCB bibliography: Montréal audiences1739f110;1741ff43,76;1742f39;1744ff400,446; Danré de Blanzy18June/7August1743; inventory closure22June1743; Nouvelle-France judicial/notarial no2125; ordinance9July1749.",
+      "current_status": "Bibliography read; actual pleadings and inventory unviewed. Being a litigant does not establish wrongdoing. September/December1749 commission discrepancy remains open.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-GOB-LAND1688",
+      "priority": "High",
+      "person_ids": [
+        "P470"
+      ],
+      "record": "Jean Gobeil land sale",
+      "target": "Paul Vachon,16March1688 sale to Claude Paneton; repertory vol.II p.80.",
+      "current_status": "Handoff index lead only; verify person and property in original.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-GOB-MIGRATION",
+      "priority": "High",
+      "person_ids": [
+        "P470",
+        "P471"
+      ],
+      "record": "Gobeil family migration and two daughters named Marie",
+      "target": "1666/1667 census, Niort/Saint-Liguaire baptisms, La Rochelle engagements. Reuse existing S252–S253 and S271.",
+      "current_status": "No named vessel proved. Distinguish the two reported Marie baptisms; do not duplicate existing originals.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-RIV-LOUISIANA",
+      "priority": "High",
+      "person_ids": [
+        "P456",
+        "P457"
+      ],
+      "record": "Antoine Rivard in French Louisiana, collateral",
+      "target": "Francogene TRI0194 lead: Mobile before17August1704; New Orleans burial12February1729.",
+      "current_status": "No new person or direct-ancestor assertion. Verify collateral relationship and original Gulf records.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-ACAD-REFUGEE",
+      "priority": "High",
+      "person_ids": [
+        "P404"
+      ],
+      "record": "François Comeau Acadian displacement",
+      "target": "Reported Port-Royal marriage22February1724; son Maurice at Port-Lajoye23August1756; Québec burial28April1758.",
+      "current_status": "Originals/refugee lists not retrieved. No specific deportation, ship, cause of death or personal route proved.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-MAL-CONTRACT1753",
+      "priority": "High",
+      "person_ids": [
+        "P69"
+      ],
+      "record": "Jean-Baptiste Malteste immigration and marriage contract",
+      "target": "12November1753, deposited27May1754, Gilbert Boucault de Godefus; compare Combourg and Poitiers origin accounts.",
+      "current_status": "Precise compiled retrieval lead; no named ship or birthplace conflict resolved.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-NEWS-ALBERTA",
+      "priority": "High",
+      "person_ids": [
+        "P09",
+        "P07",
+        "P08",
+        "P03",
+        "P04",
+        "P01",
+        "P02",
+        "P05",
+        "P06",
+        "P10",
+        "P18"
+      ],
+      "record": "Bounded Alberta newspaper searches",
+      "target": "Peel/Internet Archive: La Survivance1928–1967; Courrier de l’Ouest1905–1915; Bulletin; EPL obituary index. Windows: Adélard21Dec1934; Alphonse20Mar1955; Louise5Nov1923; Thomas/Amanda1929; Raymond/Anna1–21June1937; Alice27Nov1961.",
+      "current_status": "Dates are candidates or book leads unless otherwise sourced. No matching article or clipping has yet been retrieved. Use Zoria/Zoé; no Sophie alias.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
     }
   ],
   "patrilineal_lines": [

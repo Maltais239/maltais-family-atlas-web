@@ -2,12 +2,12 @@
 
 Family history for Darren Maltais, built around Raymond St. Jacques and Anna Marie Royer, Thomas Maltais and Amanda Lavigne, and their extended families.
 
-## Current edition — 3 December 2026
+## Current edition — 4 December 2026
 
-- 515 people, 530 parent relationships and 286 cited sources.
+- 515 people, 530 parent relationships and 291 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 91 document images, including 52 original-record images (some are details or reproductions, not independent records).
+- 94 document images, including 55 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -65,3 +65,9 @@ Three full parish scans are now preserved: Alfred Adélard’s 1864 baptism B58,
 Adélard’s 1881 household was visually read through FamilySearch; download is contract-disabled, so no local census scan or saved-image checklist box is claimed. Exact readings, source provenance, conflicts and next targets are in `research-log/2026-12-03-parish-originals/review.md`. These new originals supersede the corresponding pending statuses in the earlier review logs.
 
 Across the current 515 profiles, 44 have an audited original-record appearance. The new scans give Adélard his own baptism, Joseph and Luce their own marriage, and Luce her own burial. The four parents named in the marriage receive named-parent coverage.
+
+## Direct lines and historical stories — 4 December 2026
+
+Two full original marriages are added: Jean Royer/Zoé Brochu,17July1855,and Uldaric Lavigne/Marguerite Dubois,3August1852. Élisabeth/IsabellePépin and AlexisLavigne/Rivard remain explicit identity questions. A supplied AD-17 baptism excerpt for MarieTarger is saved with its limited context. ZoriaBrochu is the family-preferred name; Zoé remains a recorded variant and the earlier confident Sophie census reading is withdrawn.
+
+Four historical story cards reuse cited research and actual documents. They distinguish event evidence from provisional descent. The historical-stories and notarial/newspaper handoffs are consolidated into a research queue with exact retrieval targets. No inventory contents, newspaper matches, named ship, named battle or royal descent is newly asserted. See `research-log/2026-12-04-direct-lines-stories/review.md`.
