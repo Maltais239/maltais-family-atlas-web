@@ -4,10 +4,10 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 4 December 2026
 
-- 515 people, 530 parent relationships and 294 cited sources.
+- 515 people, 530 parent relationships and 296 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 97 document images, including 58 original-record images (some are details or reproductions, not independent records).
+- 99 document images, including 60 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -79,3 +79,7 @@ Added the full Gentilly originals for Alexis Rivard dit Lavigne/Julie Poisson’
 The returned O01–O08 findings were reviewed; their indexes and proposed matches remain retrieval leads. See `research-log/2026-12-04-lavigne-originals/review.md`.
 
 Joseph Royer’s original Lambton burial S294 distinguishes death (23 August 1882) from burial (25 August). His parents are deceased Jean Royer and Zoé Brochu. Alphonse’s connecting baptism remains open.
+
+## Roireau originals and round-two review — 4 December 2026
+
+Added the full original 1783 Deschaillons marriage of François Rivard dit Lavigne/Élisabeth Roireau and Marie-Élisabeth Laliberté’s 1762 baptism. Matching parents support those events and two parent links; the Isabelle wording in Alexis’s 1821 marriage stays qualified. The returned R2-01–R2-06 handoff is reconciled in the research queue with originals distinguished from abstracts, search extracts and unsent requests. See `research-log/2026-12-04-roireau-originals/review.md`.

@@ -1,6 +1,6 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-04-royer-lambton",
+  "version": "2026-12-04-roireau-originals",
   "as_of": "2026-12-04",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
@@ -1758,12 +1758,13 @@
       "birth_display": "18 February 1755, community",
       "death_display": "26 October 1817, community",
       "aliases": "François Rivard dit Lavigne; François Lavigne dit Rivard",
-      "notes": "Named as deceased François Rivard dit Lavigne, father of groom Alexis, in the original 9 October 1821 marriage (S292). His own dates and earlier parent links remain compiled.",
+      "notes": "Named as deceased François Rivard dit Lavigne, father of Alexis, in the original 1821 marriage S292. His original 17 February 1783 marriage S295 names him as widower of Élisabeth Genest dite Labarre, resident of Gentilly, marrying Élisabeth Roiroux dite Laliberté. That act does not name his parents. His own exact birth/death dates and earlier parent links retain compiled status.",
       "source_ids": [
         "S70",
         "S112",
         "S125",
-        "S292"
+        "S292",
+        "S295"
       ],
       "display_name": "François Rivard dit Lavigne",
       "name_variants": [
@@ -1782,14 +1783,16 @@
       "id": "P114",
       "name": "Marie-Élisabeth Roireau dite Laliberté",
       "branch": "Lavigne",
-      "birth_display": "Baptized 23 July 1762, community",
+      "birth_display": "Baptized 23 July 1762, Deschaillons",
       "death_display": "1 May 1833, community",
-      "aliases": "",
-      "notes": "The original 9 October 1821 marriage of Alexis (S292) names his mother Isabelle Roireaux dite La Liberté. The existing compiled profile is Marie-Élisabeth Roireau dite Laliberté; this identification remains provisional, rather than treating Isabelle as a proven alias. Exact dates and earlier ancestry remain compiled.",
+      "aliases": "Marie-Élisabeth Laliberté (1762 baptism); Élisabeth Roiroux dite Laliberté (1783 marriage)",
+      "notes": "Original baptism S296, Deschaillons 23 July 1762, names Marie-Élisabeth Laliberté, daughter of Michel (surname abbreviated) and Catherine Mailhot. Original marriage S295, 17 February 1783, names Élisabeth Roiroux dite Laliberté, daughter of Michel Roiroux dit Laliberté and deceased Catherine Mailhot, marrying François Rivard dit Lavigne, widower of Élisabeth Genest. The matching parent pair supports the baptism/marriage identity. In Alexis’s 1821 marriage S292 the mother is called Isabelle Roireaux dite La Liberté; that cross-record identification remains qualified pending Alexis’s own baptism or another close original. The reported 1 May 1833 death and 3 May burial remain compiled leads.",
       "source_ids": [
         "S70",
         "S112",
-        "S292"
+        "S292",
+        "S295",
+        "S296"
       ]
     },
     {
@@ -3231,10 +3234,12 @@
       "birth_display": "23 October 1728, community",
       "death_display": "20 July 1808, community",
       "aliases": "Laliberté",
-      "notes": "Proposed father of Marie-Élisabeth Roireau dite Laliberté. François also married Marie-Élisabeth Genest in 1779. Use Roireau spouse 727020. Élisabeth’s 23 July date is explicitly baptism rather than proven birth. Earlier Uldoric / Lavigne connecting chain remains provisional. Earlier connecting links remain provisional where supported only by community genealogy. The community profile reports Laliberté as an alternate surname for this person. A reported variant does not by itself establish a formal dit name in an original act.",
+      "notes": "Named as Michel Roiroux dit Laliberté, father of bride Élisabeth, in original marriage S295 (1783). The 1762 baptism S296 names father Michel with an abbreviated surname and mother Catherine Mailhot. Combined records support the parent pair. His own exact dates and earlier ancestry remain compiled.",
       "source_ids": [
         "S112",
-        "S204"
+        "S204",
+        "S295",
+        "S296"
       ],
       "external_ids": [
         "NosOrigines:43583"
@@ -3247,10 +3252,12 @@
       "birth_display": "1728, community",
       "death_display": "8 June 1780, community",
       "aliases": "",
-      "notes": "Proposed mother of Marie-Élisabeth Roireau dite Laliberté. François also married Marie-Élisabeth Genest in 1779. Use Roireau spouse 727020. Élisabeth’s 23 July date is explicitly baptism rather than proven birth. Earlier Uldoric / Lavigne connecting chain remains provisional. Earlier connecting links remain provisional where supported only by community genealogy.",
+      "notes": "Named as Catherine Mailhot in Marie-Élisabeth’s original 1762 baptism S296 and as deceased Catherine Mailhot in her original 1783 marriage S295. The compiled exact birth/death dates and earlier ancestry remain unverified.",
       "source_ids": [
         "S112",
-        "S205"
+        "S205",
+        "S295",
+        "S296"
       ],
       "external_ids": [
         "NosOrigines:262242"
@@ -9387,11 +9394,13 @@
       "relationship": "mother",
       "source_ids": [
         "S70",
-        "S292"
+        "S292",
+        "S295",
+        "S296"
       ],
       "evidence_status": "Original named parent; compiled identity provisional",
       "locator": "Gentilly marriage, 9 October 1821, p.81, image 485 (S292).",
-      "caveat": "The mother is recorded Isabelle Roireaux dite La Liberté. P114 is compiled as Marie-Élisabeth Roireau dite Laliberté. Their identity needs a separate original-record bridge; no proven alias is asserted."
+      "caveat": "The mother is recorded Isabelle Roireaux dite La Liberté. P114 is compiled as Marie-Élisabeth Roireau dite Laliberté. Their identity needs a separate original-record bridge; no proven alias is asserted. S295–S296 now establish the baptism and marriage of Marie-Élisabeth/Élisabeth with the same parents, but the Isabelle wording in this son’s act still needs a close original-record bridge."
     },
     {
       "id": "R111",
@@ -10529,11 +10538,13 @@
       "parent_id": "P207",
       "relationship": "father",
       "source_ids": [
-        "S112"
+        "S112",
+        "S295",
+        "S296"
       ],
-      "evidence_status": "Community lead",
-      "locator": "Second father/mother pair at the top of the selected NosOrigines couple profile.",
-      "caveat": "François also married Marie-Élisabeth Genest in 1779. Use Roireau spouse 727020. Élisabeth’s 23 July date is explicitly baptism rather than proven birth. Earlier Uldoric / Lavigne connecting chain remains provisional. Earlier connecting links remain provisional where supported only by community genealogy."
+      "evidence_status": "Original records reviewed",
+      "locator": "Deschaillons baptism 23 July 1762, image 20/56 (S296), and marriage 17 February 1783, image 16/369 (S295).",
+      "caveat": "Matching parent pair in the child’s baptism and adult marriage. Father’s full surname is supplied by the 1783 marriage. Parent vital dates and earlier ancestors remain compiled. Identification of Alexis’s mother Isabelle in S292 remains qualified on R110."
     },
     {
       "id": "R206",
@@ -10541,11 +10552,13 @@
       "parent_id": "P208",
       "relationship": "mother",
       "source_ids": [
-        "S112"
+        "S112",
+        "S295",
+        "S296"
       ],
-      "evidence_status": "Community lead",
-      "locator": "Second father/mother pair at the top of the selected NosOrigines couple profile.",
-      "caveat": "François also married Marie-Élisabeth Genest in 1779. Use Roireau spouse 727020. Élisabeth’s 23 July date is explicitly baptism rather than proven birth. Earlier Uldoric / Lavigne connecting chain remains provisional. Earlier connecting links remain provisional where supported only by community genealogy."
+      "evidence_status": "Original records reviewed",
+      "locator": "Deschaillons baptism 23 July 1762, image 20/56 (S296), and marriage 17 February 1783, image 16/369 (S295).",
+      "caveat": "Matching parent pair in the child’s baptism and adult marriage. Father’s full surname is supplied by the 1783 marriage. Parent vital dates and earlier ancestors remain compiled. Identification of Alexis’s mother Isabelle in S292 remains qualified on R110."
     },
     {
       "id": "R207",
@@ -15423,6 +15436,38 @@
       "status": "Original record reviewed; matching parent-pair identification",
       "locator": "Saint-Vital-de-Lambton, 25 August 1882, S14, right page; FamilySearch 1881–1899 volume, image 48 of 653.",
       "notes": "Marginal insertion names deceased Jean Royer and Zoé Brochu. Jean’s death precedes the burial; exact date remains unknown. Does not verify Alphonse’s parentage."
+    },
+    {
+      "id": "C066",
+      "person_ids": [
+        "P113",
+        "P114"
+      ],
+      "field": "marriage and named bride’s parents",
+      "value": "17 February 1783, Saint-Jean-Deschaillons",
+      "source_ids": [
+        "S295"
+      ],
+      "status": "Original record reviewed",
+      "locator": "Saint-Jean-Deschaillons, 17 February 1783; lower left continuing upper right, ending on handwritten p.14. FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1777–1841, image 16 of 369. No act number assigned here.",
+      "notes": "François Rivard dit Lavigne, widower of Élisabeth Genest dite Labarre, marries Élisabeth Roiroux dite Laliberté, daughter of Michel and deceased Catherine Mailhot. Groom’s parents are not named."
+    },
+    {
+      "id": "C067",
+      "person_ids": [
+        "P114",
+        "P207",
+        "P208"
+      ],
+      "field": "baptism",
+      "value": "23 July 1762, Saint-Jean-Deschaillons",
+      "source_ids": [
+        "S296",
+        "S295"
+      ],
+      "status": "Original baptism reviewed; adult identity supported by parent-pair comparison",
+      "locator": "Saint-Jean-Deschaillons, 23 July 1762; upper-left baptism below Eustache Girou’s burial. FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1756–1777, image 20 of 56. No act number assigned here.",
+      "notes": "Full name Marie-Élisabeth Laliberté, daughter of Michel (surname abbreviated) and Catherine Mailhot. Exact birth date is not separately established. The Isabelle name in the 1821 son’s marriage remains qualified."
     }
   ],
   "sources": [
@@ -18375,6 +18420,26 @@
       "local_files": "assets/Joseph-Royer-Burial-1882.jpg",
       "evaluation": "Joseph Royer died the day before yesterday, aged fifteen years and eight months, and was buried 25 August 1882. The marginal insertion names him as legitimate son of deceased Jean Royer, cultivator, and Zoé Brochu of this parish. Thus death was 23 August, distinct from burial on 25 August. The parent pair matches the 1855 marriage S287. This supports the family’s Lambton locality but does not establish Alphonse’s baptism or parentage. Witness Jean Royer is not identified with the deceased father or any existing node. Full spread saved unchanged through FamilySearch’s enabled Download control; BAnQ attribution. The marginal insertion was reviewed at full resolution.",
       "accessed": "2026-12-04"
+    },
+    {
+      "id": "S295",
+      "title": "François Rivard dit Lavigne and Élisabeth Roireau — original marriage, 1783",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-86C1?wc=HCQD-YWL%3A13683301%2C13683302%2C13707001%26cc%3D1321742&cc=1321742&lang=en&i=15&groupId=1321742",
+      "locator": "Saint-Jean-Deschaillons, 17 February 1783; lower left continuing upper right, ending on handwritten p.14. FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1777–1841, image 16 of 369. No act number assigned here.",
+      "local_files": "assets/Francois-Rivard-Elisabeth-Roireau-Marriage-1783.jpg",
+      "evaluation": "François Rivard dit Lavigne, widower of Élisabeth Genest dite Labarre and resident of Gentilly, marries Élisabeth Roiroux dite Laliberté, daughter of Michel Roiroux dit Laliberté and deceased Catherine Mailhot of Saint-Jean-Deschaillons. The act begins at the bottom left and continues at the top right. The groom’s parents are not named. This distinguishes the Genest and Roireau spouses. The compiled Marie-Élisabeth profile is supported by comparison with the 1762 baptism and its matching parents. The mother called Isabelle in Alexis’s 1821 marriage remains a qualified name-identity comparison, not a silent alias replacement. Full unchanged spread downloaded through the enabled FamilySearch Download control; BAnQ attribution. Both halves of the act were read at full resolution. Uncertain witness readings are omitted.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S296",
+      "title": "Marie-Élisabeth Laliberté — original baptism, 1762",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-X9L7?wc=HCCZ-W38%3A13683301%2C13683302%2C13695901%26cc%3D1321742&cc=1321742&lang=en&i=19&groupId=1321742",
+      "locator": "Saint-Jean-Deschaillons, 23 July 1762; upper-left baptism below Eustache Girou’s burial. FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1756–1777, image 20 of 56. No act number assigned here.",
+      "local_files": "assets/Marie-Elisabeth-Laliberte-Baptism-1762.jpg",
+      "evaluation": "Marie-Élisabeth Laliberté is baptized 23 July 1762. Parents are Michel, whose surname is abbreviated, and Catherine Mailhot. The date is a baptism date; no exact birth date is adopted from this reading. The matching given names, parents and parish strongly support identification with the Élisabeth Roiroux dite Laliberté who marries François Rivard in 1783 (S295). The later Isabelle wording in S292 remains separately qualified. The full child name is visible in the body, while the margin abbreviates Marie. Godparents are not mapped to existing people. Full unchanged spread downloaded through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
     }
   ],
   "research_queue": [
@@ -18933,8 +18998,8 @@
         "P21"
       ],
       "record": "Maltais mill deeds and family letter",
-      "target": "S282 references: 1838 obligations before Isidore Lévesque; Société historique du Saguenay P002-D10-P3, 3 January 1938; confirm exact notarial minutes from footnotes.",
-      "current_status": "Published history reviewed; original loan acts, letter, title deeds and maps not retrieved.",
+      "target": "S282 references: 1838 obligations before Isidore Lévesque; Société historique du Saguenay P002-D10-P3, 3 January 1938; confirm exact notarial minutes from footnotes. Round-two report prioritizes the 10 January 1845 Ballantyne survey (no exact cote), Ovide Bossé minutes 82/84/340/298/796/755/1838/2791, and Th.-Z. Cloutier minute 44 of 9 July 1864. The latter is reported as Alexandre James Maltais/Octave Lamarre, a collateral transaction.",
+      "current_status": "Published history reviewed; original loan acts, letter, title deeds and maps not retrieved. Footnote extraction received in R2-03; not independently rechecked in this pass because the PDF lookup returned an access error. Do not assign contextual 1838 loans or amounts to P45/P21.",
       "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
     },
     {
@@ -18957,7 +19022,7 @@
       ],
       "record": "Royer–Targer marriage contract",
       "target": "9 October1663, Claude Auber/Aubert; SGQ transcribed-acts index p.2 (S291); SGCF index document2040, 3pages (handoff lead).",
-      "current_status": "Index entry re-read; original and full transcription not yet read. Dowry and witnesses unknown.",
+      "current_status": "Index entry re-read; original and full transcription not yet read. Dowry and witnesses unknown. R2-05 supplies an unsent SGCF request for existing transcription document 2040 (three pages). No request sent, fee agreed or full text read; no duplicate source added for the known index.",
       "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
     },
     {
@@ -18979,8 +19044,8 @@
         "P65"
       ],
       "record": "Jean Royer land transactions",
-      "target": "Paul Vachon: 3January1661 concession (grantor discrepancy Charles/Jean de Lauzon); 10August1662 Laval concession; 15August1668 Houde sale; 15November1673 Turcot exchange; 25July1688 Berthelot/Tourneroche concession p.82.",
-      "current_status": "Index/compiled leads only. Verify date, parties, land dimensions and any grantor discrepancy in originals.",
+      "target": "Paul Vachon: 3January1661 concession (grantor discrepancy Charles/Jean de Lauzon); 10August1662 Laval concession; 15August1668 Houde sale; 15November1673 Turcot exchange; 25July1688 Berthelot/Tourneroche concession p.82. R2-06: reported published abstracts identify Charles de Lauzon (1661), Louis Houde/Marie-Madeleine Boucher (1668), Abel Turcau/Marie Girau and Jean Royer/Marie Terger (1673); Dionne printed pp.27,34,36; Vachon inventory printed pp.8,27,45.",
+      "current_status": "Index/compiled leads only. Verify date, parties, land dimensions and any grantor discrepancy in originals. Improved abstract locators supplied by the handoff, not independently reviewed originals in this pass. The Charles/Jean grantor discrepancy remains flagged. No parcel sizes, prices, directions of transfer or modern coordinates adopted.",
       "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
     },
     {
@@ -19058,8 +19123,8 @@
         "P69"
       ],
       "record": "Jean-Baptiste Malteste immigration and marriage contract",
-      "target": "12November1753, deposited27May1754, Gilbert Boucault de Godefus; compare Combourg and Poitiers origin accounts.",
-      "current_status": "Precise compiled retrieval lead; no named ship or birthplace conflict resolved.",
+      "target": "12November1753, deposited27May1754, Gilbert Boucault de Godefus; compare Combourg and Poitiers origin accounts. R2-04 reports catalogue notice 372907, item P157, a convention received by Père Coqart/Coquart at Les Éboulements on 12 November 1753, deposited with Boucault on 27 May 1754, plus a separate registration order.",
+      "current_status": "Precise compiled retrieval lead; no named ship or birthplace conflict resolved. Catalogue search-extract lead only; no BAnQ route was probed, no contract or court order read, no property fraction newly asserted. Distinguish reception, deposit, judicial registration and parish wedding dates.",
       "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
     },
     {
@@ -19095,6 +19160,32 @@
       "target": "Gentilly, 5 July 1826, p.89, image 587.",
       "current_status": "Reviewed original saved as S293. Born and baptized the same day; Alexis Rivard dit Lavigne and Julie Poisson named as parents.",
       "purpose": "Completed original-record follow-up to O05. Do not transfer this verification to Albert’s unreviewed birth."
+    },
+    {
+      "id": "Q-ROIREAU-IDENTITY",
+      "priority": "High",
+      "person_ids": [
+        "P51",
+        "P113",
+        "P114"
+      ],
+      "record": "Isabelle in Alexis’s marriage versus Marie-Élisabeth/Élisabeth Roireau",
+      "target": "Retrieve Alexis’s own Gentilly/Bécancour baptism around 1799–1800; compare S292, S295 and S296. Sibling marriages reported 31 July 1810 Joseph/Julienne Roireau, 15 October 1811 Geneviève/Augustin Marchand, 8 February 1814 Charles/Cécile Baril. Mother’s reported Gentilly burial 3 May 1833, death 1 May.",
+      "current_status": "Round-two follow-up retrieved the original 1783 marriage and 1762 baptism. Matching parents support those two events. R110 remains qualified for the recorded Isabelle form in 1821. Other dates and sibling acts are compiled retrieval leads, not originals read here.",
+      "purpose": "Resolve the exact child-to-mother identity while preserving the recorded forms."
+    },
+    {
+      "id": "Q-STJ1881-TWO",
+      "priority": "High",
+      "person_ids": [
+        "P05",
+        "P13",
+        "P14"
+      ],
+      "record": "Two Michel/Célina 1881 household index candidates",
+      "target": "Saint-Augustin (Deux-Montagnes/Mirabel): Michel St-Jaques/Celina St-Jaques; Sainte-Thérèse (Terrebonne): Michel St-Jacques/Celina St-Jacques. Public surname-index lead supplied by R2-02.",
+      "current_status": "No full household, age, district/subdistrict or page supplied or reviewed. Treat as two separate candidates. The Michel/Orise Gratton and Michel/Délima Dufour couples are not assumed matches. Do not seek Joseph born 1883 as an 1881 child.",
+      "purpose": "Compare originals and identify the family before using a census locality as Joseph’s baptism parish."
     }
   ],
   "patrilineal_lines": [

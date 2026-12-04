@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-04",
+  "version": "2026-12-04-roireau-originals",
+  "baseline": "1f75f91c8b426991bf59af1ed8130de78715d344",
+  "incoming_handoff": "Maltais-Round-2-Findings-R2-01-R2-06.md",
+  "incoming_sha256": "3cab856a0bd025006a70dbe34214c21be3c2e0f19128312f0207330c97858c8a",
+  "new_sources": [
+    {
+      "id": "S295",
+      "title": "François Rivard dit Lavigne and Élisabeth Roireau — original marriage, 1783",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-86C1?wc=HCQD-YWL%3A13683301%2C13683302%2C13707001%26cc%3D1321742&cc=1321742&lang=en&i=15&groupId=1321742",
+      "locator": "Saint-Jean-Deschaillons, 17 February 1783; lower left continuing upper right, ending on handwritten p.14. FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1777–1841, image 16 of 369. No act number assigned here.",
+      "local_files": "assets/Francois-Rivard-Elisabeth-Roireau-Marriage-1783.jpg",
+      "evaluation": "François Rivard dit Lavigne, widower of Élisabeth Genest dite Labarre and resident of Gentilly, marries Élisabeth Roiroux dite Laliberté, daughter of Michel Roiroux dit Laliberté and deceased Catherine Mailhot of Saint-Jean-Deschaillons. The act begins at the bottom left and continues at the top right. The groom’s parents are not named. This distinguishes the Genest and Roireau spouses. The compiled Marie-Élisabeth profile is supported by comparison with the 1762 baptism and its matching parents. The mother called Isabelle in Alexis’s 1821 marriage remains a qualified name-identity comparison, not a silent alias replacement. Full unchanged spread downloaded through the enabled FamilySearch Download control; BAnQ attribution. Both halves of the act were read at full resolution. Uncertain witness readings are omitted.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S296",
+      "title": "Marie-Élisabeth Laliberté — original baptism, 1762",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-X9L7?wc=HCCZ-W38%3A13683301%2C13683302%2C13695901%26cc%3D1321742&cc=1321742&lang=en&i=19&groupId=1321742",
+      "locator": "Saint-Jean-Deschaillons, 23 July 1762; upper-left baptism below Eustache Girou’s burial. FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1756–1777, image 20 of 56. No act number assigned here.",
+      "local_files": "assets/Marie-Elisabeth-Laliberte-Baptism-1762.jpg",
+      "evaluation": "Marie-Élisabeth Laliberté is baptized 23 July 1762. Parents are Michel, whose surname is abbreviated, and Catherine Mailhot. The date is a baptism date; no exact birth date is adopted from this reading. The matching given names, parents and parish strongly support identification with the Élisabeth Roiroux dite Laliberté who marries François Rivard in 1783 (S295). The later Isabelle wording in S292 remains separately qualified. The full child name is visible in the body, while the margin abbreviates Marie. Godparents are not mapped to existing people. Full unchanged spread downloaded through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "checksums": {
+    "Francois-Rivard-Elisabeth-Roireau-Marriage-1783.jpg": "47935bd5e4bb2bb7a14d019ebb4c62970aa508072f1ceb7e6d0c332c40b93aa4",
+    "Marie-Elisabeth-Laliberte-Baptism-1762.jpg": "4727abf87485248d73e768c3fd32f973cf3d85cee5c61c6556135e2e32dc425d"
+  },
+  "new_people": [],
+  "new_relationships": [],
+  "upgraded_relationships": [
+    "R205",
+    "R206"
+  ],
+  "qualified_relationship": "R110",
+  "tasks": [
+    {
+      "id": "R2-01",
+      "result": "Two originals retrieved; remaining Isabelle identity question qualified."
+    },
+    {
+      "id": "R2-02",
+      "result": "Two distinct 1881 household index candidates retained; no household image or age read."
+    },
+    {
+      "id": "R2-03",
+      "result": "Mill footnote packet retained as handoff retrieval leads; original deeds and letter unread."
+    },
+    {
+      "id": "R2-04",
+      "result": "Convention/deposit/order distinction retained as catalogue-extract lead; no contract terms adopted."
+    },
+    {
+      "id": "R2-05",
+      "result": "Known transcription reference and unsent request retained; no duplicate source or sent message."
+    },
+    {
+      "id": "R2-06",
+      "result": "Improved land abstract locators retained; originals unread and grantor discrepancy flagged."
+    }
+  ],
+  "rejected_candidates": [
+    "1777–1841 image 20: unrelated Courtois/Mailhot marriage, not the Rivard couple.",
+    "1756–1777 image 15: Michel Roiroux baptism in 1759, not Marie-Élisabeth."
+  ],
+  "remaining_direct_gaps": [
+    "Albert Lavigne baptism/parentage",
+    "Alphonse Royer baptism/parentage",
+    "Joseph St. Jacques baptism",
+    "Michel St. Jacques/Célina marriage"
+  ]
+}
