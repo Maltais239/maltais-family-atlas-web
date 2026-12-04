@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-04",
+  "version": "2026-12-04-lavigne-originals",
+  "baseline": "cbe3c7e0211a1f42e70a3a382499b06ea7892464",
+  "handoff": "Maltais-Research-Findings-O01-O08-2026-12-04.md",
+  "new_sources": [
+    {
+      "id": "S292",
+      "title": "Alexis Rivard dit Lavigne and Julie Poisson — original marriage, 1821",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L993-ZXR7?wc=HCN5-HZ9%3A13624501%2C17108201%2C17108202%26cc%3D1321742&cc=1321742&lang=en&i=484&groupId=1321742",
+      "locator": "Saint-Édouard-de-Gentilly, 9 October 1821, handwritten p.81, lower right; Baptêmes, mariages, sépultures 1801–1828, FamilySearch collection 1321742, image 485 of 644. Marriage identified in the margin; no act number assigned here.",
+      "local_files": "assets/Alexis-Rivard-Lavigne-Julie-Poisson-Marriage-1821.jpg",
+      "evaluation": "Alexis Rivard dit Lavigne, adult son of deceased François Rivard dit Lavigne and Isabelle Roireaux dite La Liberté; Julie Poisson, minor daughter of deceased Alexis Poisson and Marguerite Champou dite Saint-Paire. Both of this parish. The groom signs Alexis Rivard Lavigne. A consanguinity dispensation is mentioned; no detailed kinship reconstruction is asserted. P114 is compiled as Marie-Élisabeth Roireau: the original names Isabelle, so that specific profile identity stays provisional. The act and the 1826 baptism S293 support the earlier surname usage; neither establishes Albert’s parentage. Exact parental vital dates remain compiled. Uncertain witness readings are omitted. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ/FamilySearch provenance.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S293",
+      "title": "Uldoric Rivard dit Lavigne — original baptism, 1826",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-ZX8S?wc=HCN5-HZ9%3A13624501%2C17108201%2C17108202%26cc%3D1321742&cc=1321742&lang=en&i=586&groupId=1321742",
+      "locator": "Saint-Édouard-de-Gentilly, 5 July 1826, handwritten p.89, upper-right baptism; Baptêmes, mariages, sépultures 1801–1828, FamilySearch collection 1321742, image 587 of 644. No act number assigned here.",
+      "local_files": "assets/Uldoric-Rivard-Lavigne-Baptism-1826.jpg",
+      "evaluation": "The act baptizes Uldaric, born this day, legitimate son of Alexis Rivard dit Lavigne, cultivateur, and Julie Poisson, residing in the parish. Margin uses Uldaric Rivard dit Lavigne. Godparents are named Alexis Poisson and Geneviève Rivard dite Lavigne; they are not mapped to existing people without further identity checks. Compared with S288 (1852 marriage of adult Uldaric Lavigne, son of Alexis Lavigne and deceased Julie Poisson), this is strong original-record support for the Lavigne/Rivard identity in P25/P51. That comparison is an inference across two acts, not a claim that the 1852 act itself writes Rivard. It does not establish Albert’s parentage. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ/FamilySearch provenance.",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "checksums": {
+    "Alexis-Rivard-Lavigne-Julie-Poisson-Marriage-1821.jpg": "4b407896b831297f330343ed6523e2bcfdcb88ee7650c0580a1ded91b3855d96",
+    "Uldoric-Rivard-Lavigne-Baptism-1826.jpg": "22fb1384b0a1facbd4eb6656accf99bdc9104646ae8c5af71d8e4209aaa8eb10"
+  },
+  "new_people": [],
+  "new_relationships": [],
+  "original_support_added": [
+    "R047",
+    "R048",
+    "R109",
+    "R111",
+    "R112"
+  ],
+  "qualified_identity": [
+    "R110"
+  ],
+  "rejected_candidate": "Gentilly image 570 is August 1825 burial material, not the target baptism; excluded from all published assets and records.",
+  "remaining_direct_targets": [
+    "Joseph St. Jacques baptism",
+    "Michel St. Jacques / Célina marriage",
+    "Albert Lavigne baptism and parentage",
+    "Alphonse Royer baptism and parentage",
+    "Isabelle / Élisabeth Pépin identity",
+    "Thomas Maltais death discrepancy",
+    "Albert / Hélène marriage original"
+  ]
+}

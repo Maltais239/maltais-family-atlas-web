@@ -1,0 +1,23 @@
+{
+  "version": "2026-12-04-lavigne-originals",
+  "people": 515,
+  "parent_links": 530,
+  "sources": 293,
+  "document_images": 96,
+  "original_record_images": 57,
+  "checklist_events": 42,
+  "people_with_original": 57,
+  "own_event_counts": {
+    "birth": 9,
+    "marriage": 14,
+    "death": 2,
+    "census": 21
+  },
+  "story_count": 4,
+  "qualified_parent_ids": [
+    "P38",
+    "P114"
+  ],
+  "preserved_baseline": true,
+  "all_checks_passed": true
+}

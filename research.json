@@ -1,6 +1,6 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-04-direct-lines-stories",
+  "version": "2026-12-04-lavigne-originals",
   "as_of": "2026-12-04",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
@@ -490,28 +490,33 @@
       "id": "P25",
       "name": "Uldoric Lavigne",
       "branch": "Lavigne",
-      "birth_display": "5 July 1826, community",
+      "birth_display": "5 July 1826, Gentilly",
       "death_display": "",
-      "aliases": "Ulderic Lavigne; candidate Rivard dit Lavigne; Uldoric Lavigne; Uldoric Lavigne dit Rivard; Uldoric Rivard dit Lavigne; Ulderic Lavigne dit Rivard",
-      "notes": "The family history names him as Albert’s father. His original 1852 marriage M14 (S288) writes Uldaric Lavigne and names Alexis Lavigne and deceased Julie Poisson as parents. The record does not state Rivard; that surname bridge remains provisional.",
+      "aliases": "Ulderic Lavigne; Rivard dit Lavigne; Uldoric Lavigne; Uldoric Lavigne dit Rivard; Uldoric Rivard dit Lavigne; Ulderic Lavigne dit Rivard; Uldaric Rivard dit Lavigne (1826); Uldaric Lavigne (1852)",
+      "notes": "The original Gentilly baptism of 5 July 1826 (S293) names Uldaric Rivard dit Lavigne, born this day, son of Alexis Rivard dit Lavigne and Julie Poisson. His original 1852 marriage M14 (S288) names adult Uldaric Lavigne, son of Alexis Lavigne and deceased Julie Poisson. The matching child and parent pair strongly support the surname bridge across these acts. Albert’s connecting birth/parentage still relies on the family history and compiled evidence.",
       "source_ids": [
         "S01",
         "S21",
         "S22",
         "S125",
-        "S288"
+        "S288",
+        "S293"
       ],
       "display_name": "Uldoric Lavigne dit Rivard",
       "name_variants": [
         "Uldoric Lavigne",
         "Uldoric Lavigne dit Rivard",
         "Uldoric Rivard dit Lavigne",
-        "Ulderic Lavigne dit Rivard"
+        "Ulderic Lavigne dit Rivard",
+        "Uldaric Rivard dit Lavigne",
+        "Uldaric Lavigne"
       ],
       "name_variant_source_ids": [
-        "S125"
+        "S125",
+        "S288",
+        "S293"
       ],
-      "name_variant_note": "The dit surname is shown using the family’s naming tradition. The recorded name and alternate surname order remain available for research; exact usage must be checked in each original record.",
+      "name_variant_note": "The 1826 baptism records Uldaric Rivard dit Lavigne; the 1852 marriage records Uldaric Lavigne. The displayed family form is retained alongside these documented forms.",
       "display_aliases": [
         "Ulderic Lavigne",
         "Uldoric Rivard dit Lavigne (research variant)"
@@ -890,12 +895,14 @@
       "birth_display": "2 February 1800, community",
       "death_display": "Buried 13 November 1890, community",
       "aliases": "Rivard dit Lavigne; Alexis Rivard; Alexis Rivard dit Lavigne; Alexis Lavigne dit Rivard",
-      "notes": "Original 1852 marriage of Uldaric Lavigne (S288) names the groom’s father as Alexis Lavigne and his mother as deceased Julie Poisson. This supplies the parent names but does not yet prove that Alexis Lavigne is the compiled Alexis Rivard in this profile. Retrieve the 1821 marriage as the next identity check.",
+      "notes": "Original 1821 marriage (S292) names Alexis Rivard dit Lavigne, adult son of deceased François Rivard dit Lavigne and Isabelle Roireaux dite La Liberté, marrying Julie Poisson. Original 1826 baptism (S293) names the same parent pair for Uldaric Rivard dit Lavigne. Together with Uldaric’s 1852 marriage (S288), these acts strongly support the Alexis Lavigne/Rivard identity. The compiled identity of mother P114 (Marie-Élisabeth rather than recorded Isabelle) remains provisional. Alexis’s own exact birth and burial dates remain compiled; the 1799/1800 birth-year discrepancy is unresolved.",
       "source_ids": [
         "S22",
         "S70",
         "S125",
-        "S288"
+        "S288",
+        "S292",
+        "S293"
       ],
       "display_name": "Alexis Rivard dit Lavigne",
       "name_variants": [
@@ -904,9 +911,11 @@
         "Alexis Lavigne dit Rivard"
       ],
       "name_variant_source_ids": [
-        "S125"
+        "S125",
+        "S292",
+        "S293"
       ],
-      "name_variant_note": "The dit surname is shown using the family’s naming tradition. The recorded name and alternate surname order remain available for research; exact usage must be checked in each original record.",
+      "name_variant_note": "Rivard dit Lavigne is written in both the 1821 marriage and the 1826 baptism of Uldaric. The 1852 marriage of Uldaric uses Alexis Lavigne.",
       "display_aliases": [
         "Alexis Lavigne dit Rivard"
       ]
@@ -918,11 +927,13 @@
       "birth_display": "Baptized 15 November 1802, community",
       "death_display": "Buried 20 May 1840, community",
       "aliases": "",
-      "notes": "Community tree names mother of Uldoric. Named as deceased Julie Poisson, Uldaric’s mother, in original 1852 marriage M14 (S288). Exact vital dates remain compiled.",
+      "notes": "Original marriage, 9 October 1821 (S292), names minor Julie Poisson, daughter of deceased Alexis Poisson and Marguerite Champou dite Saint-Paire. She is named as Uldaric’s mother in the 1826 baptism (S293) and as deceased in his 1852 marriage (S288). Her exact birth and burial dates remain compiled.",
       "source_ids": [
         "S22",
         "S71",
-        "S288"
+        "S288",
+        "S292",
+        "S293"
       ]
     },
     {
@@ -1745,11 +1756,12 @@
       "birth_display": "18 February 1755, community",
       "death_display": "26 October 1817, community",
       "aliases": "François Rivard dit Lavigne; François Lavigne dit Rivard",
-      "notes": "Proposed father of Alexis Rivard. This parent link is reported by community genealogy and has not been checked against an original parish image. Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved.",
+      "notes": "Named as deceased François Rivard dit Lavigne, father of groom Alexis, in the original 9 October 1821 marriage (S292). His own dates and earlier parent links remain compiled.",
       "source_ids": [
         "S70",
         "S112",
-        "S125"
+        "S125",
+        "S292"
       ],
       "display_name": "François Rivard dit Lavigne",
       "name_variants": [
@@ -1771,10 +1783,11 @@
       "birth_display": "Baptized 23 July 1762, community",
       "death_display": "1 May 1833, community",
       "aliases": "",
-      "notes": "Proposed mother of Alexis Rivard. This parent link is reported by community genealogy and has not been checked against an original parish image. Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved. The source calls 23 July a baptism; exact birth is not independently established.",
+      "notes": "The original 9 October 1821 marriage of Alexis (S292) names his mother Isabelle Roireaux dite La Liberté. The existing compiled profile is Marie-Élisabeth Roireau dite Laliberté; this identification remains provisional, rather than treating Isabelle as a proven alias. Exact dates and earlier ancestry remain compiled.",
       "source_ids": [
         "S70",
-        "S112"
+        "S112",
+        "S292"
       ]
     },
     {
@@ -1784,10 +1797,11 @@
       "birth_display": "5 September 1762, community",
       "death_display": "30 September 1811, community",
       "aliases": "",
-      "notes": "Proposed father of Julie Poisson. This parent link is reported by community genealogy and has not been checked against an original parish image. Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved.",
+      "notes": "Named as deceased Alexis Poisson, father of bride Julie, in the original 9 October 1821 marriage (S292). His own dates and earlier parent links remain compiled. The living godfather Alexis Poisson in the 1826 baptism is not identified with this deceased person.",
       "source_ids": [
         "S71",
-        "S113"
+        "S113",
+        "S292"
       ]
     },
     {
@@ -1797,10 +1811,11 @@
       "birth_display": "April 1773, community",
       "death_display": "",
       "aliases": "",
-      "notes": "Proposed mother of Julie Poisson. This parent link is reported by community genealogy and has not been checked against an original parish image. Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved.",
+      "notes": "Named as Marguerite Champou dite Saint-Paire, mother of bride Julie, in the original 9 October 1821 marriage (S292). The existing Champoux spelling is retained. Her own dates and earlier parent links remain compiled.",
       "source_ids": [
         "S71",
-        "S113"
+        "S113",
+        "S292"
       ]
     },
     {
@@ -8573,11 +8588,12 @@
       "relationship": "father",
       "source_ids": [
         "S22",
-        "S288"
+        "S288",
+        "S293"
       ],
-      "evidence_status": "Original named parent; compiled identity provisional",
-      "locator": "Gentilly M14, 3 August 1852",
-      "caveat": "The act names Alexis Lavigne, husband of Julie Poisson. Identification with Alexis Rivard in this profile needs an explicit surname bridge; do not treat Rivard as read in this act."
+      "evidence_status": "Original records reviewed",
+      "locator": "Gentilly baptism 5 July 1826, p.89, image 587 (S293); marriage M14, 3 August 1852 (S288).",
+      "caveat": "The 1826 act names Alexis Rivard dit Lavigne and Julie Poisson as Uldaric’s parents. The 1852 act uses Lavigne. Identity is supported by comparison of the matching child and parent pair. Albert’s connecting parentage remains a separate question."
     },
     {
       "id": "R048",
@@ -8586,11 +8602,12 @@
       "relationship": "mother",
       "source_ids": [
         "S22",
-        "S288"
+        "S288",
+        "S293"
       ],
-      "evidence_status": "Original record reviewed",
-      "locator": "Gentilly M14, 3 August 1852, FamilySearch image 532",
-      "caveat": "Names the parent directly. Own vital dates and earlier ancestry are not established by this marriage."
+      "evidence_status": "Original records reviewed",
+      "locator": "Gentilly baptism 5 July 1826, p.89, image 587 (S293); marriage M14, 3 August 1852 (S288).",
+      "caveat": "The 1826 act names Alexis Rivard dit Lavigne and Julie Poisson as Uldaric’s parents. The 1852 act uses Lavigne. Identity is supported by comparison of the matching child and parent pair. Albert’s connecting parentage remains a separate question."
     },
     {
       "id": "R049",
@@ -9354,11 +9371,12 @@
       "parent_id": "P113",
       "relationship": "father",
       "source_ids": [
-        "S70"
+        "S70",
+        "S292"
       ],
-      "evidence_status": "Community lead",
-      "locator": "Marriage notes explicitly name François Rivard dit Lavigne and Isabelle Roireaux dite Laliberté. Locator: Gentilly Saint-Édouard, 9 October 1821, FamilySearch 1801–1828 image 485. Original unviewed. Downstream Uldoric identity remains provisional.",
-      "caveat": "Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved."
+      "evidence_status": "Original record reviewed",
+      "locator": "Gentilly marriage, 9 October 1821, p.81, image 485 (S292).",
+      "caveat": "Parent named directly in Alexis/Julie marriage. Own vital dates and earlier ancestry remain compiled; the Marie-Élisabeth/Isabelle identity on the other parent edge stays provisional."
     },
     {
       "id": "R110",
@@ -9366,11 +9384,12 @@
       "parent_id": "P114",
       "relationship": "mother",
       "source_ids": [
-        "S70"
+        "S70",
+        "S292"
       ],
-      "evidence_status": "Community lead",
-      "locator": "Marriage notes explicitly name François Rivard dit Lavigne and Isabelle Roireaux dite Laliberté. Locator: Gentilly Saint-Édouard, 9 October 1821, FamilySearch 1801–1828 image 485. Original unviewed. Downstream Uldoric identity remains provisional.",
-      "caveat": "Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved."
+      "evidence_status": "Original named parent; compiled identity provisional",
+      "locator": "Gentilly marriage, 9 October 1821, p.81, image 485 (S292).",
+      "caveat": "The mother is recorded Isabelle Roireaux dite La Liberté. P114 is compiled as Marie-Élisabeth Roireau dite Laliberté. Their identity needs a separate original-record bridge; no proven alias is asserted."
     },
     {
       "id": "R111",
@@ -9378,11 +9397,12 @@
       "parent_id": "P115",
       "relationship": "father",
       "source_ids": [
-        "S71"
+        "S71",
+        "S292"
       ],
-      "evidence_status": "Community lead",
-      "locator": "Marriage notes name deceased Alexis Poisson and Marguerite Champoux dite Saint-Paire. Same 9 October 1821 Gentilly marriage, FamilySearch image 485. Original unviewed.",
-      "caveat": "Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved."
+      "evidence_status": "Original record reviewed",
+      "locator": "Gentilly marriage, 9 October 1821, p.81, image 485 (S292).",
+      "caveat": "Parent named directly in Alexis/Julie marriage. Own vital dates and earlier ancestry remain compiled; the Marie-Élisabeth/Isabelle identity on the other parent edge stays provisional."
     },
     {
       "id": "R112",
@@ -9390,11 +9410,12 @@
       "parent_id": "P116",
       "relationship": "mother",
       "source_ids": [
-        "S71"
+        "S71",
+        "S292"
       ],
-      "evidence_status": "Community lead",
-      "locator": "Marriage notes name deceased Alexis Poisson and Marguerite Champoux dite Saint-Paire. Same 9 October 1821 Gentilly marriage, FamilySearch image 485. Original unviewed.",
-      "caveat": "Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved."
+      "evidence_status": "Original record reviewed",
+      "locator": "Gentilly marriage, 9 October 1821, p.81, image 485 (S292).",
+      "caveat": "Parent named directly in Alexis/Julie marriage. Own vital dates and earlier ancestry remain compiled; the Marie-Élisabeth/Isabelle identity on the other parent edge stays provisional."
     },
     {
       "id": "R113",
@@ -15318,9 +15339,9 @@
       "source_ids": [
         "S288"
       ],
-      "status": "Original record reviewed; surname bridge provisional",
+      "status": "Original record reviewed; surname comparison supported by S293",
       "locator": "FamilySearch image 532",
-      "notes": "Uldaric Lavigne: Alexis Lavigne / deceased Julie Poisson. Marguerite Dubois: Pierre Dubois / deceased Marie Reine Provencher. The original does not write Rivard. Albert’s connecting baptism remains unreviewed."
+      "notes": "Uldaric Lavigne: Alexis Lavigne / deceased Julie Poisson. Marguerite Dubois: Pierre Dubois / deceased Marie Reine Provencher. The original does not write Rivard. Albert’s connecting baptism remains unreviewed. Subsequent original S293 supplies Rivard dit Lavigne for the same child/parent pair; the surname bridge is based on the combined records."
     },
     {
       "id": "C061",
@@ -15336,6 +15357,55 @@
       "status": "Family identification with original name variant",
       "locator": "Family correction; original 1855 marriage M10",
       "notes": "Withdraw Sophie as an established name or alias. Keep the earlier 1926 transcription explicitly qualified."
+    },
+    {
+      "id": "C062",
+      "person_ids": [
+        "P51",
+        "P52"
+      ],
+      "field": "marriage and named parents",
+      "value": "9 October 1821, Saint-Édouard-de-Gentilly",
+      "source_ids": [
+        "S292"
+      ],
+      "status": "Original record reviewed; mother profile identity provisional",
+      "locator": "p.81, FamilySearch image 485",
+      "notes": "Groom Alexis Rivard dit Lavigne: deceased François Rivard dit Lavigne / Isabelle Roireaux dite La Liberté. Bride Julie Poisson: deceased Alexis Poisson / Marguerite Champou dite Saint-Paire. Recorded Isabelle is not yet bridged to compiled Marie-Élisabeth P114."
+    },
+    {
+      "id": "C063",
+      "person_ids": [
+        "P25",
+        "P51",
+        "P52"
+      ],
+      "field": "birth and baptism",
+      "value": "Born and baptized 5 July 1826, Saint-Édouard-de-Gentilly",
+      "source_ids": [
+        "S293"
+      ],
+      "status": "Original record reviewed",
+      "locator": "p.89, FamilySearch image 587, upper right",
+      "notes": "Uldaric Rivard dit Lavigne, born this day, legitimate son of Alexis Rivard dit Lavigne and Julie Poisson. Godparents are not mapped to existing nodes."
+    },
+    {
+      "id": "C064",
+      "person_ids": [
+        "P25",
+        "P51",
+        "P52"
+      ],
+      "field": "surname identity comparison",
+      "value": "Uldaric Lavigne and Uldaric Rivard dit Lavigne; Alexis Lavigne and Alexis Rivard dit Lavigne",
+      "source_ids": [
+        "S288",
+        "S292",
+        "S293"
+      ],
+      "status": "Strongly supported inference from original records",
+      "locator": "Gentilly 1821 marriage, 1826 baptism and 1852 marriage",
+      "notes": "Matching child, parent pair, parish and adult age support the identity across the Lavigne-only and Rivard dit Lavigne acts. Does not independently verify Albert’s parentage or every earlier ancestor."
     }
   ],
   "sources": [
@@ -15556,7 +15626,7 @@
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1402396",
       "locator": "NosOrigines person 1402396",
       "local_files": "",
-      "evaluation": "Reports 3 August 1852 marriage, Gentilly. Lists Alexis Rivard/Julie Poisson and Pierre Dubois/Marie-Reine Provencher. Lavigne/Rivard identity needs the original act.",
+      "evaluation": "Reports 3 August 1852 marriage, Gentilly. Lists Alexis Rivard/Julie Poisson and Pierre Dubois/Marie-Reine Provencher. Lavigne/Rivard identity needs the original act. Subsequent originals S292–S293 were reviewed on 4 December 2026; use their locators for the marriage and baptism. Compiled exact dates outside those events remain qualified.",
       "accessed": "2026-12-01"
     },
     {
@@ -16036,7 +16106,7 @@
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivard_Alexis&pid=1145044",
       "locator": "Marriage notes explicitly name François Rivard dit Lavigne and Isabelle Roireaux dite Laliberté. Locator: Gentilly Saint-Édouard, 9 October 1821, FamilySearch 1801–1828 image 485. Original unviewed. Downstream Uldoric identity remains provisional.",
       "local_files": "",
-      "evaluation": "Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved.",
+      "evaluation": "Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved. Subsequent originals S292–S293 were reviewed on 4 December 2026; use their locators for the marriage and baptism. Compiled exact dates outside those events remain qualified.",
       "accessed": "2026-12-02"
     },
     {
@@ -16046,7 +16116,7 @@
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poisson_Julie&pid=1145043",
       "locator": "Marriage notes name deceased Alexis Poisson and Marguerite Champoux dite Saint-Paire. Same 9 October 1821 Gentilly marriage, FamilySearch image 485. Original unviewed.",
       "local_files": "",
-      "evaluation": "Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved.",
+      "evaluation": "Connecting chain remains provisional wherever earlier links use community sources. Dates are reported by this secondary tree, not independently proved. Subsequent originals S292–S293 were reviewed on 4 December 2026; use their locators for the marriage and baptism. Compiled exact dates outside those events remain qualified.",
       "accessed": "2026-12-02"
     },
     {
@@ -17716,7 +17786,7 @@
       "url": "https://www.fichierorigine.com/fr/repertoire/rivard/-lavigne",
       "locator": "AD61, Tourouvre (Saint-Aubin), NicolasRivard baptism crop linked by FichierOrigine243563. Parents’ names read on the crop; indexed date16June 1617. The full register leaf and year context are not included in the supplied crop.",
       "local_files": "",
-      "evaluation": "This review supports the parent names in Nicolas’s baptism crop. Exact dates for Pierre and Jeanne remain compiled. Original images have not established the earlier Québec connecting links. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the remaining Uldoric Lavigne/Rivard surname bridge; Joseph/Luce identity is now independently verified in S284–S285.",
+      "evaluation": "This review supports the parent names in Nicolas’s baptism crop. Exact dates for Pierre and Jeanne remain compiled. Original images have not established the earlier Québec connecting links. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the remaining Uldoric Lavigne/Rivard surname bridge; Joseph/Luce identity is now independently verified in S284–S285. Subsequent original records S292–S293 now strongly support that specific surname comparison. Other earlier connecting links remain qualified.",
       "accessed": "2026-12-02"
     },
     {
@@ -18226,7 +18296,7 @@
       "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-ZNHB?wc=HCZV-GP8%3A13624501%2C17108201%2C17857501%26cc%3D1321742&cc=1321742&lang=en&i=531&groupId=1321742",
       "locator": "Saint-Édouard-de-Gentilly, 3 August 1852, M14, upper left; FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1838–1856, image 532 of 671.",
       "local_files": "assets/Uldoric-Lavigne-Marguerite-Dubois-Marriage-1852.jpg",
-      "evaluation": "Groom Uldaric Lavigne, cultivator and adult son of Alexis Lavigne and deceased Julie Poisson; bride Marguerite Dubois, adult daughter of Pierre Dubois and deceased Marie Reine Provencher. The record verifies the named parent pair but writes Lavigne, without Rivard. Identification of Alexis Lavigne with compiled Alexis Rivard (P51) still needs the earlier marriage or another explicit surname bridge. It does not establish Albert’s birth or parentage. Exact vital dates for the parents remain qualified. No uncertain witness roles are assigned. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ attribution.",
+      "evaluation": "Groom Uldaric Lavigne, cultivator and adult son of Alexis Lavigne and deceased Julie Poisson; bride Marguerite Dubois, adult daughter of Pierre Dubois and deceased Marie Reine Provencher. The record verifies the named parent pair but writes Lavigne, without Rivard. The subsequent 1826 baptism (S293), compared with this act and the 1821 marriage (S292), strongly supports identification of Alexis Lavigne with Alexis Rivard dit Lavigne (P51). This act itself does not write Rivard. It does not establish Albert’s birth or parentage. Exact vital dates for the parents remain qualified. No uncertain witness roles are assigned. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ attribution.",
       "accessed": "2026-12-04"
     },
     {
@@ -18257,6 +18327,26 @@
       "locator": "Société de généalogie de Québec, Index des actes notariés transcrits, 5 November 2022, p.2, Claude Auber section: 1663-10-09, Mariage Jean Royer et Marie Targer.",
       "local_files": "",
       "evaluation": "The index entry was read again on 4 December 2026. It establishes a precise retrieval lead, not the contents of the original contract or its existing transcription. Dowry, witnesses, financial terms and signatures have not been read. The older Royer descent is not upgraded.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S292",
+      "title": "Alexis Rivard dit Lavigne and Julie Poisson — original marriage, 1821",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L993-ZXR7?wc=HCN5-HZ9%3A13624501%2C17108201%2C17108202%26cc%3D1321742&cc=1321742&lang=en&i=484&groupId=1321742",
+      "locator": "Saint-Édouard-de-Gentilly, 9 October 1821, handwritten p.81, lower right; Baptêmes, mariages, sépultures 1801–1828, FamilySearch collection 1321742, image 485 of 644. Marriage identified in the margin; no act number assigned here.",
+      "local_files": "assets/Alexis-Rivard-Lavigne-Julie-Poisson-Marriage-1821.jpg",
+      "evaluation": "Alexis Rivard dit Lavigne, adult son of deceased François Rivard dit Lavigne and Isabelle Roireaux dite La Liberté; Julie Poisson, minor daughter of deceased Alexis Poisson and Marguerite Champou dite Saint-Paire. Both of this parish. The groom signs Alexis Rivard Lavigne. A consanguinity dispensation is mentioned; no detailed kinship reconstruction is asserted. P114 is compiled as Marie-Élisabeth Roireau: the original names Isabelle, so that specific profile identity stays provisional. The act and the 1826 baptism S293 support the earlier surname usage; neither establishes Albert’s parentage. Exact parental vital dates remain compiled. Uncertain witness readings are omitted. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ/FamilySearch provenance.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S293",
+      "title": "Uldoric Rivard dit Lavigne — original baptism, 1826",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-ZX8S?wc=HCN5-HZ9%3A13624501%2C17108201%2C17108202%26cc%3D1321742&cc=1321742&lang=en&i=586&groupId=1321742",
+      "locator": "Saint-Édouard-de-Gentilly, 5 July 1826, handwritten p.89, upper-right baptism; Baptêmes, mariages, sépultures 1801–1828, FamilySearch collection 1321742, image 587 of 644. No act number assigned here.",
+      "local_files": "assets/Uldoric-Rivard-Lavigne-Baptism-1826.jpg",
+      "evaluation": "The act baptizes Uldaric, born this day, legitimate son of Alexis Rivard dit Lavigne, cultivateur, and Julie Poisson, residing in the parish. Margin uses Uldaric Rivard dit Lavigne. Godparents are named Alexis Poisson and Geneviève Rivard dite Lavigne; they are not mapped to existing people without further identity checks. Compared with S288 (1852 marriage of adult Uldaric Lavigne, son of Alexis Lavigne and deceased Julie Poisson), this is strong original-record support for the Lavigne/Rivard identity in P25/P51. That comparison is an inference across two acts, not a claim that the 1852 act itself writes Rivard. It does not establish Albert’s parentage. Full spread saved unchanged through the enabled FamilySearch Download control; BAnQ/FamilySearch provenance.",
       "accessed": "2026-12-04"
     }
   ],
@@ -18356,8 +18446,8 @@
         "P07"
       ],
       "record": "Alphonse Royer baptism, about 1871–1874",
-      "target": "Saint-Charles-de-Bellechasse, Québec.",
-      "current_status": "Book, chart and census dates conflict. Bounded Saint-Charles checks around August in 1871 (images 98–100), 1872 (image 114), and 1874 (145–146) did not locate the target. The 1901 year looks possibly 1872 on reread; no birth-year correction adopted without baptism. These checks are not an exhaustive parish search.",
+      "target": "Saint-Charles-de-Bellechasse, Québec. New locality lead: Saint-Vital-de-Lambton, from the other-chat O04 findings.",
+      "current_status": "Book, chart and census dates conflict. Bounded Saint-Charles checks around August in 1871 (images 98–100), 1872 (image 114), and 1874 (145–146) did not locate the target. The 1901 year looks possibly 1872 on reread; no birth-year correction adopted without baptism. These checks are not an exhaustive parish search. Lambton 1871 images 22–24 were checked in this pass without an identified Alphonse baptism; this is a bounded nonmatch, not proof of absence. The indexed Alphonse Roy 1874 has no parentage evidence here. Joseph Royer’s reported 23 August 1882 church-record entry still needs the original before using it as a household bridge.",
       "purpose": "Resolve David/Alphonse name, birth date and parents."
     },
     {
@@ -18489,7 +18579,7 @@
       ],
       "record": "Uldoric and Marguerite’s 1852 marriage",
       "target": "Gentilly/Bécancour. Reported 3 August 1852.",
-      "current_status": "Original reviewed and saved as S288, 3 August 1852 M14, image 532. Four parents named. Alexis is written Lavigne, so the compiled Rivard identity still needs the 1821 marriage bridge.",
+      "current_status": "Original 1852 marriage S288 reviewed. The subsequent 1826 baptism S293 and 1821 marriage S292 strongly support the Rivard dit Lavigne/Lavigne surname bridge. Albert’s connecting baptism remains a separate open target.",
       "purpose": "Confirm Rivard dit Lavigne surname and parents."
     },
     {
@@ -18793,7 +18883,7 @@
       ],
       "record": "Alexis Lavigne / Rivard and Julie Poisson marriage",
       "target": "Saint-Édouard-de-Gentilly, reported 9 October 1821, 1801–1828 volume, FamilySearch image 485 lead.",
-      "current_status": "Original not yet reviewed; bridge the surname explicitly.",
+      "current_status": "Original reviewed and saved as S292, 9 October 1821, p.81, image 485. Three named-parent profile links receive original support; Isabelle Roireaux versus compiled Marie-Élisabeth P114 remains provisional. S293 supplies Uldaric’s 1826 baptism and supports the surname comparison.",
       "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
     },
     {
@@ -18965,6 +19055,19 @@
       "target": "Peel/Internet Archive: La Survivance1928–1967; Courrier de l’Ouest1905–1915; Bulletin; EPL obituary index. Windows: Adélard21Dec1934; Alphonse20Mar1955; Louise5Nov1923; Thomas/Amanda1929; Raymond/Anna1–21June1937; Alice27Nov1961.",
       "current_status": "Dates are candidates or book leads unless otherwise sourced. No matching article or clipping has yet been retrieved. Use Zoria/Zoé; no Sophie alias.",
       "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+    },
+    {
+      "id": "Q-LAV1826",
+      "priority": "Reviewed",
+      "person_ids": [
+        "P25",
+        "P51",
+        "P52"
+      ],
+      "record": "Uldaric Rivard dit Lavigne baptism",
+      "target": "Gentilly, 5 July 1826, p.89, image 587.",
+      "current_status": "Reviewed original saved as S293. Born and baptized the same day; Alexis Rivard dit Lavigne and Julie Poisson named as parents.",
+      "purpose": "Completed original-record follow-up to O05. Do not transfer this verification to Albert’s unreviewed birth."
     }
   ],
   "patrilineal_lines": [
