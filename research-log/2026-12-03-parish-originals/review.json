@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "version": "2026-12-03-parish-originals",
+  "new_sources": [
+    {
+      "id": "S284",
+      "title": "Alfred Adélard Maltais — original birth and baptism, 1864",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-7981-6?wc=HCGB-SP8%3A14993301%2C16419401%2C13636003%26cc%3D1321742&cc=1321742&lang=en&i=160&groupId=1321742",
+      "locator": "Saint-Alphonse-de-Liguori, Bagotville, 26 October 1864, B58; FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1858–1876, image 161 of 389. The compiled abstract cites annual page 16; this volume also uses cumulative pagination.",
+      "local_files": "assets/Alfred-Adelard-Maltais-Baptism-1864.jpg",
+      "evaluation": "Original B58 reads Alfred Adélard, born ce matin and baptized 26 October 1864, son of Joseph Maltais, cultivateur of the parish, and Luce Gauthier dite Larouche. Godparents Jean Maltais and Louise McNicoll. The original resolves the 25/26 October discrepancy in favour of 26 October and supplies the Gauthier/Larouche identity bridge to the already reviewed 1895 marriage naming Luce Larouche. Full scan downloaded through the enabled viewer control; provided by BAnQ through FamilySearch.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S285",
+      "title": "Joseph Maltais and Marie Luce Gauthier alias Larouche — original marriage, 1845",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-3NGG?wc=HCLL-ZNL%3A13625901%2C13625902%2C15760803%26cc%3D1321742&cc=1321742&lang=en&i=504&groupId=1321742",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 22 October 1845, M20, handwritten page 200; FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1830–1847, image 505 of 605.",
+      "local_files": "assets/Joseph-Maltais-Luce-Gauthier-Marriage-1845.jpg",
+      "evaluation": "Original M20 names Joseph Maltais, domiciled au Saguenay, adult son of François Maltais, cultivateur, and deceased Marguerite Harvey, of Saint-Étienne de la Malbaie; and Marie Luce Gauthier alias Larouche, adult daughter of Jean Gauthier dit Larouche, cultivateur, and Adélaïde Otis, of Baie-Saint-Paul. Read with the 1864 baptism and 1895 marriage, this verifies Joseph’s and Luce’s named parents. The act is in the Baie-Saint-Paul register and identifies its officiant as vicar general and curé of Baie-Saint-Paul; the Saguenay residence and dispensation wording are retained as context. This original takes precedence over the conflicting Grande-Baie locality in the later historical quotation (S282). It does not prove exact vital dates or the parents of the four newly verified parents. Full scan downloaded through the enabled viewer control; BAnQ via FamilySearch.",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S286",
+      "title": "Luce Larouche, wife of Joseph Maltais — original burial, 1897",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899S-X7VD?i=428&cc=1321742&lang=en&groupId=1321742",
+      "locator": "Saint-Alphonse-de-Liguori, Bagotville, 14 June 1897, S14; FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1882–1899, image 429 of 519. Compiled reference: annual p.11.",
+      "local_files": "assets/Luce-Larouche-Burial-1897.jpg",
+      "evaluation": "Original S14 records burial on 14 June 1897 of Luce Larouche, spouse of Joseph Maltais, cultivateur, aged soixante quatorze ans (74). It says she died in this parish but does not supply a separate death date. Joseph, François and Adélard Maltais are named as present. Treat 14 June as burial only. The reported age implies approximately 1822–1823 and remains in conflict with the unreviewed 1825 baptism candidate. Full scan downloaded through the enabled viewer control; BAnQ via FamilySearch.",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "census": {
+    "id": "S283",
+    "title": "Adélard with Joseph and Luce Maltais — original census viewed, 1881",
+    "type": "Original census image visually reviewed; linked index retained",
+    "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=21813753&ST=SCTB",
+    "locator": "Library and Archives Canada, Census of Canada, 1881, Quebec, district 76 Chicoutimi and Saguenay, subdistrict N Bagotville Village, p.4, lines 17–22, dwelling 17, family 18; RG31-C-1, container 21, reel C-13208, image e008152759, item 21813753. FamilySearch collection 1804541, image 359 of 738; index MVJH-XTH.",
+    "local_files": "",
+    "evaluation": "Original viewed at https://www.familysearch.org/ark:/61903/3:1:S3HY-6DMQ-4JX?view=index&action=view&cc=1804541&lang=en. The family is enumerated as Joseph 60 (male), Luce 58 (female), Luce 22 (female), Elodie 19 (female), Adélard 16 (male), and Soffie 14 (female). Joseph and the elder Luce are marked married. The index renders both Luces as Luse; retain this distinction from the original handwriting. Household, ages and Bagotville locality corroborate the family already named in Adélard’s parish records. No relationship-to-head column or maiden surname is supplied. The index-inferred 1865 birth year does not replace the original baptism’s 26 October 1864 birth. Download is disabled by contract restrictions in this census viewer; no local scan or saved-image checklist checkmark is claimed.",
+    "accessed": "2026-12-03"
+  },
+  "verified_parent_relationships": [
+    "R041",
+    "R042",
+    "R529",
+    "R530"
+  ],
+  "new_people": [
+    "P514",
+    "P515"
+  ],
+  "birth_date_resolution": "P09:26October1864, born ce matin in original B58",
+  "limits": [
+    "Luce1825baptism remains a candidate; age74 burial and58 census conflict.",
+    "No new exact vital dates for the four parents named in1845.",
+    "Earlier generations retain their existing evidence status.",
+    "No download workaround used for the1881contract restriction."
+  ]
+}

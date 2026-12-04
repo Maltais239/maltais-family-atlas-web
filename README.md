@@ -4,10 +4,10 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 3 December 2026
 
-- 513 people, 528 parent relationships and 283 cited sources.
+- 515 people, 530 parent relationships and 286 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 88 document images, including 49 original-record images (some are details or reproductions, not independent records).
+- 91 document images, including 52 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -18,7 +18,7 @@ The Beaumont book is a family-provided history published in 1985; its photograph
 
 The app is static HTML, CSS and JavaScript with no external runtime services. Fonts and images are bundled locally. Google Maps and original-source links open externally. Personal notes are saved in the visitor’s browser and can be exported.
 
-The full editable project includes `build.py`, `research.json`, research audits and the `dist` web directory. Run `python build.py` to refresh the data script and standalone offline HTML after editing the research.
+The deployed project lives at the repository root. `research.json` and `data.js` must stay synchronized. `build.py` belongs to the earlier `dist` layout; adapt it before using it here. The app’s Save HTML control includes the current offline manifest.
 
 Research audits for this pass are in `research-log/2026-12-02-family-lines/`. The standalone HTML and full editable backup are supplied in the matching GitHub release.
 
@@ -50,10 +50,18 @@ The file-level audit distinguishes a person’s own birth/baptism, own marriage 
 
 The older Gobeil research now records the Geneviève/MargueriteBouchard conflict in the1855marriage abstracts and1959correction. A31January1855donation indexed under AlexandreGobeil, EugèneGobeil andGenevièveBOUCAHRD is a new finding-aid target, not a reviewed original. ForJosephMaltais/Luce, a2017article quoting a1938letter adds Grande-Baie as an alternate1845marriage search locality beside Baie-Saint-Paul; originalletter locatorP002-D10-P3 is retained. None of these leads adds proved parentage or a new original image. Detailed audits, precise targets and access outcomes are in `research-log/2026-12-03-checklist/`.
 
-Run `node scripts/check-source-checklist.cjs` from the source checkout to verify role mappings and references, then `python build.py` for the web data and standalone HTML.
+The deployed checkout does not include the earlier checklist script. Verify person/source IDs, evidence roles, local assets and data synchronization when changing the research.
 
 ## Resumed verification — 3 December 2026
 
 Re-read both saved leaves of the 1895 Adélard Maltais–Alice Gobeil marriage and the household details of the seven recently added censuses. The 1895 act directly names Luce Larouche as Adélard’s mother, but does not name her parents or write Gauthier. Her unconnected earlier ancestry remains a documented research gap.
 
 New source S283 is an official 1881 index candidate for Adélard, age 16, Bagotville Village: district 76, subdistrict N, p.4, family 18, reel C-13208, image e008152759, item 21813753. This locates the original precisely; the household image has not been reviewed or added to the census-image checklist. No birth dates, people or parent relationships were changed. The review and next targets are in `research-log/2026-12-03-resumed-review/`.
+
+## Verified parish originals — 3 December 2026
+
+Three full parish scans are now preserved: Alfred Adélard’s 1864 baptism B58, Joseph and Marie Luce’s 1845 marriage M20, and Luce’s 1897 burial S14. The baptism establishes birth on 26 October 1864 and mother Luce Gauthier dite Larouche. The marriage verifies Joseph’s parents François Maltais/Marguerite Harvey and Luce’s parents Jean Gauthier dit Larouche/Adélaïde Otis, filling the previously open branch. Their own earlier dates and parentages remain qualified. The burial states age 74 and gives no separate death date.
+
+Adélard’s 1881 household was visually read through FamilySearch; download is contract-disabled, so no local census scan or saved-image checklist box is claimed. Exact readings, source provenance, conflicts and next targets are in `research-log/2026-12-03-parish-originals/review.md`. These new originals supersede the corresponding pending statuses in the earlier review logs.
+
+Across the current 515 profiles, 44 have an audited original-record appearance. The new scans give Adélard his own baptism, Joseph and Luce their own marriage, and Luce her own burial. The four parents named in the marriage receive named-parent coverage.
