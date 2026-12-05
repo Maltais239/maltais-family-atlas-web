@@ -1,6 +1,6 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-04-round2-completion",
+  "version": "2026-12-04-gauthier-family",
   "as_of": "2026-12-04",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
@@ -7978,24 +7978,198 @@
       "id": "P514",
       "name": "Jean Gauthier dit Larouche",
       "branch": "Maltais",
-      "birth_display": "",
+      "birth_display": "7 March 1794, community; original not reviewed",
       "death_display": "",
       "aliases": "Jean Gauthier; Jean Larouche in compiled abstracts",
-      "notes": "Named as the father of Marie Luce Gauthier alias Larouche in her original 22 October 1845 marriage to Joseph Maltais, Baie-Saint-Paul M20 (S285). Described as cultivateur of Baie-Saint-Paul. His own parents and exact vital dates have not been established from an original.",
+      "notes": "Named as Luce’s father in her 1845 marriage S285. His own original marriage, 17 January 1815 at Baie-Saint-Paul (S302), names Gaspard Gauthier Larouche and Marie-Jeanne Bettez as his parents, and Adélaïde Otis Langlais as his bride. Both spouses are minors; no exact ages or birth dates are supplied. The displayed birth is a compiled retrieval lead only. His death date remains unknown.",
       "source_ids": [
-        "S285"
+        "S285",
+        "S302",
+        "S305"
+      ],
+      "external_ids": [
+        "NosOrigines:253051"
       ]
     },
     {
       "id": "P515",
       "name": "Adélaïde Otis",
       "branch": "Maltais",
+      "birth_display": "17 September 1795, community; original not reviewed",
+      "death_display": "2 June 1885, community; original not reviewed",
+      "aliases": "Adélaïde Otis Langlais (1815)",
+      "notes": "Named as Luce’s mother in her 1845 marriage S285. Her original 17 January 1815 marriage S302 names deceased Jean Otis Langlais and Thérèse Grenon as her parents. The couple is of Baie-Saint-Paul and both spouses are minors. Displayed vital dates remain compiled leads, not dates established by this marriage.",
+      "source_ids": [
+        "S285",
+        "S302",
+        "S306"
+      ],
+      "external_ids": [
+        "NosOrigines:253050"
+      ]
+    },
+    {
+      "id": "P516",
+      "name": "Gaspard Gauthier dit Larouche",
+      "branch": "Maltais",
+      "birth_display": "Baptized 29 January 1755, community; original not reviewed",
+      "death_display": "14 May 1818, community; original not reviewed",
+      "aliases": "Gaspard Gauthier Larouche; Gaspard Gauthier",
+      "notes": "Jean’s father in S302; husband of Jeanne Bettez in S303. The 1793 act identifies him as widower of Thérèse Tremblay, whose identity must stay separate from Jean’s mother. His own parents are not named in that act. A reported 1779 first-marriage entry instead writes Antoine Gauthier; no parent links are added from that unresolved match. Retrieve the 1755 baptism next.",
+      "source_ids": [
+        "S302",
+        "S303",
+        "S307"
+      ],
+      "external_ids": [
+        "NosOrigines:236385"
+      ]
+    },
+    {
+      "id": "P517",
+      "name": "Marie-Jeanne Bettez",
+      "branch": "Maltais",
+      "birth_display": "1774, community; original not reviewed",
+      "death_display": "8 November 1852, community; original not reviewed",
+      "aliases": "Jeanne Bettez (1793); Marie-Jeanne Bettez (1815)",
+      "notes": "Named Marie-Jeanne in son Jean’s marriage S302. Her own 29 January 1793 marriage S303 writes Jeanne and names Jacob Bettez and Marie-Geneviève Laparre. The matching Gaspard Gauthier dit Larouche spouse supports the name comparison. Birth and death remain compiled leads.",
+      "source_ids": [
+        "S302",
+        "S303",
+        "S308"
+      ],
+      "external_ids": [
+        "NosOrigines:236386"
+      ]
+    },
+    {
+      "id": "P518",
+      "name": "Jean Otis dit Langlais",
+      "branch": "Maltais",
+      "birth_display": "18 September 1757, community; original not reviewed",
+      "death_display": "26 January 1813, community; original not reviewed",
+      "aliases": "Jean Otis (1777); Jean Otis Langlais (1815)",
+      "notes": "Adélaïde’s deceased father in S302. His own marriage to Thérèse Grenon, 14 January 1777 (S304), names Jean Otis and Marie-Anne Tremblay as parents. Exact birth/death dates remain compiled; only his death before 17 January 1815 is established by S302.",
+      "source_ids": [
+        "S302",
+        "S304",
+        "S309"
+      ],
+      "external_ids": [
+        "NosOrigines:34945"
+      ]
+    },
+    {
+      "id": "P519",
+      "name": "Thérèse Grenon",
+      "branch": "Maltais",
+      "birth_display": "19 December 1760, community; original not reviewed",
+      "death_display": "2 April 1842, community; original not reviewed",
+      "aliases": "Thérèse-Cécile Grenon in compiled genealogy",
+      "notes": "Adélaïde’s mother in S302. Original 14 January 1777 marriage to Jean Otis (S304) names Jean-Baptiste Grenon and Dorothée Fortin as parents. Both originals write Thérèse; Cécile and exact vital dates remain compiled forms/leads.",
+      "source_ids": [
+        "S302",
+        "S304",
+        "S310"
+      ],
+      "external_ids": [
+        "NosOrigines:34946"
+      ]
+    },
+    {
+      "id": "P520",
+      "name": "Jacob Bettez",
+      "branch": "Maltais",
       "birth_display": "",
       "death_display": "",
       "aliases": "",
-      "notes": "Named as the mother of Marie Luce Gauthier alias Larouche in her original 22 October 1845 marriage to Joseph Maltais, Baie-Saint-Paul M20 (S285). Her own parents and exact vital dates have not been established from an original.",
+      "notes": "Named honorable Jacob Bettez, father of Jeanne, in her 1793 marriage S303. His own vital dates, origin and parents are not established here.",
       "source_ids": [
-        "S285"
+        "S303",
+        "S308"
+      ],
+      "external_ids": [
+        "NosOrigines:120561"
+      ]
+    },
+    {
+      "id": "P521",
+      "name": "Marie-Geneviève Laparre",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Geneviève Lapare in compiled genealogy",
+      "notes": "Named Dame Marie-Geneviève Laparre, mother of Jeanne, in her 1793 marriage S303. Her own vital dates and parents remain to verify.",
+      "source_ids": [
+        "S303",
+        "S308"
+      ],
+      "external_ids": [
+        "NosOrigines:120560"
+      ]
+    },
+    {
+      "id": "P522",
+      "name": "Jean Otis",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Jean-Baptiste Otis in compiled genealogy",
+      "notes": "Named Jean Otis, father of the groom Jean Otis, in the original 1777 marriage S304. The compiled Jean-Baptiste form is a search lead retained separately from the original wording; exact vital dates and earlier parents are not established here.",
+      "source_ids": [
+        "S304",
+        "S309"
+      ],
+      "external_ids": [
+        "NosOrigines:34949"
+      ]
+    },
+    {
+      "id": "P523",
+      "name": "Marie-Anne Tremblay",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Named mother of Jean Otis in his original 1777 marriage S304. Do not confuse her with the father’s reported later wife Marie-Anne Bolduc. Her own vital dates and earlier parents are not established here.",
+      "source_ids": [
+        "S304",
+        "S309"
+      ],
+      "external_ids": [
+        "NosOrigines:34950"
+      ]
+    },
+    {
+      "id": "P524",
+      "name": "Jean-Baptiste Grenon",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Named father of Thérèse Grenon in her original 1777 marriage S304. His own vital dates and earlier parents remain to verify. Any possible overlap with the already-researched Grenon branches needs an explicit identity comparison before adding more links.",
+      "source_ids": [
+        "S304",
+        "S309"
+      ],
+      "external_ids": [
+        "NosOrigines:942381"
+      ]
+    },
+    {
+      "id": "P525",
+      "name": "Dorothée Fortin",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Marie-Dorothée Fortin in compiled genealogy",
+      "notes": "Named Dorothée Fortin, mother of Thérèse Grenon, in her original 1777 marriage S304. Her own vital dates and earlier parents remain to verify.",
+      "source_ids": [
+        "S304",
+        "S309"
+      ],
+      "external_ids": [
+        "NosOrigines:942382"
       ]
     }
   ],
@@ -14466,7 +14640,7 @@
       ],
       "evidence_status": "Original record reviewed",
       "locator": "M20, Baie-Saint-Paul, 22 October 1845; identity bridge Bagotville B58 (1864) and M3 (1895)",
-      "caveat": "1845 act explicitly names both parents. The parents’ own earlier ancestry is not established."
+      "caveat": "1845 act explicitly names both parents. Their own 1815 marriage and named parentage are now independently supported by S302; exact vital dates remain qualified."
     },
     {
       "id": "R530",
@@ -14480,7 +14654,127 @@
       ],
       "evidence_status": "Original record reviewed",
       "locator": "M20, Baie-Saint-Paul, 22 October 1845; identity bridge Bagotville B58 (1864) and M3 (1895)",
-      "caveat": "1845 act explicitly names both parents. The parents’ own earlier ancestry is not established."
+      "caveat": "1845 act explicitly names both parents. Their own 1815 marriage and named parentage are now independently supported by S302; exact vital dates remain qualified."
+    },
+    {
+      "id": "R531",
+      "child_id": "P514",
+      "parent_id": "P516",
+      "relationship": "father",
+      "source_ids": [
+        "S302"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 17 January 1815; left page bottom continuing at right page top, handwritten pp.139–140; Baptêmes, mariages, sépultures 1802–1830, FamilySearch collection 1321742, image 312 of 716.",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R532",
+      "child_id": "P514",
+      "parent_id": "P517",
+      "relationship": "mother",
+      "source_ids": [
+        "S302"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 17 January 1815; left page bottom continuing at right page top, handwritten pp.139–140; Baptêmes, mariages, sépultures 1802–1830, FamilySearch collection 1321742, image 312 of 716.",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R533",
+      "child_id": "P515",
+      "parent_id": "P518",
+      "relationship": "father",
+      "source_ids": [
+        "S302"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 17 January 1815; left page bottom continuing at right page top, handwritten pp.139–140; Baptêmes, mariages, sépultures 1802–1830, FamilySearch collection 1321742, image 312 of 716.",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R534",
+      "child_id": "P515",
+      "parent_id": "P519",
+      "relationship": "mother",
+      "source_ids": [
+        "S302"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 17 January 1815; left page bottom continuing at right page top, handwritten pp.139–140; Baptêmes, mariages, sépultures 1802–1830, FamilySearch collection 1321742, image 312 of 716.",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R535",
+      "child_id": "P517",
+      "parent_id": "P520",
+      "relationship": "father",
+      "source_ids": [
+        "S303"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 29 January 1793, handwritten pp.353–354; 1763–1802 volume, FamilySearch collection 1321742, images 380–381 of 624. Continuation: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-S962-K?wc=HCNP-SP8%3A13625901%2C13625902%2C14348801%26cc%3D1321742&cc=1321742&lang=en&i=380&groupId=1321742",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R536",
+      "child_id": "P517",
+      "parent_id": "P521",
+      "relationship": "mother",
+      "source_ids": [
+        "S303"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 29 January 1793, handwritten pp.353–354; 1763–1802 volume, FamilySearch collection 1321742, images 380–381 of 624. Continuation: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-S962-K?wc=HCNP-SP8%3A13625901%2C13625902%2C14348801%26cc%3D1321742&cc=1321742&lang=en&i=380&groupId=1321742",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R537",
+      "child_id": "P518",
+      "parent_id": "P522",
+      "relationship": "father",
+      "source_ids": [
+        "S304"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 14 January 1777, lower right page, margin M de Jn Otis et de Thérèse Grenon; 1763–1802 volume, FamilySearch collection 1321742, image 107 of 624. No act number assigned here.",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R538",
+      "child_id": "P518",
+      "parent_id": "P523",
+      "relationship": "mother",
+      "source_ids": [
+        "S304"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 14 January 1777, lower right page, margin M de Jn Otis et de Thérèse Grenon; 1763–1802 volume, FamilySearch collection 1321742, image 107 of 624. No act number assigned here.",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R539",
+      "child_id": "P519",
+      "parent_id": "P524",
+      "relationship": "father",
+      "source_ids": [
+        "S304"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 14 January 1777, lower right page, margin M de Jn Otis et de Thérèse Grenon; 1763–1802 volume, FamilySearch collection 1321742, image 107 of 624. No act number assigned here.",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R540",
+      "child_id": "P519",
+      "parent_id": "P525",
+      "relationship": "mother",
+      "source_ids": [
+        "S304"
+      ],
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 14 January 1777, lower right page, margin M de Jn Otis et de Thérèse Grenon; 1763–1802 volume, FamilySearch collection 1321742, image 107 of 624. No act number assigned here.",
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
     }
   ],
   "claims": [
@@ -15535,6 +15829,61 @@
       "status": "Original record reviewed; mother profile identity provisional",
       "locator": "Saint-Édouard-de-Gentilly, 2 February 1800, handwritten p.65, upper right. FamilySearch collection 1321742, Index 1845–1876 / Baptêmes, mariages, sépultures 1784–1800 volume, image 267 of 297. No act number assigned here.",
       "notes": "Recorded parents François Rivard dit Lavigne and Isabelle Roiroux dite Laliberté. S300 is a finding aid to the same event, not independent proof. P114 identification remains qualified."
+    },
+    {
+      "id": "C071",
+      "person_ids": [
+        "P514",
+        "P515",
+        "P516",
+        "P517",
+        "P518",
+        "P519"
+      ],
+      "field": "marriage and named parents",
+      "value": "Jean Gauthier dit Larouche and Adélaïde Otis — original marriage, 1815",
+      "source_ids": [
+        "S302"
+      ],
+      "status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 17 January 1815; left page bottom continuing at right page top, handwritten pp.139–140; Baptêmes, mariages, sépultures 1802–1830, FamilySearch collection 1321742, image 312 of 716.",
+      "notes": "Own marriage 17 January 1815. All four parents explicitly named; bride’s father stated deceased. Exact ages and birth dates are not supplied."
+    },
+    {
+      "id": "C072",
+      "person_ids": [
+        "P516",
+        "P517",
+        "P520",
+        "P521"
+      ],
+      "field": "marriage and named parents",
+      "value": "Gaspard Gauthier dit Larouche and Jeanne Bettez — original marriage, 1793",
+      "source_ids": [
+        "S303"
+      ],
+      "status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 29 January 1793, handwritten pp.353–354; 1763–1802 volume, FamilySearch collection 1321742, images 380–381 of 624. Continuation: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-S962-K?wc=HCNP-SP8%3A13625901%2C13625902%2C14348801%26cc%3D1321742&cc=1321742&lang=en&i=380&groupId=1321742",
+      "notes": "Own marriage 29 January 1793, two spreads of one event. Bride’s parents named; groom’s parents absent. Thérèse Tremblay is a deceased former spouse, not Jean’s mother."
+    },
+    {
+      "id": "C073",
+      "person_ids": [
+        "P518",
+        "P519",
+        "P522",
+        "P523",
+        "P524",
+        "P525"
+      ],
+      "field": "marriage and named parents",
+      "value": "Jean Otis and Thérèse Grenon — original marriage, 1777",
+      "source_ids": [
+        "S304"
+      ],
+      "status": "Original record reviewed",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 14 January 1777, lower right page, margin M de Jn Otis et de Thérèse Grenon; 1763–1802 volume, FamilySearch collection 1321742, image 107 of 624. No act number assigned here.",
+      "notes": "Own marriage 14 January 1777. Four parents named; older Jean Otis is not silently transcribed Jean-Baptiste. No parents’ own-vital-event checkmarks."
     }
   ],
   "sources": [
@@ -18557,6 +18906,90 @@
       "local_files": "",
       "evaluation": "The searchable text of the published archival abstract was independently read on 4 December 2026. It dates the court-officer commission to 23 December 1749 and names Cheval and Courtin. The government heritage biography S243 gives the same date. These are finding aids and historical summaries, not two original appointments. DCB S244 gives the conflicting 23 September date; preserve that discrepancy until the original commission is read. The PDF page-image request failed, so no scan or full original transcription is claimed. No ancestor links or original-record checklist events are upgraded.",
       "accessed": "2026-12-04"
+    },
+    {
+      "id": "S302",
+      "title": "Jean Gauthier dit Larouche and Adélaïde Otis — original marriage, 1815",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-3CZL?wc=HCQ6-2NL%3A13625901%2C13625902%2C15019301%26cc%3D1321742&cc=1321742&lang=en&i=311&groupId=1321742",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 17 January 1815; left page bottom continuing at right page top, handwritten pp.139–140; Baptêmes, mariages, sépultures 1802–1830, FamilySearch collection 1321742, image 312 of 716.",
+      "local_files": "assets/Jean-Gauthier-Adelaide-Otis-Marriage-1815.jpg",
+      "evaluation": "Jean Gauthier Larouche, minor son of Gaspard Gauthier Larouche and Marie-Jeanne Bettez; Adélaïde Otis Langlais, minor daughter of deceased Jean Otis Langlais and Thérèse Grenon. Parents are of this parish. The matching Jean/Adélaïde couple and Gauthier/Larouche forms bridge the parents in Luce’s 1845 marriage S285. This verifies four parent links, without proving exact birth dates or all earlier ancestry. Witness relatives are not automatically mapped. Complete spread downloaded unchanged through the enabled FamilySearch Download control; BAnQ via FamilySearch.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S303",
+      "title": "Gaspard Gauthier dit Larouche and Jeanne Bettez — original marriage, 1793",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-S96N-F?wc=HCNP-SP8%3A13625901%2C13625902%2C14348801%26cc%3D1321742&cc=1321742&lang=en&i=379&groupId=1321742",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 29 January 1793, handwritten pp.353–354; 1763–1802 volume, FamilySearch collection 1321742, images 380–381 of 624. Continuation: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-S962-K?wc=HCNP-SP8%3A13625901%2C13625902%2C14348801%26cc%3D1321742&cc=1321742&lang=en&i=380&groupId=1321742",
+      "local_files": "assets/Gaspard-Gauthier-Jeanne-Bettez-Marriage-1793.jpg; assets/Gaspard-Gauthier-Jeanne-Bettez-Marriage-1793-Continuation.jpg",
+      "evaluation": "Gaspard Gauthier dit Larouche, widower of Thérèse Tremblay, marries demoiselle Jeanne Bettez, daughter of honorable Jacob Bettez and Dame Marie-Geneviève Laparre, of this parish. The same Gaspard/Bettez couple is named as Jean’s parents in S302, where she is Marie-Jeanne. Both parents of Jeanne are explicitly named. Gaspard’s own parents are not given and are not added. Augustin and Jean Gauthier are identified as his brothers; witness identities are not automatically merged. Two complete spreads preserve one marriage, not two events. Unchanged enabled-viewer downloads; BAnQ via FamilySearch.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S304",
+      "title": "Jean Otis and Thérèse Grenon — original marriage, 1777",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-S9XH-K?wc=HCNP-SP8%3A13625901%2C13625902%2C14348801%26cc%3D1321742&cc=1321742&lang=en&i=106&groupId=1321742",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 14 January 1777, lower right page, margin M de Jn Otis et de Thérèse Grenon; 1763–1802 volume, FamilySearch collection 1321742, image 107 of 624. No act number assigned here.",
+      "local_files": "assets/Jean-Otis-Therese-Grenon-Marriage-1777.jpg",
+      "evaluation": "Jean Otis, son of Jean Otis and Marie-Anne Tremblay, marries Thérèse Grenon, daughter of Jean-Baptiste Grenon and Dorothée Fortin. The four named parents are explicitly read in the original; the father is written Jean, not Jean-Baptiste. The Jean Otis/Thérèse Grenon couple matches the parents in S302; Langlais is a later recorded surname form, not inserted into this 1777 transcription. A consanguinity dispensation in the fourth degree is mentioned; no relationship reconstruction is inferred. Complete original downloaded unchanged through enabled viewer control; BAnQ via FamilySearch.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S305",
+      "title": "NosOrigines — Jean Gauthier (compiled leads)",
+      "type": "Community genealogy; original vital dates not reviewed",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gauthier_Jean&pid=253051",
+      "locator": "NosOrigines profile 253051",
+      "evaluation": "Birth lead 7 March 1794, Baie-Saint-Paul. The 1815 marriage is independently verified as S302; birth not reviewed. Children in this compiled profile are not imported.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S306",
+      "title": "NosOrigines — Adélaïde Otis (compiled leads)",
+      "type": "Community genealogy; original vital dates not reviewed",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Otis_Adelaide&pid=253050",
+      "locator": "NosOrigines profile 253050",
+      "evaluation": "Birth lead 17 September 1795 and death lead 2 June 1885, Baie-Saint-Paul. Parentage and marriage independently supported by S302; exact vital dates remain compiled.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S307",
+      "title": "NosOrigines — Gaspard Gauthier (compiled leads)",
+      "type": "Community genealogy; original vital dates not reviewed",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gauthier_Gaspard&pid=236385",
+      "locator": "NosOrigines profile 236385",
+      "evaluation": "Baptism lead 29 January 1755, not a proven birth date; death lead 14 May 1818. Reported parents Antoine Gauthier/Geneviève Simard remain unconnected pending a clear original. S303 independently establishes his 1793 marriage and widower status.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S308",
+      "title": "NosOrigines — Jeanne Bettez (compiled leads)",
+      "type": "Community genealogy; original vital dates not reviewed",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bettez_Jeanne&pid=236386",
+      "locator": "NosOrigines profile 236386",
+      "evaluation": "Birth lead 1774 and death lead 8 November 1852. S303 independently names Jacob Bettez and Marie-Geneviève Laparre as parents; S302 supplies the Marie-Jeanne form.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S309",
+      "title": "NosOrigines — Jean Otis (compiled leads)",
+      "type": "Community genealogy; original vital dates not reviewed",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Otis_Jean&pid=34945",
+      "locator": "NosOrigines profile 34945",
+      "evaluation": "Birth lead 18 September 1757, death lead 26 January 1813 and burial lead 28 January. Father compiled Jean-Baptiste Otis; S304 writes Jean Otis and independently names Marie-Anne Tremblay. S302 uses Otis Langlais.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S310",
+      "title": "NosOrigines — Thérèse-Cécile Grenon (compiled leads)",
+      "type": "Community genealogy; original vital dates not reviewed",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Grenon_Therese-Cecile&pid=34946",
+      "locator": "NosOrigines profile 34946",
+      "evaluation": "Birth lead 19 December 1760; death lead 2 April 1842 and burial lead 4 April. Originals S302/S304 write Thérèse Grenon. Exact vital dates and the additional Cécile form remain compiled.",
+      "accessed": "2026-12-04"
     }
   ],
   "research_queue": [
@@ -19080,7 +19513,7 @@
       ],
       "record": "Check the next earlier original baptisms and parent marriage",
       "target": "Joseph baptism candidate: Baie-Saint-Paul, 8 February 1821; Luce baptism candidate: Baie-Saint-Paul, 22 October 1825. Locate Jean Gauthier dit Larouche–Adélaïde Otis marriage and compare the named daughter with Luce’s 1845 marriage.",
-      "current_status": "1845 parentage verified, but these earlier originals have not been reviewed. Luce’s census/burial ages disagree with the 1825 candidate.",
+      "current_status": "Jean/Adélaïde’s original 1815 marriage is now S302 and adds their four named parents. Their parents’ 1793 and 1777 marriages are S303/S304. Joseph’s 1821 and Luce’s 1825 baptism targets remain open; Luce’s date/age conflict is unresolved.",
       "purpose": "Extend only after checking original parents and resolving same-name/date conflicts."
     },
     {
@@ -19303,6 +19736,22 @@
       "target": "Saint-Augustin (Deux-Montagnes/Mirabel): Michel St-Jaques/Celina St-Jaques; Sainte-Thérèse (Terrebonne): Michel St-Jacques/Celina St-Jacques. Public surname-index lead supplied by R2-02.",
       "current_status": "No full household, age, district/subdistrict or page supplied or reviewed. Treat as two separate candidates. The Michel/Orise Gratton and Michel/Délima Dufour couples are not assumed matches. Do not seek Joseph born 1883 as an 1881 child.",
       "purpose": "Compare originals and identify the family before using a census locality as Joseph’s baptism parish."
+    },
+    {
+      "id": "Q-GAUTHIER-EARLIER",
+      "priority": "High",
+      "person_ids": [
+        "P514",
+        "P515",
+        "P516",
+        "P517",
+        "P518",
+        "P519"
+      ],
+      "record": "Gauthier/Otis connecting baptisms and Gaspard’s earlier identity",
+      "target": "Baie-Saint-Paul: Jean reported 7 March 1794; Adélaïde reported 17 September 1795; Gaspard baptism reported 29 January 1755. Compare S307’s first-marriage lead 9 November 1779 with the entry on image 144 of the 1763–1802 register.",
+      "current_status": "S302–S304 reviewed originals supply ten parent links. The 9 November 1779 entry writes Antoine Gauthier, son of Antoine/Geneviève Simard, with Thérèse Tremblay; unresolved mismatch to the compiled Gaspard attribution. No Gaspard-to-parent links or 1779 marriage checkmark adopted. S303 explicitly calls Gaspard widower of Thérèse Tremblay but gives no parents. Exact baptism/birth/death dates displayed from S305–S310 remain compiled leads.",
+      "purpose": "Resolve the groom-name discrepancy and retrieve connecting baptisms before extending Gaspard’s ancestry."
     }
   ],
   "patrilineal_lines": [

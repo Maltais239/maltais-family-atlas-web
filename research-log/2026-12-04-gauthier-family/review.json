@@ -1,0 +1,47 @@
+{
+  "version": "2026-12-04-gauthier-family",
+  "added_people": [
+    "P516",
+    "P517",
+    "P518",
+    "P519",
+    "P520",
+    "P521",
+    "P522",
+    "P523",
+    "P524",
+    "P525"
+  ],
+  "added_relationships": [
+    "R531",
+    "R532",
+    "R533",
+    "R534",
+    "R535",
+    "R536",
+    "R537",
+    "R538",
+    "R539",
+    "R540"
+  ],
+  "original_sources": [
+    "S302",
+    "S303",
+    "S304"
+  ],
+  "compiled_sources": [
+    "S305",
+    "S306",
+    "S307",
+    "S308",
+    "S309",
+    "S310"
+  ],
+  "events": [
+    "marriage-1815-jean-adelaide",
+    "marriage-1793-gaspard-jeanne",
+    "marriage-1777-jean-therese"
+  ],
+  "excluded_1779_url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-S9DL-J?wc=HCNP-SP8%3A13625901%2C13625902%2C14348801%26cc%3D1321742&cc=1321742&lang=en&i=143&groupId=1321742",
+  "excluded_reason": "Groom written Antoine, not Gaspard. Unresolved discrepancy; no parentage upgrade or own-marriage audit."
+}

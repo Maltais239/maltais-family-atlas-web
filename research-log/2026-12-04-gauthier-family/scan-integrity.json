@@ -1,0 +1,22 @@
+[
+  {
+    "file": "assets/Jean-Gauthier-Adelaide-Otis-Marriage-1815.jpg",
+    "sha256": "edfc51fc482a5c764baf92b82bcb373a127468f3a67a105058e9d5d4a66e39c9",
+    "bytes": 1144975
+  },
+  {
+    "file": "assets/Gaspard-Gauthier-Jeanne-Bettez-Marriage-1793.jpg",
+    "sha256": "a73d88881e1c0c4a6e5851092125ff86445ca42dfaf6b8399950e43d36ef6a24",
+    "bytes": 1109140
+  },
+  {
+    "file": "assets/Gaspard-Gauthier-Jeanne-Bettez-Marriage-1793-Continuation.jpg",
+    "sha256": "c62398eab5e554d889dc71e6a2ea871bb0a443a6c337bb138dfa7d5b2138621d",
+    "bytes": 1092521
+  },
+  {
+    "file": "assets/Jean-Otis-Therese-Grenon-Marriage-1777.jpg",
+    "sha256": "54b57873bf8ecdb4b1cb5a932f91da0707d629c6ec9c2f0e54fa675b9737253c",
+    "bytes": 1897033
+  }
+]

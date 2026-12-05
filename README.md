@@ -4,10 +4,10 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 4 December 2026
 
-- 515 people, 530 parent relationships and 301 cited sources.
+- 525 people, 540 parent relationships and 310 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 102 document images, including 63 original-record images (some are details or reproductions, not independent records).
+- 106 document images, including 67 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -91,3 +91,9 @@ Added David Alphonse Royer’s 1871 baptism, the Jean/Zoé Royer 1871 household 
 ## Completed handoff integration — 4 December 2026
 
 Published the pending Royer/Rivard birth update after independently re-reading the saved originals. Reconciled R2-07–R2-12 into the research queue and preserved the full returned report. Added S301, a published archival abstract supporting Cheval’s December 1749 commission, with the September conflict retained. Updated Alphonse’s visible story and evidence note to reflect his verified baptism. No new people, parent links or primary-coverage checkmarks arise from the second handoff. See `research-log/2026-12-04-round2-completion/review.md`.
+
+## Gauthier and Otis family — 4 December 2026
+
+Added ten ancestors and ten parent links from three original Baie-Saint-Paul marriages: Jean Gauthier/Adélaïde Otis (1815), Gaspard Gauthier/Jeanne Bettez (1793, two scans), and Jean Otis/Thérèse Grenon (1777). Both parents above Jean and Adélaïde are filled, along with six ancestors in the next generation. The documents and person checklist distinguish spouses from named parents. Compiled vital dates are explicitly qualified; none earns an original birth/death checkmark.
+
+Gaspard’s parents remain open: the compiled 1779 first-marriage attribution conflicts with the groom Antoine written in the retrieved entry. His 1755 baptism is the next target. The original 1793 act confirms a former wife Thérèse Tremblay, kept separate from Jean’s mother Jeanne Bettez. See `research-log/2026-12-04-gauthier-family/review.md`.
