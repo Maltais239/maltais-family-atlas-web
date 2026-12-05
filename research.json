@@ -1,6 +1,6 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-05-jean-baptism",
+  "version": "2026-12-05-round3-review",
   "as_of": "2026-12-05",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
@@ -291,12 +291,14 @@
       "birth_display": "11 January 1852, working",
       "death_display": "",
       "aliases": "Michel St-Jacques; Michel St. Jacques; Michel St. Jacques dit Cheval; Michel St-Jacques dit Cheval; Michel Cheval dit St. Jacques",
-      "notes": "Community tree and uncle’s chart agree on parents of Joseph.",
+      "notes": "Community tree and uncle’s chart agree on parents of Joseph. Round3 supplies a Saint-Augustin collateral baptism locator for Edmond (S315), reportedly18 July 1875, Drouin1875p10/18, and Louise-Cordelia29 October 1878, Drouinp16/21 (S313). These are unreviewed identity controls; no Joseph-parentage proof or1873marriage confirmation follows.",
       "source_ids": [
         "S02",
         "S13",
         "S15",
-        "S125"
+        "S125",
+        "S313",
+        "S315"
       ],
       "display_name": "Michel St. Jacques dit Cheval",
       "name_variants": [
@@ -320,11 +322,13 @@
       "birth_display": "1 February 1850, working",
       "death_display": "",
       "aliases": "Célina Labrosse dit Raymond",
-      "notes": "Community and chart lead.",
+      "notes": "Community and chart lead. Round3 collateral Edmond and Louise-Cordelia register citations are retrieval leads for the Michel/Célina family, not reviewed originals or proof that Joseph belongs to it.",
       "source_ids": [
         "S02",
         "S13",
-        "S15"
+        "S15",
+        "S313",
+        "S315"
       ]
     },
     {
@@ -1141,11 +1145,13 @@
       "birth_display": "10 May 1756, community",
       "death_display": "11 November 1837, community",
       "aliases": "Jean-Marie Malteste",
-      "notes": "Candidate father of François.",
+      "notes": "Candidate father of François. Round3 independently checked compilation S314 gives the7 July 1783Isle-aux-Coudres marriage, a circa 1754estimate and death9 November/burial11 November 1837; the reported11 May 1756Les Éboulements baptism is another lead. Existing exact dates remain unverified.",
       "source_ids": [
         "S26",
         "S27",
-        "S47"
+        "S47",
+        "S313",
+        "S314"
       ]
     },
     {
@@ -1155,11 +1161,13 @@
       "birth_display": "7 June / 20 February 1766, secondary-source conflict",
       "death_display": "27 May 1841, community",
       "aliases": "Marie-Charlotte Allaire",
-      "notes": "Candidate mother of François. NosOrigines gives 7 June 1766; FamilySearch LDC7-VST gives 20 February 1766. Parents agree in both secondary sources. An original is needed.",
+      "notes": "Candidate mother of François. NosOrigines gives 7 June 1766; FamilySearch LDC7-VST gives 20 February 1766. Parents agree in both secondary sources. An original is needed. S314 introduces another conflict: contributor note identifies Marie-Charles Allaire as Marie-Charlotte Dallaire and reports20 May 1756, Isle-aux-Coudres folio 46. Compare with existing1766reports in the original 1783 marriage and baptism; no silent date/name replacement.",
       "source_ids": [
         "S26",
         "S47",
-        "S120"
+        "S120",
+        "S313",
+        "S314"
       ]
     },
     {
@@ -16378,7 +16386,7 @@
       "url": "https://www.shlsj.org/genaise/fiches-completes?lastName=maltais&page=49",
       "locator": "Reference 21130. François, son of Jean Marie Maltais and Marie Charlotte Dallaire, married Marguerite Harvey at La Malbaie on 8 February 1814.",
       "local_files": "",
-      "evaluation": "Older Maltais trail. Original marriage image and Joseph’s 1845 marriage still required.",
+      "evaluation": "Older Maltais trail. Original marriage image and Joseph’s 1845 marriage still required. Round3 adds Malteste as an indexed groom spelling and a reported22 February 1830LaMalbaie remarriage to Domitilde Potvin as a fallback; originals unread. The1845Joseph/Luce original is already saved asS285, superseding the older pending wording.",
       "accessed": "2026-12-01"
     },
     {
@@ -17028,7 +17036,7 @@
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivard_Francois&partID=727020&pid=727021",
       "locator": "First father/mother pair at the top of the selected NosOrigines couple profile.",
       "local_files": "",
-      "evaluation": "Parent names and reported dates are community-tree leads. Original parish images have not been reviewed for these new links. François also married Marie-Élisabeth Genest in 1779. Use Roireau spouse 727020. Élisabeth’s 23 July date is explicitly baptism rather than proven birth. Earlier Uldoric / Lavigne connecting chain remains provisional. Earlier connecting links remain provisional where supported only by community genealogy.",
+      "evaluation": "Parent names and reported dates are community-tree leads. Original parish images have not been reviewed for these new links. François also married Marie-Élisabeth Genest in 1779. Use Roireau spouse 727020. Élisabeth’s 23 July date is explicitly baptism rather than proven birth. Earlier Uldoric / Lavigne connecting chain remains provisional. Earlier connecting links remain provisional where supported only by community genealogy. Round3 first-spouse page was independently read: reports first marriage15 February 1779Saint-Pierre-les-Becquets to Élisabeth Genest and baptism30 March 1755, distinct from reportedbirth 18 February. These remain retrieval leads; no original 1755 or 1779 act read.",
       "accessed": "2026-12-02"
     },
     {
@@ -19033,6 +19041,34 @@
       "locator": "Raymond Dallaire compiled profile, Antoine Gaspard Gauthier",
       "evaluation": "Reports birth 20 December 1755, conflicting with S307’s reported 29 January 1755 baptism. Lists Antoine Gauthier/Geneviève Simard and the 1779 Tremblay/1793 Bettez marriages. A search lead only: no original December baptism, alias bridge or new parent link established. A later marriage listed on this page is not adopted.",
       "accessed": "2026-12-05"
+    },
+    {
+      "id": "S313",
+      "title": "Returned Round 3 research findings — R3-01 to R3-08",
+      "type": "Supplied research handoff; indexes and compiled retrieval leads",
+      "url": "",
+      "locator": "Maltais-Round-3-Findings-2026-12-05.md, supplied 5 December 2026; R3-01–R3-08. Preserved unchanged in research-log/2026-12-05-round3-review/other-chat-findings.md.",
+      "local_files": "research-log/2026-12-05-round3-review/other-chat-findings.md",
+      "evaluation": "Eight tasks reconciled against current sources and original-event audit. The report explicitly states that no target original was read or saved. New sibling locators, surname variants, alternative marriage targets and birth-versus-baptism distinctions are retrieval leads. Navigation anchors concern other people and do not verify the target acts. No new person, parent edge, vital-date correction or original-coverage mark is established by this report.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "S314",
+      "title": "Jean-Marie Malteste — compiled 1783 marriage and conflicting vital-date leads",
+      "type": "Compiled genealogy with contributor references; original not reviewed",
+      "url": "https://www.genealogie.quebec/stemma4web/info/136897",
+      "locator": "François Marchi compilation, profile 136897; contributor notes citing PRDH family 31671 and individual 216751, not PRDH records independently read.",
+      "evaluation": "Page independently read after the handoff. Reports 7 July 1783 Isle-aux-Coudres marriage to Marie-Charles Allaire, with a note identifying her as Marie-Charlotte Dallaire and giving 20 May 1756, folio 46, for her birth. These conflict with existing 1766 leads. Jean-Marie is estimated circa 1754, with reported death9 November/burial11 November 1837, not independently verified. A listed child predating the marriage cautions against importing the whole family. Use the original marriage to resolve identity; no dates or parent links upgraded.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "S315",
+      "title": "Edmond St-Jacques — compiled Saint-Augustin baptism locator",
+      "type": "Community genealogy; collateral record locator",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=St-Jacques_Edmond&pid=1560316",
+      "locator": "NosOrigines1560316; reported Drouin/Ancestry Saint-Augustin (Deux-Montagnes)1875, page/image10of18.",
+      "evaluation": "Profile independently read. It links Edmond to Michel St-Jacques1413857 and Célina Labrosse1413858 and reports birth17 July 1875/baptism18 July 1875. The original is not yet viewed. This helps identify a candidate family and locate an act; it does not prove Joseph’s parentage, census co-residence or the1873marriage. No collateral profile or original-event checkmark added.",
+      "accessed": "2026-12-05"
     }
   ],
   "research_queue": [
@@ -19121,8 +19157,14 @@
       ],
       "record": "Full 1910 marriage registration",
       "target": "PAA or Saint-Vital parish. Reported 7 November 1910.",
-      "current_status": "Date reported in Beaumont history.",
-      "purpose": "Identify Joseph and Nellie’s parents and exact birthplaces."
+      "current_status": "Date reported in Beaumont history. Round3 community profiles repeat7 November 1910; no new registration number, original or independent date confirmation. No PAA route retried.",
+      "purpose": "Identify Joseph and Nellie’s parents and exact birthplaces.",
+      "handoff_tasks": [
+        "R3-02"
+      ],
+      "source_ids": [
+        "S313"
+      ]
     },
     {
       "id": "Q04",
@@ -19144,8 +19186,14 @@
       ],
       "record": "Albert and Hélène’s 1902 marriage",
       "target": "Saint-Vital parish, Beaumont. PAA registration index.",
-      "current_status": "Year reported in Beaumont history.",
-      "purpose": "Confirm Hélène/Nellie identity and the four parents."
+      "current_status": "Year reported in Beaumont history. Round3 supplied1902year and older Gentilly sibling candidates; no exact marriage date/registration or original parents recovered.",
+      "purpose": "Confirm Hélène/Nellie identity and the four parents.",
+      "handoff_tasks": [
+        "R3-03"
+      ],
+      "source_ids": [
+        "S313"
+      ]
     },
     {
       "id": "Q06",
@@ -19180,8 +19228,14 @@
       ],
       "record": "Joseph St. Jacques baptism, December 1883",
       "target": "Sainte-Scholastique, Saint-Hermas and neighbouring Mirabel parishes.",
-      "current_status": "Targeted Sainte-Scholastique December pages and index examined without a match. Additional bounded Saint-Hermas and Saint-Benoît December-page checks found no identified match; year context for some Saint-Hermas images is uncertain. No new original baptism or parentage upgrade claimed.",
-      "purpose": "Confirm parish, full name and Michel/Célina parent link."
+      "current_status": "Targeted Sainte-Scholastique December pages and index examined without a match. Additional bounded Saint-Hermas and Saint-Benoît December-page checks found no identified match; year context for some Saint-Hermas images is uncertain. No new original baptism or parentage upgrade claimed. Use the newly supplied1875/1878Saint-Augustin sibling citations to test family identity and residence before assuming a baptism parish for Joseph.",
+      "purpose": "Confirm parish, full name and Michel/Célina parent link.",
+      "handoff_tasks": [
+        "R3-02"
+      ],
+      "source_ids": [
+        "S313"
+      ]
     },
     {
       "id": "Q09",
@@ -19313,9 +19367,15 @@
         "P60"
       ],
       "record": "Earlier Royer connecting marriages",
-      "target": "Saint-Charles, including 1805. Then Saint-Jean, Île d’Orléans.",
-      "current_status": "Provisional chain assembled.",
-      "purpose": "Check each parent-child link before joining the 1663 migrant couple."
+      "target": "Saint-Charles: Clément reportedbirth12 February 1764, first marriageMarie-Louise Lacroix24 October 1786, remarriagePépin30 July 1805. ThenJoseph16 November 1734Saint-JeanÎled’Orléans.",
+      "current_status": "Provisional chain assembled. Round3 indexes and contributor-transcription excerpt add Rogué/Rogue as search variants. No original reviewed or display-name change. Isabelle/ÉlisabethPépin identity remains qualified; laterchildClémentborn1802must not be merged withP37.",
+      "purpose": "Check each parent-child link before joining the 1663 migrant couple.",
+      "handoff_tasks": [
+        "R3-06"
+      ],
+      "source_ids": [
+        "S313"
+      ]
     },
     {
       "id": "Q20",
@@ -19329,9 +19389,15 @@
         "P70"
       ],
       "record": "Earlier Maltais connecting marriages",
-      "target": "La Malbaie, 1814. Isle-aux-Coudres, 1783. Les Éboulements, 1753.",
-      "current_status": "Provisional chain assembled.",
-      "purpose": "Check each link from Joseph born 1821 to Jean-Baptiste born 1728."
+      "target": "François Malteste/Marguerite Harvey8 February 1814LaMalbaie; fallback22 February 1830Domitilde Potvin. Jean-Marie/Marie-Charlotte7 July 1783Isle-aux-Coudres, backwards from third-party October 1783image147/651. Les Éboulements11 May 1756baptism and13 November 1753parishwedding.",
+      "current_status": "Provisional chain assembled. Round3 precise targets reconciled; all remain unreviewed originals. The7 July 1783source introduces conflicting1754/1756andCharlotte1756/1766leads. The12 Novemberconvention and27 May 1754deposit are separate events.",
+      "purpose": "Check each link from Joseph born 1821 to Jean-Baptiste born 1728.",
+      "handoff_tasks": [
+        "R3-04/R3-05"
+      ],
+      "source_ids": [
+        "S313"
+      ]
     },
     {
       "id": "Q21",
@@ -19483,8 +19549,14 @@
       ],
       "record": "Albert Lavigne–Hélène LeBlanc marriage and birth records",
       "target": "Reported 1902 marriage; compare the 1926 Albert/Nellie/Amanda household and 1901 LeBlanc family.",
-      "current_status": "Original 1926 household saved. Wife is named Nellie, age 41; maiden name not given. Albert age 55 differs from reported 1869 birth. New finding aid puts Albert at Plessisville, rather than his father’s Gentilly. Saint-Calixte images 352–355 in the 1856–1876 volume were checked around September 1869 without a match. Reported birth date remains a lead, not disproved. Follow-up: the 1871 indexed Albert Lavigne at Wolfestown (M4KF-NGM) belongs to Alexis/Angel; Albert Rivard at Yamachiche (M429-TTS) belongs to Evariste/Elizabeth. Neither is adopted. Name searches for Uldoric Lavigne/Rivard with 1820–1830 births returned no match; this is not proof of absence. A new visual check of Saint-Calixte image 353 shows September 1869 acts but no identified Albert. No birth date or parent edge upgraded.",
-      "purpose": "Confirm the Nellie/Hélène alias and reconcile ages without treating a census as a vital registration."
+      "current_status": "Original 1926 household saved. Wife is named Nellie, age 41; maiden name not given. Albert age 55 differs from reported 1869 birth. New finding aid puts Albert at Plessisville, rather than his father’s Gentilly. Saint-Calixte images 352–355 in the 1856–1876 volume were checked around September 1869 without a match. Reported birth date remains a lead, not disproved. Follow-up: the 1871 indexed Albert Lavigne at Wolfestown (M4KF-NGM) belongs to Alexis/Angel; Albert Rivard at Yamachiche (M429-TTS) belongs to Evariste/Elizabeth. Neither is adopted. Name searches for Uldoric Lavigne/Rivard with 1820–1830 births returned no match; this is not proof of absence. A new visual check of Saint-Calixte image 353 shows September 1869 acts but no identified Albert. No birth date or parent edge upgraded. Round3 supplies compiled Joseph-Edem1853, Marie-Léa1854 and Charles-Borromée1856Gentilly baptisms; Charles’s1882Coaticook marriage is an identity control, not Albert’s birthplace. Distinguish Uldoricborn1846/JulieBaril’sline and Albertbornabout1880/Honoré-Séraphinefamily. No new Albert act or date correction.",
+      "purpose": "Confirm the Nellie/Hélène alias and reconcile ages without treating a census as a vital registration.",
+      "handoff_tasks": [
+        "R3-03"
+      ],
+      "source_ids": [
+        "S313"
+      ]
     },
     {
       "id": "Q35",
@@ -19579,9 +19651,15 @@
         "P14"
       ],
       "record": "Michel St. Jacques and Célina Labrosse marriage",
-      "target": "Compiled lead 8 September 1873, Saint-Benoît.",
-      "current_status": "Saint-Benoît 1860–1876 image 324 is an unrelated act, not this couple; its scan was excluded. Original target remains open.",
-      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+      "target": "Reported8 September 1873, Saint-Benoît. Distinguish Michel/DélimaDufour1868 and Michel/OriseGratton1874. Collateral identity controls: Edmond18 July 1875Saint-Augustin, Drouin10/18; Louise-Cordelia29 October 1878, Drouin16/21.",
+      "current_status": "Saint-Benoît 1860–1876 image 324 is an unrelated act, not this couple; its scan was excluded. Original target remains open. Round3 strengthens the index-level pairing, not the original marriage. Image324 remains rejected. Exact original target image still unknown; original viewer requires sign-in as of5 December.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim.",
+      "handoff_tasks": [
+        "R3-01"
+      ],
+      "source_ids": [
+        "S313"
+      ]
     },
     {
       "id": "Q-STORY-MILLS",
@@ -19776,9 +19854,15 @@
         "P14"
       ],
       "record": "Two Michel/Célina 1881 household index candidates",
-      "target": "Saint-Augustin (Deux-Montagnes/Mirabel): Michel St-Jaques/Celina St-Jaques; Sainte-Thérèse (Terrebonne): Michel St-Jacques/Celina St-Jacques. Public surname-index lead supplied by R2-02.",
-      "current_status": "No full household, age, district/subdistrict or page supplied or reviewed. Treat as two separate candidates. The Michel/Orise Gratton and Michel/Délima Dufour couples are not assumed matches. Do not seek Joseph born 1883 as an 1881 child.",
-      "purpose": "Compare originals and identify the family before using a census locality as Joseph’s baptism parish."
+      "target": "Saint-Augustin (Deux-Montagnes/Mirabel) and Sainte-Thérèse (Terrebonne),1881. Compare actual households, with separately indexed Edmond and Cordelia in Saint-Augustin as candidate children; then1891Josephabout7.",
+      "current_status": "No full household, age, district/subdistrict or page supplied or reviewed. Treat as two separate candidates. The Michel/Orise Gratton and Michel/Délima Dufour couples are not assumed matches. Do not seek Joseph born 1883 as an 1881 child. Round3 adds separate child index mentions, not household co-residence, ages or district/page details. Both competing families remain open.",
+      "purpose": "Compare originals and identify the family before using a census locality as Joseph’s baptism parish.",
+      "handoff_tasks": [
+        "R3-02"
+      ],
+      "source_ids": [
+        "S313"
+      ]
     },
     {
       "id": "Q-GAUTHIER-EARLIER",
@@ -19795,6 +19879,84 @@
       "target": "Baie-Saint-Paul: Jean reported 7 March 1794; Adélaïde reported 17 September 1795; Gaspard baptism reported 29 January 1755. Compare S307’s first-marriage lead 9 November 1779 with the entry on image 144 of the 1763–1802 register. Also inspect 20 December 1755 as a competing compiled lead (S312).",
       "current_status": "S302–S304 reviewed originals supply ten parent links. The 9 November 1779 entry writes Antoine Gauthier, son of Antoine/Geneviève Simard, with Thérèse Tremblay; unresolved mismatch to the compiled Gaspard attribution. No Gaspard-to-parent links or 1779 marriage checkmark adopted. S303 explicitly calls Gaspard widower of Thérèse Tremblay but gives no parents. Exact baptism/birth/death dates displayed from S305–S310 remain compiled leads. Jean’s 1794 baptism is now reviewed and preserved as S311, with additional given names and the binding limitation recorded. January 1755 navigation did not produce a clear Gaspard match. S312 supplies a competing 20 December 1755 date to check, not a correction. No Gaspard parent nodes added. Adélaïde’s September 1795 baptism is unreviewed; the inspected section ends in August 1795 before a film transition.",
       "purpose": "Resolve the groom-name discrepancy and retrieve connecting baptisms before extending Gaspard’s ancestry."
+    },
+    {
+      "id": "Q-MAL1814",
+      "priority": "High",
+      "person_ids": [
+        "P45",
+        "P46",
+        "P67",
+        "P68"
+      ],
+      "record": "François Malteste/Maltais and Marguerite Harvey original marriage",
+      "target": "Saint-Étienne-de-La-Malbaie8 February 1814, Genaise21130; fallbackremarriage22 February 1830Domitilde Potvin.",
+      "current_status": "Index/transcription only; surnameMalteste confirmed at index level in handoff. No targetpage/folio/original.",
+      "purpose": "Verify the direct François-to-Jean-Marie/Marie-Charlotte link.",
+      "handoff_tasks": [
+        "R3-04"
+      ],
+      "source_ids": [
+        "S313"
+      ]
+    },
+    {
+      "id": "Q-MAL1783",
+      "priority": "High",
+      "person_ids": [
+        "P67",
+        "P68",
+        "P69",
+        "P70"
+      ],
+      "record": "Jean-Marie Malteste and Marie-Charlotte/Marie-Charles Allaire marriage",
+      "target": "Saint-Louis-de-l’Isle-aux-Coudres7 July 1783; volumeIndex1741–1876/BMS1741–1842. Third-party8 October 1783LouisLeclercbaptismimage147/651 is only a navigation anchor: https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-39J2-3?cc=1321742&wc=9RLJ-MNR%3A21622301%2C21622302%2C21992701",
+      "current_status": "S314independently read as compilation, not original. Anchor not inspected; viewer redirected to sign-in. Competing birth dates and bride-name forms unresolved.",
+      "purpose": "Verify parents and spouse identity before changing dates or extending proof.",
+      "handoff_tasks": [
+        "R3-05"
+      ],
+      "source_ids": [
+        "S313"
+      ]
+    },
+    {
+      "id": "Q-RIV1779",
+      "priority": "High",
+      "person_ids": [
+        "P113",
+        "P205",
+        "P206"
+      ],
+      "record": "François Rivard dit Lavigne first marriage and baptism",
+      "target": "Saint-Pierre-les-Becquets15 February 1779Élisabeth Genest-Labarre; volume1734–1821. Third-partyMay 1779image166/640: https://familysearch.org/pal:/MM9.3.1/TH-1971-28004-8871-67?cc=1321742 . Baptism reported30 March 1755, birth 18 February, sameparish.",
+      "current_status": "SelectedNosOriginesfirst-spouse page independently read; original stillunviewed. Third-partyanchor not the target act. S2951783remarriage names priorwife but not groom’sparents.",
+      "purpose": "Verify François-to-Joseph-Jacques/Marie-Josephte Richard parentage; keep Genest/Roireau wives distinct.",
+      "handoff_tasks": [
+        "R3-07"
+      ],
+      "source_ids": [
+        "S313"
+      ]
+    },
+    {
+      "id": "Q-CHEVAL1752",
+      "priority": "High",
+      "person_ids": [
+        "P243",
+        "P460",
+        "P131"
+      ],
+      "record": "Pierre-Joseph Cheval marriage and baptism location",
+      "target": "Notre-DameMontréal30 October 1752, brideMarie Joseph Nus in publishedlineage, Jeanne Nus/Laventure in compilations. Baptism12 March 1731locationreportedQuébec (city/province ambiguous); latermarriage16 August 1763Sainte-RoseCatherine Gourgon is a separatecontrol.",
+      "current_status": "Round3 publishedlineage/index/community leads; no originalact. Do not turn baptism date into birthday, normalize bride’sname, or assume Montréalbaptism.",
+      "purpose": "Verify parents linking Pierre-Joseph to Jacques-Joseph, independently of missing later St-Jacques links.",
+      "handoff_tasks": [
+        "R3-08"
+      ],
+      "source_ids": [
+        "S313"
+      ]
     }
   ],
   "patrilineal_lines": [

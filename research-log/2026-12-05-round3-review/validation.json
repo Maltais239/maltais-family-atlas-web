@@ -1,0 +1,23 @@
+{
+  "version": "2026-12-05-round3-review",
+  "people": 525,
+  "parent_links": 540,
+  "sources": 315,
+  "document_images": 107,
+  "original_record_images": 68,
+  "checklist_events": 52,
+  "people_with_original": 70,
+  "own_event_counts": {
+    "birth": 13,
+    "marriage": 22,
+    "death": 2,
+    "census": 22
+  },
+  "story_count": 4,
+  "qualified_parent_ids": [
+    "P38",
+    "P114"
+  ],
+  "preserved_baseline": true,
+  "all_checks_passed": true
+}

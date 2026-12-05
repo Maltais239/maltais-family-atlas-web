@@ -4,7 +4,7 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 5 December 2026
 
-- 525 people, 540 parent relationships and 312 cited sources.
+- 525 people, 540 parent relationships and 315 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
 - 107 document images, including 68 original-record images (some are details or reproductions, not independent records).
@@ -101,3 +101,7 @@ Gaspard’s parents remain open: the compiled 1779 first-marriage attribution co
 ## Jean Gauthier’s baptism — 5 December 2026
 
 Added the full original 7 March 1794 baptism, S311. It states birth that day and names Gaspard Gauthier Larouche and Marie-Jeanne Bettez. The matching parents support the identification with adult Jean; extra given names Étienne Gaspard, initial J. and the obscured first-name wording at the inner binding remain visible in the reading. The checklist counts one birth/baptism event. Gaspard’s 1755 date and parentage remain open; a competing December date is a retrieval lead only. See `research-log/2026-12-05-jean-baptism/review.md`.
+
+## Round 3 retrieval review — 5 December 2026
+
+Reconciled all eight returned research tasks and preserved the full report. Independently checked the1783Malteste compilation, FrançoisRivard’s first-spouse profile and EdmondSt-Jacques’s collateral baptism locator. Improved direct-line retrieval targets, alternate surnames and date conflicts are labelled as leads. No target original was supplied or newly reviewed, no person or parent edge added, and no original checklist count changed. FamilySearch redirected the1783image anchor to sign-in; original review awaits restored access. See `research-log/2026-12-05-round3-review/review.md`.

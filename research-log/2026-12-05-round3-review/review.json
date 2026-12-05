@@ -1,0 +1,85 @@
+{
+  "baseline": "0175abe8563d055274079742ab8962b983391dda",
+  "version": "2026-12-05-round3-review",
+  "report_sha256": "e1f815524fb6656da9e94e61f6bccc37c5b7b7115fb160e8af25786a7243da85",
+  "tasks": [
+    {
+      "task": "R3-01",
+      "status": "retrieval_lead_only",
+      "original_reviewed": false,
+      "integrated_queue_ids": [
+        "Q-STJ1873"
+      ]
+    },
+    {
+      "task": "R3-02",
+      "status": "retrieval_lead_only",
+      "original_reviewed": false,
+      "integrated_queue_ids": [
+        "Q03",
+        "Q08",
+        "Q-STJ1881-TWO"
+      ]
+    },
+    {
+      "task": "R3-03",
+      "status": "retrieval_lead_only",
+      "original_reviewed": false,
+      "integrated_queue_ids": [
+        "Q05",
+        "Q34"
+      ]
+    },
+    {
+      "task": "R3-04",
+      "status": "retrieval_lead_only",
+      "original_reviewed": false,
+      "integrated_queue_ids": [
+        "Q-MAL1814",
+        "Q20"
+      ]
+    },
+    {
+      "task": "R3-05",
+      "status": "retrieval_lead_only",
+      "original_reviewed": false,
+      "integrated_queue_ids": [
+        "Q-MAL1783",
+        "Q20"
+      ]
+    },
+    {
+      "task": "R3-06",
+      "status": "retrieval_lead_only",
+      "original_reviewed": false,
+      "integrated_queue_ids": [
+        "Q19"
+      ]
+    },
+    {
+      "task": "R3-07",
+      "status": "retrieval_lead_only",
+      "original_reviewed": false,
+      "integrated_queue_ids": [
+        "Q-RIV1779"
+      ]
+    },
+    {
+      "task": "R3-08",
+      "status": "retrieval_lead_only",
+      "original_reviewed": false,
+      "integrated_queue_ids": [
+        "Q-CHEVAL1752"
+      ]
+    }
+  ],
+  "new_source_ids": [
+    "S313",
+    "S314",
+    "S315"
+  ],
+  "new_people": [],
+  "new_parent_links": [],
+  "new_original_events": [],
+  "access": "FamilySearch1783anchor redirected to normal sign-in; no bot block inferred. No BAnQ/LAC probing."
+}
