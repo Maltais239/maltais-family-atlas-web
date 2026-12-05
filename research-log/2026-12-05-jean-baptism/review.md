@@ -1,0 +1,11 @@
+# Connecting baptism review — 5 December 2026
+
+S311 preserves the full unchanged Baie-Saint-Paul original, image 415 of 624, p.416, lower left. Downloaded through the enabled viewer control during the 4 December research session, then reviewed at full resolution. It states baptism 7 March 1794 and birth ce jour. Parents Gaspard Gauthier Larouche and Marie-Jeanne Bettez match S302, the adult Jean’s 1815 marriage. Additional names Étienne Gaspard are visible; the margin begins J., while the preceding given name in the body falls partly into the inner binding. Keep the exact reading limit rather than asserting a completely legible Jean. Identification with P514 is strongly supported by matching parents, date and parish.
+
+The godmother is Marie-Geneviève Laparre, wife of Jacob Bettez, described as grandmother. Jean Miron is a royal notary and godfather; no new witness profile is created. Only P514 receives an own-birth/baptism audit. His parents receive named-parent coverage; Jacob and Marie-Geneviève are named people, not event subjects. Existing parent links are corroborated; no people or parent edges are added.
+
+The first 1681–1789 register copy was navigated to January–May 1755. Saved inspection copies 358/360/361 were not matches and are excluded from the public evidence gallery and checklist. Heavy bleed-through affects some leaves; negative navigation does not prove the absence of a record. S312 supplies a competing 20 December 1755 date for Antoine Gaspard. It is not a reviewed original or an automatic alias bridge. The 1779 Antoine/Gaspard discrepancy stays unresolved, and P516 has no parent edges.
+
+The inspected 1763–1802 section ends at August 1795 (image441), followed by an END card (442) and a later section. Adélaïde’s reported September 1795 baptism remains unreviewed; do not infer that all copies lack it. The alternate index-volume link did not advance during this session. No BAnQ/LAC route was probed, no archival request sent and no payment made.
+
+Luce’s birth/age conflict and all earlier qualified identities remain unchanged. S305’s old compiled-only statement is superseded for this baptism by S311; it is retained as provenance. Grandparent display names and the Zoria/Zoé policy are preserved.

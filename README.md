@@ -2,12 +2,12 @@
 
 Family history for Darren Maltais, built around Raymond St. Jacques and Anna Marie Royer, Thomas Maltais and Amanda Lavigne, and their extended families.
 
-## Current edition — 4 December 2026
+## Current edition — 5 December 2026
 
-- 525 people, 540 parent relationships and 310 cited sources.
+- 525 people, 540 parent relationships and 312 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 106 document images, including 67 original-record images (some are details or reproductions, not independent records).
+- 107 document images, including 68 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -97,3 +97,7 @@ Published the pending Royer/Rivard birth update after independently re-reading t
 Added ten ancestors and ten parent links from three original Baie-Saint-Paul marriages: Jean Gauthier/Adélaïde Otis (1815), Gaspard Gauthier/Jeanne Bettez (1793, two scans), and Jean Otis/Thérèse Grenon (1777). Both parents above Jean and Adélaïde are filled, along with six ancestors in the next generation. The documents and person checklist distinguish spouses from named parents. Compiled vital dates are explicitly qualified; none earns an original birth/death checkmark.
 
 Gaspard’s parents remain open: the compiled 1779 first-marriage attribution conflicts with the groom Antoine written in the retrieved entry. His 1755 baptism is the next target. The original 1793 act confirms a former wife Thérèse Tremblay, kept separate from Jean’s mother Jeanne Bettez. See `research-log/2026-12-04-gauthier-family/review.md`.
+
+## Jean Gauthier’s baptism — 5 December 2026
+
+Added the full original 7 March 1794 baptism, S311. It states birth that day and names Gaspard Gauthier Larouche and Marie-Jeanne Bettez. The matching parents support the identification with adult Jean; extra given names Étienne Gaspard, initial J. and the obscured first-name wording at the inner binding remain visible in the reading. The checklist counts one birth/baptism event. Gaspard’s 1755 date and parentage remain open; a competing December date is a retrieval lead only. See `research-log/2026-12-05-jean-baptism/review.md`.

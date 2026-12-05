@@ -1,7 +1,7 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-04-gauthier-family",
-  "as_of": "2026-12-04",
+  "version": "2026-12-05-jean-baptism",
+  "as_of": "2026-12-05",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
     "P01",
@@ -7978,14 +7978,15 @@
       "id": "P514",
       "name": "Jean Gauthier dit Larouche",
       "branch": "Maltais",
-      "birth_display": "7 March 1794, community; original not reviewed",
+      "birth_display": "7 March 1794, strongly supported baptism identity",
       "death_display": "",
-      "aliases": "Jean Gauthier; Jean Larouche in compiled abstracts",
-      "notes": "Named as Luce’s father in her 1845 marriage S285. His own original marriage, 17 January 1815 at Baie-Saint-Paul (S302), names Gaspard Gauthier Larouche and Marie-Jeanne Bettez as his parents, and Adélaïde Otis Langlais as his bride. Both spouses are minors; no exact ages or birth dates are supplied. The displayed birth is a compiled retrieval lead only. His death date remains unknown.",
+      "aliases": "Jean Gauthier; Jean Larouche in compiled abstracts; J. Étienne Gaspard Gauthier dit Larouche (1794 baptism)",
+      "notes": "Named as Luce’s father in her 1845 marriage S285. His own original marriage, 17 January 1815 at Baie-Saint-Paul (S302), names Gaspard Gauthier Larouche and Marie-Jeanne Bettez as his parents, and Adélaïde Otis Langlais as his bride. Both spouses are minors; no exact ages or birth dates are supplied. His death date remains unknown. Original baptism S311, 7 March 1794, states birth that day and clearly names the same Gaspard Gauthier Larouche/Marie-Jeanne Bettez couple. The child has additional names Étienne Gaspard, margin initial J.; the first-name wording next to the inner binding is partly obscured. Adult identification is strongly supported by the matching parents, date and parish. Preserve this reading limit. The 1794 date now has original support, rather than relying only on S305.",
       "source_ids": [
         "S285",
         "S302",
-        "S305"
+        "S305",
+        "S311"
       ],
       "external_ids": [
         "NosOrigines:253051"
@@ -8019,7 +8020,8 @@
       "source_ids": [
         "S302",
         "S303",
-        "S307"
+        "S307",
+        "S311"
       ],
       "external_ids": [
         "NosOrigines:236385"
@@ -8036,7 +8038,8 @@
       "source_ids": [
         "S302",
         "S303",
-        "S308"
+        "S308",
+        "S311"
       ],
       "external_ids": [
         "NosOrigines:236386"
@@ -8086,7 +8089,8 @@
       "notes": "Named honorable Jacob Bettez, father of Jeanne, in her 1793 marriage S303. His own vital dates, origin and parents are not established here.",
       "source_ids": [
         "S303",
-        "S308"
+        "S308",
+        "S311"
       ],
       "external_ids": [
         "NosOrigines:120561"
@@ -8102,7 +8106,8 @@
       "notes": "Named Dame Marie-Geneviève Laparre, mother of Jeanne, in her 1793 marriage S303. Her own vital dates and parents remain to verify.",
       "source_ids": [
         "S303",
-        "S308"
+        "S308",
+        "S311"
       ],
       "external_ids": [
         "NosOrigines:120560"
@@ -14662,11 +14667,12 @@
       "parent_id": "P516",
       "relationship": "father",
       "source_ids": [
-        "S302"
+        "S302",
+        "S311"
       ],
       "evidence_status": "Original record reviewed",
       "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 17 January 1815; left page bottom continuing at right page top, handwritten pp.139–140; Baptêmes, mariages, sépultures 1802–1830, FamilySearch collection 1321742, image 312 of 716.",
-      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation. Independently corroborated by the 1794 baptism, whose adult identification is strongly supported; extra baptismal names and inner-binding limitation are retained in S311."
     },
     {
       "id": "R532",
@@ -14674,11 +14680,12 @@
       "parent_id": "P517",
       "relationship": "mother",
       "source_ids": [
-        "S302"
+        "S302",
+        "S311"
       ],
       "evidence_status": "Original record reviewed",
       "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 17 January 1815; left page bottom continuing at right page top, handwritten pp.139–140; Baptêmes, mariages, sépultures 1802–1830, FamilySearch collection 1321742, image 312 of 716.",
-      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+      "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation. Independently corroborated by the 1794 baptism, whose adult identification is strongly supported; extra baptismal names and inner-binding limitation are retained in S311."
     },
     {
       "id": "R533",
@@ -15884,6 +15891,23 @@
       "status": "Original record reviewed",
       "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 14 January 1777, lower right page, margin M de Jn Otis et de Thérèse Grenon; 1763–1802 volume, FamilySearch collection 1321742, image 107 of 624. No act number assigned here.",
       "notes": "Own marriage 14 January 1777. Four parents named; older Jean Otis is not silently transcribed Jean-Baptiste. No parents’ own-vital-event checkmarks."
+    },
+    {
+      "id": "C074",
+      "person_ids": [
+        "P514",
+        "P516",
+        "P517"
+      ],
+      "field": "birth, baptism and named parents",
+      "value": "Born and baptized 7 March 1794, Baie-Saint-Paul",
+      "source_ids": [
+        "S311",
+        "S302"
+      ],
+      "status": "Original record reviewed; adult identity strongly supported",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 7 March 1794, handwritten p.416, lower left; Baptêmes, mariages, sépultures 1763–1802, FamilySearch collection 1321742, image 415 of 624. No act number assigned.",
+      "notes": "Same parent pair as the 1815 marriage. Additional names Étienne Gaspard, margin initial J.; first-name wording partly obscured at binding. No full-name certainty beyond the visible text."
     }
   ],
   "sources": [
@@ -18990,6 +19014,25 @@
       "locator": "NosOrigines profile 34946",
       "evaluation": "Birth lead 19 December 1760; death lead 2 April 1842 and burial lead 4 April. Originals S302/S304 write Thérèse Grenon. Exact vital dates and the additional Cécile form remain compiled.",
       "accessed": "2026-12-04"
+    },
+    {
+      "id": "S311",
+      "title": "Jean Gauthier dit Larouche — original baptism, 1794",
+      "type": "Original parish-register image reviewed; strongly supported adult identification",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-S98F-Z?wc=HCNP-SP8%3A13625901%2C13625902%2C14348801%26cc%3D1321742&cc=1321742&lang=en&i=414&groupId=1321742",
+      "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 7 March 1794, handwritten p.416, lower left; Baptêmes, mariages, sépultures 1763–1802, FamilySearch collection 1321742, image 415 of 624. No act number assigned.",
+      "local_files": "assets/Jean-Gauthier-Baptism-1794.jpg",
+      "evaluation": "Baptism dated 7 March 1794 states birth ce jour. Child recorded with the additional names Étienne Gaspard; margin begins J. and the preceding first-name wording in the body is partly hidden at the inner binding. Parents Gaspard Gauthier Larouche and Marie-Jeanne Bettez are clear. Godfather Jean Miron, royal notary; godmother Marie-Geneviève Laparre, wife of Jacob Bettez, described as grandmother. The matching parent pair, date and parish strongly support identification with the Jean who married Adélaïde Otis in S302. Retain the recorded extra names and binding limitation; do not silently transcribe a fully visible Jean. No witness identities are merged. Complete unchanged enabled-viewer download; BAnQ via FamilySearch.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S312",
+      "title": "Geneanet — Antoine Gaspard Gauthier, competing 1755 date lead",
+      "type": "Community genealogy; unreviewed retrieval lead",
+      "url": "https://gw.geneanet.org/rdallaire?lang=fr&n=gauthier&p=antoine+gaspard",
+      "locator": "Raymond Dallaire compiled profile, Antoine Gaspard Gauthier",
+      "evaluation": "Reports birth 20 December 1755, conflicting with S307’s reported 29 January 1755 baptism. Lists Antoine Gauthier/Geneviève Simard and the 1779 Tremblay/1793 Bettez marriages. A search lead only: no original December baptism, alias bridge or new parent link established. A later marriage listed on this page is not adopted.",
+      "accessed": "2026-12-05"
     }
   ],
   "research_queue": [
@@ -19749,8 +19792,8 @@
         "P519"
       ],
       "record": "Gauthier/Otis connecting baptisms and Gaspard’s earlier identity",
-      "target": "Baie-Saint-Paul: Jean reported 7 March 1794; Adélaïde reported 17 September 1795; Gaspard baptism reported 29 January 1755. Compare S307’s first-marriage lead 9 November 1779 with the entry on image 144 of the 1763–1802 register.",
-      "current_status": "S302–S304 reviewed originals supply ten parent links. The 9 November 1779 entry writes Antoine Gauthier, son of Antoine/Geneviève Simard, with Thérèse Tremblay; unresolved mismatch to the compiled Gaspard attribution. No Gaspard-to-parent links or 1779 marriage checkmark adopted. S303 explicitly calls Gaspard widower of Thérèse Tremblay but gives no parents. Exact baptism/birth/death dates displayed from S305–S310 remain compiled leads.",
+      "target": "Baie-Saint-Paul: Jean reported 7 March 1794; Adélaïde reported 17 September 1795; Gaspard baptism reported 29 January 1755. Compare S307’s first-marriage lead 9 November 1779 with the entry on image 144 of the 1763–1802 register. Also inspect 20 December 1755 as a competing compiled lead (S312).",
+      "current_status": "S302–S304 reviewed originals supply ten parent links. The 9 November 1779 entry writes Antoine Gauthier, son of Antoine/Geneviève Simard, with Thérèse Tremblay; unresolved mismatch to the compiled Gaspard attribution. No Gaspard-to-parent links or 1779 marriage checkmark adopted. S303 explicitly calls Gaspard widower of Thérèse Tremblay but gives no parents. Exact baptism/birth/death dates displayed from S305–S310 remain compiled leads. Jean’s 1794 baptism is now reviewed and preserved as S311, with additional given names and the binding limitation recorded. January 1755 navigation did not produce a clear Gaspard match. S312 supplies a competing 20 December 1755 date to check, not a correction. No Gaspard parent nodes added. Adélaïde’s September 1795 baptism is unreviewed; the inspected section ends in August 1795 before a film transition.",
       "purpose": "Resolve the groom-name discrepancy and retrieve connecting baptisms before extending Gaspard’s ancestry."
     }
   ],
