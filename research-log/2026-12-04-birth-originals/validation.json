@@ -1,0 +1,23 @@
+{
+  "version": "2026-12-04-birth-originals",
+  "people": 515,
+  "parent_links": 530,
+  "sources": 300,
+  "document_images": 102,
+  "original_record_images": 63,
+  "checklist_events": 48,
+  "people_with_original": 60,
+  "own_event_counts": {
+    "birth": 12,
+    "marriage": 16,
+    "death": 2,
+    "census": 22
+  },
+  "story_count": 4,
+  "qualified_parent_ids": [
+    "P38",
+    "P114"
+  ],
+  "preserved_baseline": true,
+  "all_checks_passed": true
+}

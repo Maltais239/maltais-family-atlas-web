@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-04",
+  "version": "2026-12-04-round2-completion",
+  "remote_baseline": "da9d11674494ae9799237da6a2717fb5386723cf",
+  "pending_birth_commit": "90e64422d33b5262c875f12fb1c59fca856f1777",
+  "handoff": {
+    "library_file_id": "libfile_f728d19e10288191899eb86fad36d167",
+    "version_id": "2",
+    "tasks": [
+      "R2-07",
+      "R2-08",
+      "R2-09",
+      "R2-10",
+      "R2-11",
+      "R2-12"
+    ]
+  },
+  "new_source": {
+    "id": "S301",
+    "title": "Jacques-Joseph Cheval — court-officer commission in the published archival inventory",
+    "type": "Published archival abstract; original commission unviewed",
+    "url": "https://www.patrimoinequebec.ca/Archive/BIBLIOTHEQUE/inventairedesordonnances3.pdf#page=147",
+    "locator": "Inventaire des ordonnances des intendants de la Nouvelle-France, volume III, printed p.137, PDF p.147: 23 December 1749 commission for Jacques-Joseph Cheval, replacing the deceased Courtin.",
+    "local_files": "",
+    "evaluation": "The searchable text of the published archival abstract was independently read on 4 December 2026. It dates the court-officer commission to 23 December 1749 and names Cheval and Courtin. The government heritage biography S243 gives the same date. These are finding aids and historical summaries, not two original appointments. DCB S244 gives the conflicting 23 September date; preserve that discrepancy until the original commission is read. The PDF page-image request failed, so no scan or full original transcription is claimed. No ancestor links or original-record checklist events are upgraded.",
+    "accessed": "2026-12-04"
+  },
+  "independently_reread": [
+    "S297",
+    "S298",
+    "S299",
+    "S243"
+  ],
+  "new_people": [],
+  "new_parent_links": [],
+  "primary_checklist_changes_from_handoff": [],
+  "unresolved": [
+    "Albert Lavigne baptism and parentage",
+    "Joseph St. Jacques baptism and Michel/Célina marriage",
+    "Isabelle/Marie-Élisabeth identity",
+    "Thomas death date",
+    "notarial originals and newspaper notices"
+  ]
+}

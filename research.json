@@ -1,6 +1,6 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-04-roireau-originals",
+  "version": "2026-12-04-round2-completion",
   "as_of": "2026-12-04",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
@@ -161,10 +161,10 @@
       "id": "P07",
       "name": "Alphonse Royer",
       "branch": "Royer",
-      "birth_display": "1871 / 1874 and census reading unresolved",
+      "birth_display": "30 July 1871",
       "death_display": "20 March 1955, death-index candidate",
-      "aliases": "David Alphonse Royer, chart",
-      "notes": "Book gives 20 August 1874. Chart gives 1871. Baptism needed before choosing. The typed government index names David Alphonse Royer, death 20 March 1955, Edmonton; record identity 55 / 08 / 002-637. The YB column reads 71. This is a strong candidate for Alphonse, whose chart uses David Alphonse and whose family account gives March 1955. It supports the chart’s 1871 birth-year reading but does not settle the conflict with the book’s 1874 date. M 91 is a sex/status code, not age 91. The cross-reference 55 0730 is not substituted for the record-identity number. This is an index finding aid, not the full death registration; parents and spouse are not named.",
+      "aliases": "David Alphonse Royer (recorded baptism, 1871; chart)",
+      "notes": "Original baptism B51 at Saint-Charles (S297) records David Alphonse, born 30 July 1871 and baptized 31 July, son of Jean Royer and Zoé Brochu. The original resolves the birth-date conflict in favour of 30 July 1871. The book’s 20 August 1874 date is retained as a contradicted historical claim; the chart’s 1871 year is corroborated. Later census ages and date entries differ and are not substituted for this contemporary baptism. The 1955 government death index names David Alphonse Royer, death 20 March 1955, Edmonton, record identity 55 / 08 / 002-637, YB 71. Its name and year are consistent with the baptism, but the full death registration remains unread. M 91 is a sex/status code, not age 91; cross-reference 55 0730 is not the record-identity number.",
       "source_ids": [
         "S01",
         "S02",
@@ -180,7 +180,8 @@
         "S261",
         "S262",
         "S269",
-        "S275"
+        "S275",
+        "S297"
       ]
     },
     {
@@ -362,7 +363,7 @@
       "birth_display": "29 November 1823, community",
       "death_display": "1881, chart",
       "aliases": "Jean Royer",
-      "notes": "Father of Alphonse. Older branch is provisional. Original marriage M10, Saint-Charles, 17 July 1855 (S287), names groom Jean Royer and bride Zoé Brochu. His father is deceased Clément Royer; his mother is Élisabeth Pépin dite Lachance. The compiled Isabelle/Élisabeth identity needs a separate bridge. The record does not itself prove Alphonse’s parentage. Original burial S294 names Joseph Royer as son of deceased Jean Royer and Zoé Brochu of Lambton. Jean was deceased by 25 August 1882; no exact death date is established. Joseph’s own identity is not added as a new node.",
+      "notes": "Father of Alphonse. Older branch is provisional. Original marriage M10, Saint-Charles, 17 July 1855 (S287), names groom Jean Royer and bride Zoé Brochu. His father is deceased Clément Royer; his mother is Élisabeth Pépin dite Lachance. The compiled Isabelle/Élisabeth identity needs a separate bridge. The record does not itself prove Alphonse’s parentage. Original burial S294 names Joseph Royer as son of deceased Jean Royer and Zoé Brochu of Lambton. Jean was deceased by 25 August 1882; no exact death date is established. Joseph’s own identity is not added as a new node. S297 names Jean Royer and Zoé Brochu directly as parents of David Alphonse in 1871. The matching 1871 Saint-Charles census household is preserved as S298; census ages are reported values, not exact vital dates.",
       "source_ids": [
         "S01",
         "S02",
@@ -370,7 +371,9 @@
         "S14",
         "S17",
         "S287",
-        "S294"
+        "S294",
+        "S297",
+        "S298"
       ]
     },
     {
@@ -379,8 +382,8 @@
       "branch": "Royer",
       "birth_display": "10 May 1833, community",
       "death_display": "",
-      "aliases": "Zoé Brochu (recorded in 1855 marriage); Zoe Brochu; Zoria Royer (family identification)",
-      "notes": "1901 census and chart supply alternative year. Mother of Alphonse. Family identifies her as Zoria, not Sophie (S290). The original 1855 marriage writes Zoé Brochu and names André Brochu and deceased Angèle Baucher dit Morency as parents. These recorded and family name forms are retained together. Original burial S294 names Joseph Royer as son of deceased Jean Royer and Zoé Brochu of Lambton. Jean was deceased by 25 August 1882; no exact death date is established. Joseph’s own identity is not added as a new node.",
+      "aliases": "Zoé Brochu (recorded in 1855 marriage and 1871 baptism); Zoe Brochu; Zoria Royer (family identification)",
+      "notes": "1901 census and chart supply alternative year. Mother of Alphonse. Family identifies her as Zoria, not Sophie (S290). The original 1855 marriage writes Zoé Brochu and names André Brochu and deceased Angèle Baucher dit Morency as parents. These recorded and family name forms are retained together. Original burial S294 names Joseph Royer as son of deceased Jean Royer and Zoé Brochu of Lambton. Jean was deceased by 25 August 1882; no exact death date is established. Joseph’s own identity is not added as a new node. S297 names Jean Royer and Zoé Brochu directly as parents of David Alphonse in 1871. The matching 1871 Saint-Charles census household is preserved as S298; census ages are reported values, not exact vital dates.",
       "source_ids": [
         "S01",
         "S02",
@@ -390,7 +393,9 @@
         "S255",
         "S287",
         "S290",
-        "S294"
+        "S294",
+        "S297",
+        "S298"
       ]
     },
     {
@@ -894,17 +899,19 @@
       "id": "P51",
       "name": "Alexis Rivard",
       "branch": "Lavigne",
-      "birth_display": "2 February 1800, community",
+      "birth_display": "2 February 1800",
       "death_display": "Buried 13 November 1890, community",
       "aliases": "Rivard dit Lavigne; Alexis Rivard; Alexis Rivard dit Lavigne; Alexis Lavigne dit Rivard",
-      "notes": "Original 1821 marriage (S292) names Alexis Rivard dit Lavigne, adult son of deceased François Rivard dit Lavigne and Isabelle Roireaux dite La Liberté, marrying Julie Poisson. Original 1826 baptism (S293) names the same parent pair for Uldaric Rivard dit Lavigne. Together with Uldaric’s 1852 marriage (S288), these acts strongly support the Alexis Lavigne/Rivard identity. The compiled identity of mother P114 (Marie-Élisabeth rather than recorded Isabelle) remains provisional. Alexis’s own exact birth and burial dates remain compiled; the 1799/1800 birth-year discrepancy is unresolved.",
+      "notes": "Original baptism S299 records Alexis Rivard dit Lavigne, born and baptized 2 February 1800, son of François Rivard dit Lavigne and Isabelle Roiroux dite Laliberté of Gentilly. This resolves the compiled 1799/1800 year discrepancy. His 1821 marriage S292 names the same parent pair; the 1826 baptism S293 of Uldaric and 1852 marriage S288 support the Alexis Lavigne/Rivard surname comparison. The connection of recorded Isabelle with compiled Marie-Élisabeth/Élisabeth P114 remains qualified. Alexis’s reported 1890 burial remains a compiled lead.",
       "source_ids": [
         "S22",
         "S70",
         "S125",
         "S288",
         "S292",
-        "S293"
+        "S293",
+        "S299",
+        "S300"
       ],
       "display_name": "Alexis Rivard dit Lavigne",
       "name_variants": [
@@ -1764,7 +1771,8 @@
         "S112",
         "S125",
         "S292",
-        "S295"
+        "S295",
+        "S299"
       ],
       "display_name": "François Rivard dit Lavigne",
       "name_variants": [
@@ -1792,7 +1800,8 @@
         "S112",
         "S292",
         "S295",
-        "S296"
+        "S296",
+        "S299"
       ]
     },
     {
@@ -7108,7 +7117,7 @@
       "birth_display": "Baptized 13 December 1697, Tournai",
       "death_display": "13 December 1757, Montréal",
       "aliases": "Jacques-Joseph Cheval dit Saint-Jacques; Jacques-Joseph Cheval dit Chevalier; Jacques-Joseph Chevalle",
-      "notes": "Historical dit variants explicitly attested in government and scholarly biographies. Wig-maker, tavern-keeper, harbour-master, and later court officer. Original burial reproduction read: buried 14 December 1757, died the previous day, age 61. Reported age does not precisely match the 1697 baptism.",
+      "notes": "Historical dit variants explicitly attested in government and scholarly biographies. Wig-maker, tavern-keeper, harbour-master, and later court officer. Original burial reproduction read: buried 14 December 1757, died the previous day, age 61. Reported age does not precisely match the 1697 baptism. Appointment date: 23 December 1749 in the published archival abstract S301 and government biography S243; 23 September in DCB S244 remains conflicting literature pending the original commission.",
       "source_ids": [
         "S240",
         "S241",
@@ -7116,7 +7125,8 @@
         "S244",
         "S243",
         "S245",
-        "S246"
+        "S246",
+        "S301"
       ],
       "external_ids": [
         "NosOrigines:71591"
@@ -8160,11 +8170,12 @@
         "S01",
         "S11",
         "S14",
-        "S17"
+        "S17",
+        "S297"
       ],
-      "evidence_status": "Local-history supported",
-      "locator": "Printed pp.469–470",
-      "caveat": "Census supports Zoé as mother. Alphonse baptism required for both parents and date."
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Charles-de-Bellechasse, 31 July 1871, B51; left page, handwritten p.184. FamilySearch collection 1321742, 1865–1876 volume, image 97 of 192.",
+      "caveat": "Both parents named directly in the contemporary baptism of David Alphonse Royer. Recorded Zoé is retained alongside the family’s Zoria form; no Sophie alias is established."
     },
     {
       "id": "R014",
@@ -8175,11 +8186,12 @@
         "S01",
         "S11",
         "S14",
-        "S17"
+        "S17",
+        "S297"
       ],
-      "evidence_status": "Local-history supported",
-      "locator": "Printed pp.469–470",
-      "caveat": "Census supports Zoé as mother. Alphonse baptism required for both parents and date."
+      "evidence_status": "Original record reviewed",
+      "locator": "Saint-Charles-de-Bellechasse, 31 July 1871, B51; left page, handwritten p.184. FamilySearch collection 1321742, 1865–1876 volume, image 97 of 192.",
+      "caveat": "Both parents named directly in the contemporary baptism of David Alphonse Royer. Recorded Zoé is retained alongside the family’s Zoria form; no Sophie alias is established."
     },
     {
       "id": "R015",
@@ -9381,11 +9393,12 @@
       "relationship": "father",
       "source_ids": [
         "S70",
-        "S292"
+        "S292",
+        "S299"
       ],
       "evidence_status": "Original record reviewed",
-      "locator": "Gentilly marriage, 9 October 1821, p.81, image 485 (S292).",
-      "caveat": "Parent named directly in Alexis/Julie marriage. Own vital dates and earlier ancestry remain compiled; the Marie-Élisabeth/Isabelle identity on the other parent edge stays provisional."
+      "locator": "Gentilly marriage, 9 October 1821, p.81, image 485 (S292). Baptism 2 February 1800, p.65, image267 (S299).",
+      "caveat": "Father named directly in Alexis’s own baptism and later marriage. Earlier ancestry remains separately evaluated; the Marie-Élisabeth/Isabelle identity on the mother edge stays provisional."
     },
     {
       "id": "R110",
@@ -9396,11 +9409,12 @@
         "S70",
         "S292",
         "S295",
-        "S296"
+        "S296",
+        "S299"
       ],
       "evidence_status": "Original named parent; compiled identity provisional",
-      "locator": "Gentilly marriage, 9 October 1821, p.81, image 485 (S292).",
-      "caveat": "The mother is recorded Isabelle Roireaux dite La Liberté. P114 is compiled as Marie-Élisabeth Roireau dite Laliberté. Their identity needs a separate original-record bridge; no proven alias is asserted. S295–S296 now establish the baptism and marriage of Marie-Élisabeth/Élisabeth with the same parents, but the Isabelle wording in this son’s act still needs a close original-record bridge."
+      "locator": "Gentilly marriage, 9 October 1821, p.81, image 485 (S292). Baptism 2 February 1800, p.65, image267 (S299).",
+      "caveat": "The baptism repeats Isabelle Roiroux dite Laliberté, matching the mother in the 1821 marriage. Both records directly establish the recorded mother name. P114’s older baptism/marriage use Marie-Élisabeth/Élisabeth; that adult-name identity remains qualified pending an additional bridge. No proven Isabelle alias is asserted."
     },
     {
       "id": "R111",
@@ -14716,11 +14730,12 @@
       "value": "20 August 1874, Saint-Charles",
       "source_ids": [
         "S01",
-        "S14"
+        "S14",
+        "S297"
       ],
-      "status": "Conflict",
+      "status": "Historical book claim contradicted by original baptism",
       "locator": "Printed p.469/PDF473",
-      "notes": "Chart and census supply alternatives. Original baptism needed."
+      "notes": "Retained for provenance. S297 records birth 30 July 1871 and baptism 31 July 1871, not 20 August 1874."
     },
     {
       "id": "C018",
@@ -14730,11 +14745,12 @@
       "field": "birth",
       "value": "1871",
       "source_ids": [
-        "S02"
+        "S02",
+        "S297"
       ],
-      "status": "Conflicting chart statement",
+      "status": "Chart year corroborated by original baptism",
       "locator": "David Alphonse Royer cell",
-      "notes": ""
+      "notes": "Exact date established separately by S297 as 30 July 1871."
     },
     {
       "id": "C019",
@@ -15468,6 +15484,57 @@
       "status": "Original baptism reviewed; adult identity supported by parent-pair comparison",
       "locator": "Saint-Jean-Deschaillons, 23 July 1762; upper-left baptism below Eustache Girou’s burial. FamilySearch collection 1321742, Baptêmes, mariages, sépultures 1756–1777, image 20 of 56. No act number assigned here.",
       "notes": "Full name Marie-Élisabeth Laliberté, daughter of Michel (surname abbreviated) and Catherine Mailhot. Exact birth date is not separately established. The Isabelle name in the 1821 son’s marriage remains qualified."
+    },
+    {
+      "id": "C068",
+      "person_ids": [
+        "P07",
+        "P17",
+        "P18"
+      ],
+      "field": "birth, baptism and named parents",
+      "value": "Born 30 July 1871; baptized 31 July 1871, Saint-Charles-de-Bellechasse",
+      "source_ids": [
+        "S297"
+      ],
+      "status": "Original record reviewed",
+      "locator": "Saint-Charles-de-Bellechasse, 31 July 1871, B51; left page, handwritten p.184. FamilySearch collection 1321742, 1865–1876 volume, image 97 of 192.",
+      "notes": "Recorded child David Alphonse Royer; parents Jean Royer and Zoé Brochu. Born la veille. The book date is retained as contradicted, not silently erased."
+    },
+    {
+      "id": "C069",
+      "person_ids": [
+        "P17",
+        "P18"
+      ],
+      "field": "census household and residence",
+      "value": "Jean and Zoé Royer with Jean, Anna, Joseph and Pierre, Saint-Charles, Bellechasse, 1871",
+      "source_ids": [
+        "S298",
+        "S287",
+        "S297"
+      ],
+      "status": "Strongly supported identification from original records",
+      "locator": "Québec, district 161 Bellechasse, subdistrict B Saint-Charles, division 2; nominal schedule, p.20, house 60, family 65, manuscript lines 8–13. FamilySearch image 529 of 685; indexed Zoé record M421-45K, Jean M421-45J.",
+      "notes": "Jean46, Zoé38, Jean13, Anna10, Joseph4, Pierre2. Matching family pattern supports identification. Maiden name and explicit household relationships absent; Alphonse not enumerated."
+    },
+    {
+      "id": "C070",
+      "person_ids": [
+        "P51",
+        "P113",
+        "P114"
+      ],
+      "field": "birth, baptism and recorded parents",
+      "value": "Born and baptized 2 February 1800, Saint-Édouard-de-Gentilly",
+      "source_ids": [
+        "S299",
+        "S300",
+        "S292"
+      ],
+      "status": "Original record reviewed; mother profile identity provisional",
+      "locator": "Saint-Édouard-de-Gentilly, 2 February 1800, handwritten p.65, upper right. FamilySearch collection 1321742, Index 1845–1876 / Baptêmes, mariages, sépultures 1784–1800 volume, image 267 of 297. No act number assigned here.",
+      "notes": "Recorded parents François Rivard dit Lavigne and Isabelle Roiroux dite Laliberté. S300 is a finding aid to the same event, not independent proof. P114 identification remains qualified."
     }
   ],
   "sources": [
@@ -17898,8 +17965,8 @@
       "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=25513&methode=consulter&type=pge",
       "locator": "Person 25513; Synthèse and other names. Baptism 13 December 1697 at Saint-Nicolas, Tournai; parents Thomas Cheval and Gilette Nève; death 13 December 1757 in Montréal.",
       "local_files": "",
-      "evaluation": "Government inventory citing DCB and archival records. Supports identity and historical aliases, not Darren’s entire descent. Its court-officer commission date of 23 December 1749 differs from DCB’s 23 September; that detail is not used.",
-      "accessed": "2026-12-02"
+      "evaluation": "Government inventory citing DCB and archival records. Supports identity and historical aliases, not Darren’s entire descent. Re-read 4 December 2026: it explicitly dates the court-officer commission to 23 December 1749. Published archival abstract S301 corroborates December; DCB S244 gives 23 September. December is better supported for narrative use, with the discrepancy retained and the original commission still unviewed.",
+      "accessed": "2026-12-04"
     },
     {
       "id": "S244",
@@ -17908,7 +17975,7 @@
       "url": "https://www.biographi.ca/en/bio/cheval_jacques_joseph_3E.html",
       "locator": "Dictionary of Canadian Biography, vol. 3, published 1974. Opening identity; marriage on 3 September 1725 to Marie-Renée Cousineau; second wife Geneviève Leduc. Cites the Saint-Laurent marriage record and Tournai Saint-Nicolas baptism of 13 December 1697.",
       "local_files": "",
-      "evaluation": "Corroborates two parents, baptism place/date and career. This is scholarly research, not an original act. The cited original 1697 and 1725 records were not viewed here. Career paragraphs and bibliography re-read in the French DCB on 4 December 2026. The September/December 1749 commission-date discrepancy is left open. The profile story omits an exact appointment date and makes no claim of a named battle.",
+      "evaluation": "Corroborates two parents, baptism place/date and career. This is scholarly research, not an original act. The cited original 1697 and 1725 records were not viewed here. Career paragraphs and bibliography re-read in the French DCB on 4 December 2026. The September/December 1749 commission-date discrepancy remains recorded: S243 and published archival abstract S301 support December, while this biography gives September. The story identifies December as better supported by those sources, with the original commission still needed. No named battle is claimed.",
       "accessed": "2026-12-02"
     },
     {
@@ -18440,6 +18507,56 @@
       "local_files": "assets/Marie-Elisabeth-Laliberte-Baptism-1762.jpg",
       "evaluation": "Marie-Élisabeth Laliberté is baptized 23 July 1762. Parents are Michel, whose surname is abbreviated, and Catherine Mailhot. The date is a baptism date; no exact birth date is adopted from this reading. The matching given names, parents and parish strongly support identification with the Élisabeth Roiroux dite Laliberté who marries François Rivard in 1783 (S295). The later Isabelle wording in S292 remains separately qualified. The full child name is visible in the body, while the margin abbreviates Marie. Godparents are not mapped to existing people. Full unchanged spread downloaded through the enabled FamilySearch Download control; BAnQ attribution.",
       "accessed": "2026-12-04"
+    },
+    {
+      "id": "S297",
+      "title": "David Alphonse Royer — original baptism, 1871",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-N9ZV-P?wc=HC3C-N38%3A19341401%2C19341402%2C13624603%26cc%3D1321742&cc=1321742&lang=en&i=96&groupId=1321742",
+      "locator": "Saint-Charles-de-Bellechasse, 31 July 1871, B51; left page, handwritten p.184. FamilySearch collection 1321742, 1865–1876 volume, image 97 of 192.",
+      "local_files": "assets/David-Alphonse-Royer-Baptism-1871.jpg",
+      "evaluation": "David Alphonse Royer is baptized 31 July 1871, born the previous day (30 July), legitimate child of Jean Royer, farmer, and Zoé Brochu of this parish. The full recorded name and both parents match the family identification and the 1855 marriage. This original corrects the book’s 20 August 1874 date and confirms the chart’s 1871 year. Later census ages and birth-date entries remain conflicting reports. Godparents Nicolas Gonthier and Angèle Gonthier are not mapped to existing nodes. Full unchanged spread downloaded through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S298",
+      "title": "Jean and Zoé Royer household — original 1871 census",
+      "type": "Original census image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6M84-ZV?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AM421-45K&action=view&cc=1554429&lang=en",
+      "locator": "Québec, district 161 Bellechasse, subdistrict B Saint-Charles, division 2; nominal schedule, p.20, house 60, family 65, manuscript lines 8–13. FamilySearch image 529 of 685; indexed Zoé record M421-45K, Jean M421-45J.",
+      "local_files": "assets/Jean-Zoe-Royer-Census-1871.jpg",
+      "evaluation": "The original 1871 schedule lists Jean Royer, farmer, 46; Zoé, 38; Jean, 13; Anna, 10; Joseph, 4; and Pierre, 2. They occupy household 65, inhabited house 60, manuscript page 20, lines 8–13, Saint-Charles, Bellechasse, division 2. The parent couple and four children’s names and ages strongly match the known family. This supports residence at Saint-Charles in 1871; Zoé’s maiden name and relationships are not explicitly stated in the schedule. Alphonse is absent, consistent with his July birth after census day; he receives no census checkmark from this page. Jean’s reported age is not used to replace his compiled birth date. The FamilySearch index’s line field differs from the manuscript row numbers, and its standardized Berthier locality is not adopted; the manuscript names Bellechasse/Saint-Charles. Full JPG downloaded through the enabled download dialog.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S299",
+      "title": "Alexis Rivard dit Lavigne — original baptism, 1800",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-XX18?wc=HCZK-N38%3A13624501%2C17108201%2C19725101%26cc%3D1321742&cc=1321742&lang=en&i=266&groupId=1321742",
+      "locator": "Saint-Édouard-de-Gentilly, 2 February 1800, handwritten p.65, upper right. FamilySearch collection 1321742, Index 1845–1876 / Baptêmes, mariages, sépultures 1784–1800 volume, image 267 of 297. No act number assigned here.",
+      "local_files": "assets/Alexis-Rivard-Lavigne-Baptism-1800.jpg",
+      "evaluation": "Alexis Rivard dit Lavigne is born and baptized 2 February 1800, legitimate son of François Rivard dit Lavigne, farmer, and Isabelle Roiroux dite Laliberté, both resident in this parish. The same parent pair and surname forms recur in Alexis’s 1821 marriage. The baptism resolves his 1799/1800 birth-year conflict. It repeats the recorded Isabelle form; identification with the older Marie-Élisabeth/Élisabeth profile P114 remains separately qualified. Godparents are not assigned to existing nodes. The body says born this day. Full unchanged spread downloaded through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S300",
+      "title": "Gentilly handwritten baptism index, 1800 — Alexis Rivard dit Lavigne",
+      "type": "Parish index finding aid reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-XHN9?wc=HCS9-YWL%3A13624501%2C17108201%2C19610601%26cc%3D1321742&cc=1321742&lang=en&i=20&groupId=1321742",
+      "locator": "Index 1785–1845, 1800 Baptêmes continuation, right page: Rivard dit Lavigne Alexis, folio 65. FamilySearch image 21 of 152.",
+      "local_files": "research-log/2026-12-04-birth-originals/Gentilly-Baptism-Index-1800.jpg",
+      "evaluation": "Finding aid points to the original S299, which was read independently at full resolution. The index is not an additional vital event or independent proof of parentage.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S301",
+      "title": "Jacques-Joseph Cheval — court-officer commission in the published archival inventory",
+      "type": "Published archival abstract; original commission unviewed",
+      "url": "https://www.patrimoinequebec.ca/Archive/BIBLIOTHEQUE/inventairedesordonnances3.pdf#page=147",
+      "locator": "Inventaire des ordonnances des intendants de la Nouvelle-France, volume III, printed p.137, PDF p.147: 23 December 1749 commission for Jacques-Joseph Cheval, replacing the deceased Courtin.",
+      "local_files": "",
+      "evaluation": "The searchable text of the published archival abstract was independently read on 4 December 2026. It dates the court-officer commission to 23 December 1749 and names Cheval and Courtin. The government heritage biography S243 gives the same date. These are finding aids and historical summaries, not two original appointments. DCB S244 gives the conflicting 23 September date; preserve that discrepancy until the original commission is read. The PDF page-image request failed, so no scan or full original transcription is claimed. No ancestor links or original-record checklist events are upgraded.",
+      "accessed": "2026-12-04"
     }
   ],
   "research_queue": [
@@ -18465,8 +18582,8 @@
         "P48"
       ],
       "record": "Gobeil donation of 31 January 1855",
-      "target": "Notary Louis-Zéphirin Rousseau; SGCF Fonds Marcel-Trudel document15293, four pages.",
-      "current_status": "Index only (S281); original and transcript unviewed. No purchase made.",
+      "target": "Notary Louis-Zéphirin Rousseau; SGCF Fonds Marcel-Trudel document15293, four pages. R2-11: A–K index pp.632 and 156; Geneviève appears under typo BOUCAHRD. Full four-page transcription and original minute identifier still required.",
+      "current_status": "Existing S281 finding aid only. Round-two request packet preserved unsent; no donation or transcript read. Index names alone do not identify donor, recipient or kinship and do not resolve Geneviève/Marguerite. No purchase made.",
       "purpose": "Establish identities and any stated family or property relationships."
     },
     {
@@ -18533,13 +18650,13 @@
     },
     {
       "id": "Q04",
-      "priority": "Highest",
+      "priority": "Reviewed",
       "person_ids": [
         "P07"
       ],
       "record": "Alphonse Royer baptism, about 1871–1874",
-      "target": "Saint-Charles-de-Bellechasse, Québec. New locality lead: Saint-Vital-de-Lambton, from the other-chat O04 findings.",
-      "current_status": "Book, chart and census dates conflict. Bounded Saint-Charles checks around August in 1871 (images 98–100), 1872 (image 114), and 1874 (145–146) did not locate the target. The 1901 year looks possibly 1872 on reread; no birth-year correction adopted without baptism. These checks are not an exhaustive parish search. Lambton 1871 images 22–24 were checked in this pass without an identified Alphonse baptism; this is a bounded nonmatch, not proof of absence. The indexed Alphonse Roy 1874 has no parentage evidence here. Joseph Royer’s reported 23 August 1882 church-record entry still needs the original before using it as a household bridge. Follow-up S294 now verifies Joseph’s death 23 August and burial 25 August 1882 at Lambton, naming deceased Jean Royer and Zoé Brochu. Use Lambton as a supported family-locality lead; Alphonse remains unverified.",
+      "target": "Saint-Charles-de-Bellechasse, 31 July 1871, B51; left page, handwritten p.184. FamilySearch collection 1321742, 1865–1876 volume, image 97 of 192.",
+      "current_status": "Completed as S297. David Alphonse Royer was born 30 July 1871 and baptized 31 July 1871, son of Jean Royer and Zoé Brochu. R013/R014 now have direct original support. Original 1871 family household also preserved as S298. Earlier August-only checks missed the July act; they do not establish absence.",
       "purpose": "Resolve David/Alphonse name, birth date and parents."
     },
     {
@@ -18635,8 +18752,8 @@
         "P03"
       ],
       "record": "Thomas’s death registration, notice or headstone",
-      "target": "Beaumont Saint-Vital cemetery and Alberta newspapers, 1975–1976.",
-      "current_status": "Book gives June 1976. Cemetery index gives 1975.",
+      "target": "Beaumont Saint-Vital cemetery and Alberta newspapers, 1975–1976. Official PAA death-index page confirms registration availability through 1976; inspect M 1973–1975 and request 1976 lookup if needed. https://www.provincialarchives.alberta.ca/how-to/find-birth-marriage-and-death-records/death-indexes . EPL obituary index and Saint-Vital burial ledger remain independent routes.",
+      "current_status": "Book June 1976 and cemetery-index 1975 remain unresolved. PAA availability statement independently read 4 December 2026; no matching registration, individual index entry, obituary or headstone photo obtained. Direct index-page retrieval returned HTTP 403 and was stopped; no alternate route probed. Registration availability is not date proof. Request drafts remain unsent.",
       "purpose": "Resolve death date with an original record or inscription."
     },
     {
@@ -18853,8 +18970,8 @@
       "person_ids": [],
       "source_url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivard_Alexis&pid=1145044",
       "locator": "FamilySearch, Gentilly 1801–1828, image 485, as reported by D. Bilodeau.",
-      "status": "Original image pending",
-      "notes": "Not inspected"
+      "status": "Original reviewed as S292",
+      "notes": "Original 9 October 1821 Gentilly marriage preserved; supersedes this stale pending label. See Q-LAV1821 and Q-ROIREAU-IDENTITY."
     },
     {
       "id": "Q032",
@@ -18890,7 +19007,7 @@
       ],
       "record": "Albert Lavigne–Hélène LeBlanc marriage and birth records",
       "target": "Reported 1902 marriage; compare the 1926 Albert/Nellie/Amanda household and 1901 LeBlanc family.",
-      "current_status": "Original 1926 household saved. Wife is named Nellie, age41; maiden name not given. Albert age55 differs from reported1869 birth. New finding aid puts Albert at Plessisville, rather than his father’s Gentilly. Saint-Calixte images 352–355 in the 1856–1876 volume were checked around September 1869 without a match. Reported birth date remains a lead, not disproved.",
+      "current_status": "Original 1926 household saved. Wife is named Nellie, age 41; maiden name not given. Albert age 55 differs from reported 1869 birth. New finding aid puts Albert at Plessisville, rather than his father’s Gentilly. Saint-Calixte images 352–355 in the 1856–1876 volume were checked around September 1869 without a match. Reported birth date remains a lead, not disproved. Follow-up: the 1871 indexed Albert Lavigne at Wolfestown (M4KF-NGM) belongs to Alexis/Angel; Albert Rivard at Yamachiche (M429-TTS) belongs to Evariste/Elizabeth. Neither is adopted. Name searches for Uldoric Lavigne/Rivard with 1820–1830 births returned no match; this is not proof of absence. A new visual check of Saint-Calixte image 353 shows September 1869 acts but no identified Albert. No birth date or parent edge upgraded.",
       "purpose": "Confirm the Nellie/Hélène alias and reconcile ages without treating a census as a vital registration."
     },
     {
@@ -19033,8 +19150,8 @@
         "P66"
       ],
       "record": "Tourneroche, Targer and Royer heirs estate inventory",
-      "target": "Paul Vachon, 26 June1688, published repertory vol.II p.81; BAnQ Québec CN301,S266.",
-      "current_status": "Handoff’s indexed lead, not a retrieved inventory. Contents, heirs, valuations and debts unknown.",
+      "target": "Paul Vachon, 26 June1688, published repertory vol.II p.81; BAnQ Québec CN301,S266. R2-07: printed p.81, PDF p.89; adjacent entries 25 June (Thibierge/Perot inventory) and 28 June (Gaulin marriage) are navigation aids only.",
+      "current_status": "Round-two report rechecked the published repertory, not the original inventory. Exact minute/piece, contents, heirs’ names, valuations and debts remain unknown. Request draft preserved unsent in the handoff; no new record event or ancestry upgrade.",
       "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
     },
     {
@@ -19066,8 +19183,8 @@
         "P460"
       ],
       "record": "Jacques-Joseph Cheval court and estate records",
-      "target": "DCB bibliography: Montréal audiences1739f110;1741ff43,76;1742f39;1744ff400,446; Danré de Blanzy18June/7August1743; inventory closure22June1743; Nouvelle-France judicial/notarial no2125; ordinance9July1749.",
-      "current_status": "Bibliography read; actual pleadings and inventory unviewed. Being a litigant does not establish wrongdoing. September/December1749 commission discrepancy remains open.",
+      "target": "DCB bibliography: Montréal audiences1739f110;1741ff43,76;1742f39;1744ff400,446; Danré de Blanzy18June/7August1743; inventory closure22June1743; Nouvelle-France judicial/notarial no2125; ordinance9July1749. R2-08: Danré de Blanzy fonds CN601,S108; keep 18 June and 7 August 1743 notarial acts separate from the 22 June judicial inventory closure. R2-09: commission in Ordonnances III p.137 and reported Insinuations p.255; identify each audience folio and legacy piece 2125 separately.",
+      "current_status": "R2-07–R2-12 reconciled. Independently re-read S243 and published archival abstract S301: 23 December 1749 is better supported; DCB’s September date retained pending the original. The 9 July 1749 shipping ordinance is contextual, not a personal appointment. Court cases and inventory contents remain unread; no wrongdoing inferred. No archival request sent.",
       "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
     },
     {
@@ -19144,8 +19261,8 @@
         "P18"
       ],
       "record": "Bounded Alberta newspaper searches",
-      "target": "Peel/Internet Archive: La Survivance1928–1967; Courrier de l’Ouest1905–1915; Bulletin; EPL obituary index. Windows: Adélard21Dec1934; Alphonse20Mar1955; Louise5Nov1923; Thomas/Amanda1929; Raymond/Anna1–21June1937; Alice27Nov1961.",
-      "current_status": "Dates are candidates or book leads unless otherwise sourced. No matching article or clipping has yet been retrieved. Use Zoria/Zoé; no Sophie alias.",
+      "target": "Peel/Internet Archive: La Survivance1928–1967; Courrier de l’Ouest1905–1915; Bulletin; EPL obituary index. Windows: Adélard21Dec1934; Alphonse20Mar1955; Louise5Nov1923; Thomas/Amanda1929; Raymond/Anna1–21June1937; Alice27Nov1961. R2-12 prioritizes Adélard 21 December 1934–7 January 1935 and David Alphonse 20 March–3 April 1955. EPL 1950–1982 coverage is a reported route for Alphonse; Adélard needs issue-level newspaper access. Suggested La Survivance dates are search priorities, not verified holdings.",
+      "current_status": "Dates are candidates or book leads unless otherwise sourced. No matching article or clipping has yet been retrieved. Use Zoria/Zoé; no Sophie alias. Round-two report found no matching notice and read no individual issues. Search extracts and collections are finding aids; no issue coverage or completed form search is asserted. Separate request packets retained unsent.",
       "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
     },
     {
@@ -19170,8 +19287,8 @@
         "P114"
       ],
       "record": "Isabelle in Alexis’s marriage versus Marie-Élisabeth/Élisabeth Roireau",
-      "target": "Retrieve Alexis’s own Gentilly/Bécancour baptism around 1799–1800; compare S292, S295 and S296. Sibling marriages reported 31 July 1810 Joseph/Julienne Roireau, 15 October 1811 Geneviève/Augustin Marchand, 8 February 1814 Charles/Cécile Baril. Mother’s reported Gentilly burial 3 May 1833, death 1 May.",
-      "current_status": "Round-two follow-up retrieved the original 1783 marriage and 1762 baptism. Matching parents support those two events. R110 remains qualified for the recorded Isabelle form in 1821. Other dates and sibling acts are compiled retrieval leads, not originals read here.",
+      "target": "S299: Alexis’s own Gentilly baptism 2 February 1800, p.65, image 267; compare recorded Isabelle Roiroux dite Laliberté in S299/S292 with S295–S296. Next close original: reported mother’s burial 3 May 1833, death 1 May, Gentilly; date not yet verified.",
+      "current_status": "Own baptism now retrieved and reviewed as S299, supported by handwritten index S300. Exact birth and baptism 2 February 1800 established. The act repeats Isabelle, rather than supplying an explicit Isabelle/Élisabeth bridge. R110 remains qualified.",
       "purpose": "Resolve the exact child-to-mother identity while preserving the recorded forms."
     },
     {

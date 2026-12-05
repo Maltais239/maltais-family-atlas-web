@@ -4,10 +4,10 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 4 December 2026
 
-- 515 people, 530 parent relationships and 296 cited sources.
+- 515 people, 530 parent relationships and 301 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 99 document images, including 60 original-record images (some are details or reproductions, not independent records).
+- 102 document images, including 63 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -83,3 +83,11 @@ Joseph Royer’s original Lambton burial S294 distinguishes death (23 August 188
 ## Roireau originals and round-two review — 4 December 2026
 
 Added the full original 1783 Deschaillons marriage of François Rivard dit Lavigne/Élisabeth Roireau and Marie-Élisabeth Laliberté’s 1762 baptism. Matching parents support those events and two parent links; the Isabelle wording in Alexis’s 1821 marriage stays qualified. The returned R2-01–R2-06 handoff is reconciled in the research queue with originals distinguished from abstracts, search extracts and unsent requests. See `research-log/2026-12-04-roireau-originals/review.md`.
+
+## Royer and Rivard birth originals — 4 December 2026
+
+Added David Alphonse Royer’s 1871 baptism, the Jean/Zoé Royer 1871 household and Alexis Rivard dit Lavigne’s 1800 baptism. Alphonse’s birth is corrected to 30 July 1871 and both parent links now have direct baptism evidence. Alexis’s original confirms birth and baptism 2 February 1800; his mother’s Isabelle/Marie-Élisabeth identity remains qualified. Albert’s search remains open. The handwritten Gentilly index is preserved as a finding aid, with no duplicate event. See `research-log/2026-12-04-birth-originals/review.md`.
+
+## Completed handoff integration — 4 December 2026
+
+Published the pending Royer/Rivard birth update after independently re-reading the saved originals. Reconciled R2-07–R2-12 into the research queue and preserved the full returned report. Added S301, a published archival abstract supporting Cheval’s December 1749 commission, with the September conflict retained. Updated Alphonse’s visible story and evidence note to reflect his verified baptism. No new people, parent links or primary-coverage checkmarks arise from the second handoff. See `research-log/2026-12-04-round2-completion/review.md`.

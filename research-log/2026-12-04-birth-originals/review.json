@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-04",
+  "version": "2026-12-04-birth-originals",
+  "baseline": "da9d11674494ae9799237da6a2717fb5386723cf",
+  "sources": [
+    {
+      "id": "S297",
+      "title": "David Alphonse Royer — original baptism, 1871",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-N9ZV-P?wc=HC3C-N38%3A19341401%2C19341402%2C13624603%26cc%3D1321742&cc=1321742&lang=en&i=96&groupId=1321742",
+      "locator": "Saint-Charles-de-Bellechasse, 31 July 1871, B51; left page, handwritten p.184. FamilySearch collection 1321742, 1865–1876 volume, image 97 of 192.",
+      "local_files": "assets/David-Alphonse-Royer-Baptism-1871.jpg",
+      "evaluation": "David Alphonse Royer is baptized 31 July 1871, born the previous day (30 July), legitimate child of Jean Royer, farmer, and Zoé Brochu of this parish. The full recorded name and both parents match the family identification and the 1855 marriage. This original corrects the book’s 20 August 1874 date and confirms the chart’s 1871 year. Later census ages and birth-date entries remain conflicting reports. Godparents Nicolas Gonthier and Angèle Gonthier are not mapped to existing nodes. Full unchanged spread downloaded through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S298",
+      "title": "Jean and Zoé Royer household — original 1871 census",
+      "type": "Original census image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6M84-ZV?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3AM421-45K&action=view&cc=1554429&lang=en",
+      "locator": "Québec, district 161 Bellechasse, subdistrict B Saint-Charles, division 2; nominal schedule, p.20, house 60, family 65, manuscript lines 8–13. FamilySearch image 529 of 685; indexed Zoé record M421-45K, Jean M421-45J.",
+      "local_files": "assets/Jean-Zoe-Royer-Census-1871.jpg",
+      "evaluation": "The original 1871 schedule lists Jean Royer, farmer, 46; Zoé, 38; Jean, 13; Anna, 10; Joseph, 4; and Pierre, 2. They occupy household 65, inhabited house 60, manuscript page 20, lines 8–13, Saint-Charles, Bellechasse, division 2. The parent couple and four children’s names and ages strongly match the known family. This supports residence at Saint-Charles in 1871; Zoé’s maiden name and relationships are not explicitly stated in the schedule. Alphonse is absent, consistent with his July birth after census day; he receives no census checkmark from this page. Jean’s reported age is not used to replace his compiled birth date. The FamilySearch index’s line field differs from the manuscript row numbers, and its standardized Berthier locality is not adopted; the manuscript names Bellechasse/Saint-Charles. Full JPG downloaded through the enabled download dialog.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S299",
+      "title": "Alexis Rivard dit Lavigne — original baptism, 1800",
+      "type": "Original parish-register image reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-XX18?wc=HCZK-N38%3A13624501%2C17108201%2C19725101%26cc%3D1321742&cc=1321742&lang=en&i=266&groupId=1321742",
+      "locator": "Saint-Édouard-de-Gentilly, 2 February 1800, handwritten p.65, upper right. FamilySearch collection 1321742, Index 1845–1876 / Baptêmes, mariages, sépultures 1784–1800 volume, image 267 of 297. No act number assigned here.",
+      "local_files": "assets/Alexis-Rivard-Lavigne-Baptism-1800.jpg",
+      "evaluation": "Alexis Rivard dit Lavigne is born and baptized 2 February 1800, legitimate son of François Rivard dit Lavigne, farmer, and Isabelle Roiroux dite Laliberté, both resident in this parish. The same parent pair and surname forms recur in Alexis’s 1821 marriage. The baptism resolves his 1799/1800 birth-year conflict. It repeats the recorded Isabelle form; identification with the older Marie-Élisabeth/Élisabeth profile P114 remains separately qualified. Godparents are not assigned to existing nodes. The body says born this day. Full unchanged spread downloaded through the enabled FamilySearch Download control; BAnQ attribution.",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "S300",
+      "title": "Gentilly handwritten baptism index, 1800 — Alexis Rivard dit Lavigne",
+      "type": "Parish index finding aid reviewed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-XHN9?wc=HCS9-YWL%3A13624501%2C17108201%2C19610601%26cc%3D1321742&cc=1321742&lang=en&i=20&groupId=1321742",
+      "locator": "Index 1785–1845, 1800 Baptêmes continuation, right page: Rivard dit Lavigne Alexis, folio 65. FamilySearch image 21 of 152.",
+      "local_files": "research-log/2026-12-04-birth-originals/Gentilly-Baptism-Index-1800.jpg",
+      "evaluation": "Finding aid points to the original S299, which was read independently at full resolution. The index is not an additional vital event or independent proof of parentage.",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "checksums": {
+    "assets/David-Alphonse-Royer-Baptism-1871.jpg": "ce062d07bc0ae0361a003d8156362c65d87b6d8fefa0d186a0d3e2621fced5d6",
+    "assets/Jean-Zoe-Royer-Census-1871.jpg": "98f3ad1c78fb5c40b8fca33c9f3fc2114c453d8a6c1a5d4589158775346564e9",
+    "assets/Alexis-Rivard-Lavigne-Baptism-1800.jpg": "eb9169d00d80ffbe1dfe3da864508cc6307366da183909e739103617c6255162",
+    "research-log/2026-12-04-birth-originals/Gentilly-Baptism-Index-1800.jpg": "cddf9ae8912a15b20b0c7e279a6789a57fcacaaa34d6ecd41009646f7e2bb6c9"
+  },
+  "new_people": [],
+  "new_relationships": [],
+  "upgraded_relationships": [
+    "R013",
+    "R014"
+  ],
+  "qualified_relationships": [
+    "R110"
+  ],
+  "birth_corrections": {
+    "P07": "30 July1871",
+    "P51": "2 February1800"
+  },
+  "unresolved": [
+    "Albert Lavigne baptism and parentage",
+    "Alphonse1881 household",
+    "Isabelle/Marie-Élisabeth adult identity bridge"
+  ]
+}
