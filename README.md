@@ -4,10 +4,10 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 5 December 2026
 
-- 525 people, 540 parent relationships and 315 cited sources.
+- 525 people, 540 parent relationships and 317 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 107 document images, including 68 original-record images (some are details or reproductions, not independent records).
+- 110 document images, including 71 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -105,3 +105,9 @@ Added the full original 7 March 1794 baptism, S311. It states birth that day and
 ## Round 3 retrieval review — 5 December 2026
 
 Reconciled all eight returned research tasks and preserved the full report. Independently checked the1783Malteste compilation, FrançoisRivard’s first-spouse profile and EdmondSt-Jacques’s collateral baptism locator. Improved direct-line retrieval targets, alternate surnames and date conflicts are labelled as leads. No target original was supplied or newly reviewed, no person or parent edge added, and no original checklist count changed. FamilySearch redirected the1783image anchor to sign-in; original review awaits restored access. See `research-log/2026-12-05-round3-review/review.md`.
+
+## Direct Maltais marriages — 5 December 2026
+
+Added the complete original marriages of Jean-Marie Maltais/Marie-Charlotte Dallaire (7 July 1783, S316) and François Malteste/Marguerite Hervey (8 February 1814, S317, two spreads). Both acts name all four parents. Eight existing parent links now have original support, continuing the documented Joseph → François → Jean-Marie → Jean-Baptiste line. No person or parent edge is added. The separate birth-date conflicts remain unresolved. The document reader, source checklist and offline manifest include all three unchanged JPEGs.
+
+FamilySearch access was available in this session. The earlier sign-in status is historical. The 1783 target is image 145 of 651; the 1814 opening and continuation are images 570–571 of 623. The 1783 navigation anchor 147 is a different spread, and the 1813 Pierre Malteste/Marie Boul[e]y marriage at image 556 is excluded. See `research-log/2026-12-05-maltais-marriages/review.md`.

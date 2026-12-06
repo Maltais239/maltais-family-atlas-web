@@ -1,0 +1,24 @@
+{
+  "version": "2026-12-05-maltais-marriages",
+  "people": 525,
+  "parent_links": 540,
+  "sources": 317,
+  "document_images": 110,
+  "original_record_images": 71,
+  "checklist_events": 54,
+  "people_with_original": 78,
+  "own_event_counts": {
+    "birth": 13,
+    "marriage": 26,
+    "death": 2,
+    "census": 22
+  },
+  "new_original_events": 2,
+  "new_original_files": 3,
+  "qualified_parent_ids": [
+    "P38",
+    "P114"
+  ],
+  "preserved_baseline_people_edges_and_vital_dates": true,
+  "all_checks_passed": true
+}

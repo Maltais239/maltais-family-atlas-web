@@ -1,0 +1,26 @@
+[
+  {
+    "file": "Jean-Marie-Maltais-Charlotte-Dallaire-Marriage-1783.jpg",
+    "sha256": "a2b2fb0839597ca1ab8825d3fb3cb24da7dd6bfdad976bf9d9bbc55f46a33742",
+    "size_bytes": 720046,
+    "source_url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-39JJ-5?cc=1321742&wc=9RLJ-MNR%3A21622301%2C21622302%2C21992701&lang=en&i=144&groupId=1321742",
+    "viewer_image": 145,
+    "acquisition": "FamilySearch enabled Download control; complete unchanged JPEG"
+  },
+  {
+    "file": "Francois-Maltais-Marguerite-Harvey-Marriage-1814.jpg",
+    "sha256": "b6bdc8376a32edbfbf5f2c70c8381e3732830e55e28921bb0c4a653c33617686",
+    "size_bytes": 1116136,
+    "source_url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-3JKX?wc=HCGB-829%3A15004701%2C15004702%2C18508603%26cc%3D1321742&cc=1321742&lang=en&i=569&groupId=1321742",
+    "viewer_image": 570,
+    "acquisition": "FamilySearch enabled Download control; complete unchanged JPEG"
+  },
+  {
+    "file": "Francois-Maltais-Marguerite-Harvey-Marriage-1814-Continuation.jpg",
+    "sha256": "7f481ad769b6fa9825aa90f0a503ad879165d654005b73238f327733ec30299b",
+    "size_bytes": 1111179,
+    "source_url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-3JXW?wc=HCGB-829%3A15004701%2C15004702%2C18508603%26cc%3D1321742&cc=1321742&lang=en&i=570&groupId=1321742",
+    "viewer_image": 571,
+    "acquisition": "FamilySearch enabled Download control; complete unchanged JPEG"
+  }
+]

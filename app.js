@@ -773,7 +773,7 @@
     return [...originals,...candidates,...transcripts].join('') || '<span class="coverage-missing"><span aria-hidden="true">□</span> Not saved</span>';
   }
   function checklistNext(row) {
-    const queued=DATA.research_queue.filter(task=>!['Q09','Q10'].includes(task.id)&&(task.person_ids || []).includes(row.id)).sort((a,b)=>(a.priority==='Highest'?0:1)-(b.priority==='Highest'?0:1));
+    const queued=DATA.research_queue.filter(task=>!task.completed&&!['Q09','Q10'].includes(task.id)&&(task.person_ids || []).includes(row.id)).sort((a,b)=>(a.priority==='Highest'?0:1)-(b.priority==='Highest'?0:1));
     if(queued.length)return queued.slice(0,2).map(task=>task.record);
     const tasks=[];
     if(!row.found.birth.length)tasks.push('Own birth or baptism image');
