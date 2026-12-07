@@ -1,0 +1,306 @@
+{
+  "review_date": "2026-12-06",
+  "archive": "Archives departementales d’Ille-et-Vilaine",
+  "register": "Combourg 1728 BMS, collection communale",
+  "image_identifier": "FRAD35_80_10NUM_35085_00137_0003",
+  "source_directory": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/",
+  "source_viewer": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003.html",
+  "properties": {
+    "width": 1977,
+    "height": 1614,
+    "tile_size": 256,
+    "level": 3
+  },
+  "preparation": "Public Zoomify tiles at original maximum supplied resolution, pasted at exact coordinates into a lossless PNG. No retouching, cropping or resizing. This is a tile reconstruction, not an archive-provided whole-image download.",
+  "scan": {
+    "file": "../../assets/Combourg-Jean-Marie-Malteste-Baptism-1728-Candidate.png",
+    "sha256": "e0405796d5e64f076ef1b59fee2bd98b5e3eeb41f2a77dcd6a80d5442057dc74"
+  },
+  "tiles": [
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-0-0.jpg",
+      "bytes": 6496,
+      "sha256": "357329e658a182a4db204ad5aef7a2aa463e77cf7e11fc5e4199e3603bc35cf6"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-0-1.jpg",
+      "bytes": 8551,
+      "sha256": "d3f51e18e042bcfdb6d6fd1e0f6a7841d0ce4b49649ca8929ec4beb7b82d999f"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-0-2.jpg",
+      "bytes": 7990,
+      "sha256": "c9dfac698486d7fe0c79e0811eeccc7d7c91d854763021d142c6ef2072460ce5"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-0-3.jpg",
+      "bytes": 7577,
+      "sha256": "d3f6597a575c8ca663e1cac71c3bf58f2481cfa6d976820672d0370d0a91e44a"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-0-4.jpg",
+      "bytes": 8443,
+      "sha256": "91badb7d12c20062be7fd275f9e8b1401be465741528cd73533fea9437999773"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-0-5.jpg",
+      "bytes": 7653,
+      "sha256": "1520df13f325b706b9b1cd9c03dd5445b83818515c9498e4e4943c9fcc76bb71"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-0-6.jpg",
+      "bytes": 2897,
+      "sha256": "3869f58cd74ba6b59624f64ca3fdaf43149a3d34657fca717da3dca243adac39"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-1-0.jpg",
+      "bytes": 8207,
+      "sha256": "ef3c86dee667c3742a4a32ebd165f42f48f8b5ec30315c648aeca9a04475ea79"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-1-1.jpg",
+      "bytes": 10561,
+      "sha256": "401f914febf996dc58965ad75799177407ced6fcf4c6bbd20cfe00a3becd2441"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-1-2.jpg",
+      "bytes": 9405,
+      "sha256": "3f26eb1a6f948016157a0bc4171f30d1f3185b842854cce239e52c1d2b5329cf"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-1-3.jpg",
+      "bytes": 8799,
+      "sha256": "dfd3b4c965418781182d9bc4a1903064ef5d7e91eb76aab6147d2e0bbb801a43"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-1-4.jpg",
+      "bytes": 9174,
+      "sha256": "1980790273fd5878ffc2b15d3fd8d030ec691c6de6d9344b1ede1ca8681cb408"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-1-5.jpg",
+      "bytes": 8782,
+      "sha256": "b641051494a58a1d9640cd55d072de4a115f37766f2d3ff34d9ec53746ebcd00"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-1-6.jpg",
+      "bytes": 2598,
+      "sha256": "8d25a8f99078d0daa8ebbae4f9ea8dcf0df0d88e9cf11e9b05b40d6838c6433d"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-2-0.jpg",
+      "bytes": 8628,
+      "sha256": "d22a733d2d314125b62b05230b062e56d5f75f1e6b6f62d028388a35b24b3799"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-2-1.jpg",
+      "bytes": 9612,
+      "sha256": "c3ff4dd60f10468f9b8b968509d7d8a09563afff5413b8cd572f4eb2481a392a"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-2-2.jpg",
+      "bytes": 10564,
+      "sha256": "5d9acf4c37e6e0c808b9998940b56023da0043d17955e86e72fff85e918f1ec9"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-2-3.jpg",
+      "bytes": 9776,
+      "sha256": "f7044a80e2abf783c94002006fb3aa1c8b2c6825084194acd1056431ae9a219c"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-2-4.jpg",
+      "bytes": 9021,
+      "sha256": "779aaef9791c48fd9594805668d3ba46fe48cac88171a5244cf13ce8334941f1"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-2-5.jpg",
+      "bytes": 8772,
+      "sha256": "89c14e24fc8c8eb0388afa1df4573967182d37e50ac5edba904d62d93abc8b21"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-2-6.jpg",
+      "bytes": 2721,
+      "sha256": "ff2f8caa9eb9e82d3b4827acbb5a98056df50c413d45a536463a8ba1ccc67135"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-3-0.jpg",
+      "bytes": 8041,
+      "sha256": "7f2de678dae2f26b88d59452ee736594affaddc2885c8bb3518b8a47501d797a"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-3-1.jpg",
+      "bytes": 7129,
+      "sha256": "007a71f0c17c36c078e2732aa0d8d76b3c510847b930cf77447b5d92fcda8b26"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-3-2.jpg",
+      "bytes": 9186,
+      "sha256": "c9c4edcc800a0c8df73b83716dc961b2c5bef015a1401682cf1f834514359a9a"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-3-3.jpg",
+      "bytes": 8934,
+      "sha256": "774339c51c7a0f67108da84e6fe3113f4b61d0a0fc22e48b1162eb6291b64001"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-3-4.jpg",
+      "bytes": 7813,
+      "sha256": "e9a7f2126cfa24e86b6b56b8abcdf498245a06ba85fb6e7ad2b5ede5c5acea79"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-3-5.jpg",
+      "bytes": 7250,
+      "sha256": "4822d23e7eeaea5dba854f8e4bc16d1ab987a0e87b5a857a6e92d1daffefc350"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-3-6.jpg",
+      "bytes": 2669,
+      "sha256": "e7d10bcc9c8fcc9459ac9331a28a30f5289426601f2a9c899c51ae777c43c148"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-4-0.jpg",
+      "bytes": 11778,
+      "sha256": "3d9ce50b54f906eb1eab684bc5a46f5304dc355008de9e3b142133f32e4ffbfd"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-4-1.jpg",
+      "bytes": 11519,
+      "sha256": "4135c99ff4f536c10a06f878e5a8b7d7432bd37cd82eefc91429c049fb51950f"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-4-2.jpg",
+      "bytes": 12007,
+      "sha256": "f056a34568b88a64cb5b1824f20419008f67f9ca9bf86f805e4dbe9e0f9ffadf"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-4-3.jpg",
+      "bytes": 9500,
+      "sha256": "d4d7956e7c2b406979337ecb43c0d3dd99ef5940e1ffba8b264d37421b243cc9"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-4-4.jpg",
+      "bytes": 11751,
+      "sha256": "09e97fd377c75185b01b528a8c195336d31feffb5cf6597935c3ccf41afef68d"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-4-5.jpg",
+      "bytes": 9160,
+      "sha256": "0cfe58b76b532704204a8cc0c127306fc99f92efce60fa5433dd4424d2ac49ca"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-4-6.jpg",
+      "bytes": 2254,
+      "sha256": "ab82013364dada4d2c86dc9d6b9ac3f654cd87ac62f3b88d2916cedb255cf360"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-5-0.jpg",
+      "bytes": 11738,
+      "sha256": "611add5919a00ecaef1d6cfaaba98a76af471294b32b2dbe07369e2a6e80c91e"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-5-1.jpg",
+      "bytes": 11553,
+      "sha256": "963c7d42d85cb4cca8371bf320b1d9740e7ae06c44867e937bdc67abf135a1f7"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-5-2.jpg",
+      "bytes": 10468,
+      "sha256": "4abf23397c3a55373c971ad741b09699d2301a9500257f53431e400c6732bf0a"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-5-3.jpg",
+      "bytes": 11175,
+      "sha256": "5b412eccbd3a9db8682133980d17be4aa6489f68e2fef1b25dfc29d4f19fcfd6"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-5-4.jpg",
+      "bytes": 11787,
+      "sha256": "07b8cab21d79a440ba5207aea8bdcfec14bc66beb6d5b050df341e7561e60084"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-5-5.jpg",
+      "bytes": 9313,
+      "sha256": "c4b940288207d8c1f8f474d2019abc06283fc162f31d889f623d83f19ac17fd3"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-5-6.jpg",
+      "bytes": 2156,
+      "sha256": "1a2381f152f8162355b14e03440ba93be4b8fbab9acd627ed02faecd4904db0e"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-6-0.jpg",
+      "bytes": 8004,
+      "sha256": "f3109575975545c31bde60283e69cee941a3b55feed734d565185c2b3b1af357"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-6-1.jpg",
+      "bytes": 11563,
+      "sha256": "8ecf7e8fa12f2e7da50f4ae8daed09ef7ceb73468ea51f53e938c24f707dce4d"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-6-2.jpg",
+      "bytes": 11792,
+      "sha256": "7d3cc41505bc63410b4902f833ef814183ac0944d9436c168b113489f4232ff6"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-6-3.jpg",
+      "bytes": 10892,
+      "sha256": "d5c70d8afba75cfa577ce4737522db40bf311fa419094879c3e43d798edea937"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-6-4.jpg",
+      "bytes": 12801,
+      "sha256": "cc5620c897f6391c0373ec564c509a07fc72f8cb6c2161a9c80469be68252c43"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-6-5.jpg",
+      "bytes": 8323,
+      "sha256": "84eb40bd60804e489a10563767231cf5e1dd69474413a9962c55d63c743ff508"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-6-6.jpg",
+      "bytes": 2216,
+      "sha256": "30baf05436b04bb906f961955e50834671c78b4d01f747e0b83cd4e1f57776a5"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-7-0.jpg",
+      "bytes": 5899,
+      "sha256": "ae41c81aeb0ff51ce2e8ecec10de8943c1e9e5ab4ed20d2b680407ce749ad988"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-7-1.jpg",
+      "bytes": 7083,
+      "sha256": "637f9b1725bcc2841cdee402c63c84cad14b82aef0f96a46287fbd58d5c6e59e"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-7-2.jpg",
+      "bytes": 6601,
+      "sha256": "4bda9d1f070f292ab690d978f66ba40f53325e112d144a066c672d8c12ad398f"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-7-3.jpg",
+      "bytes": 6576,
+      "sha256": "653871390391850a171a0f7476469ce79e51854ff28b24306470895d3bec8d16"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-7-4.jpg",
+      "bytes": 7685,
+      "sha256": "f8eb473646a4d08dfd265fc1673b211e298d9abf19ec1130ef53d20d683f8dd8"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-7-5.jpg",
+      "bytes": 6111,
+      "sha256": "479df168632ab08e3f45524680d7fb329baaa0e5379350e782268c51ca61d26b"
+    },
+    {
+      "url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003/TileGroup0/3-7-6.jpg",
+      "bytes": 1818,
+      "sha256": "d7ab1276593a57d5a67b6600a783233f6d3373bc9ed8030b838a924c409c61ab"
+    }
+  ],
+  "reuse_review": {
+    "date": "2026-12-06",
+    "url": "https://archives.ille-et-vilaine.fr/vos-recherches-dans-les-archives/consultation-en-salle-de-lecture/reutiliser-des-documents",
+    "finding": "Ordinary public archival information is freely reusable with archive and reference credit. Full tile reconstruction credited and described; no retouching."
+  }
+}

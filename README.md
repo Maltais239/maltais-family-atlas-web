@@ -2,12 +2,12 @@
 
 Family history for Darren Maltais, built around Raymond St. Jacques and Anna Marie Royer, Thomas Maltais and Amanda Lavigne, and their extended families.
 
-## Current edition — 5 December 2026
+## Current edition — 6 December 2026
 
-- 527 people, 542 parent relationships and 321 cited sources.
+- 527 people, 542 parent relationships and 326 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 114 document images, including 74 original-record images (some are details or reproductions, not independent records).
+- 118 document images, including 76 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -117,3 +117,11 @@ FamilySearch access was available in this session. The earlier sign-in status is
 S318 preserves the complete13November1753Malteste/Gagnon marriage. It names François Nicolas Malteste and Marie Anne Roland, of Saint-Hilaire, Poitiers, as the groom’s parents, and Joseph Gagnon/Marie Magdeleine Tremblay as the bride’s parents. Two existing French parent links now have original support; two newly documented Gagnon parents add P526/P527 and R541/R542, with no invented vital dates. Saint-Hilaire is parish affiliation, not independently established birthplace.
 
 The11May1756baptism S319 names the right parent couple and birth the previous day, but the child’s given name is damaged. The later index S320 writes Malteste Jos. Identification with adult Jean-Marie therefore remains unresolved; P67 receives no verified own-birth checkmark. S321 separately preserves Jean-Baptiste’s same-day witness signature at the Martel/Gagnon wedding. See `research-log/2026-12-05-maltais-1753/review.md`.
+
+## Round4 review — 6 December 2026
+
+Two French originals are now preserved as candidate associations: Jean Marie Malteste’s1728Combourg baptism and the1720Saint-Étienne wedding of François Malteste and Marie-Françoise Rolland. No person is renamed, no earlier parent link is promoted, and neither candidate creates a verified own-event checkmark. The Canadian1783marriage already had the correct Saint-Louis-de-l’Isle-aux-Coudres locator.
+
+The1756given name is described as blank or illegible, with omission versus deterioration unresolved. A four-event comparison connects the later6Vindex group to manuscriptp.43 without identifying the physical copy. Two complete Tanguay pages preserve an older derivative Jean-Marie attribution. The SGQ exchange listing and official Panet collection CN301,S205 are recorded as finding aids; the29May and2June1784original minutes remain unread.
+
+The atlas has527people,542parent links,326sources and118document images. Own-event coverage remains unchanged. The French record readings, source-image hashes, provenance and validation are in `research-log/2026-12-06-round4/` and `research-log/2026-12-06-combourg-1728/`.

@@ -1,0 +1,22 @@
+{
+  "version": "2026-12-06-round4-reviewed",
+  "baseline": "e9ff22b5a112d817754a5893209075aa77b137d4",
+  "people": 527,
+  "parent_links": 542,
+  "sources": 326,
+  "document_images": 118,
+  "original_record_images": 76,
+  "checklist_events": 61,
+  "own_event_counts": {
+    "birth": 13,
+    "marriage": 28,
+    "death": 2,
+    "census": 22
+  },
+  "all_people_names_vital_dates_aliases_preserved": true,
+  "all_parent_links_and_statuses_preserved": true,
+  "candidate_french_records_not_promoted": true,
+  "tanguay_not_counted_as_original": true,
+  "original_poitiers_jpeg_unchanged": true,
+  "all_checks_passed": true
+}

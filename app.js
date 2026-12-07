@@ -98,7 +98,7 @@
   const EVENTS = [
     {year:1634,id:'P65',title:'Jean Royer’s baptism',detail:'29 March · Saint-Cosme-en-Vairais, France',review:true},
     {year:1663,id:'P65',title:'Jean Royer and Marie Targer marry',detail:'22 November · Château-Richer · Fichier Origine',review:true},
-    {year:1728,id:'P69',title:'Jean-Baptiste Malteste is born',detail:'18 January · Combourg, France · researched article',review:true},
+    {year:1728,id:'P69',title:'Jean-Marie Malteste’s French baptism',detail:'Born 18 January · baptized 20 January · Combourg · immigrant identity under review',review:true},
     {year:1753,id:'P69',title:'Jean-Baptiste and Marie-Josephte marry',detail:'13 November · Les Éboulements',review:true},
     {year:1881,id:'P08',title:'Marie-Louise Lessard is born',detail:'13 August · Saint-Joachim · original baptism'},
     {year:1894,id:'P15',title:'The Vallée family arrives in Beaumont',detail:'Journey described in the Beaumont history'},
@@ -118,7 +118,7 @@
     {id:'quebec',name:'Bagotville',region:'Québec',lon:-70.885,lat:48.344,marker:'Québec',people:['P03','P09','P10','P21','P22','P23','P24'],text:'Thomas’s 1899 baptism and Adélard and Alice’s 1895 marriage were found in the Saint-Alphonse-de-Liguori parish registers.'},
     {id:'joachim',name:'Saint-Joachim',region:'Québec',lon:-70.86,lat:47.055,people:['P08','P19','P20'],text:'Marie-Louise Lessard’s original baptism names David Lessard and Marie-Henriette Paré and states her birth on 13 August 1881.'},
     {id:'wisconsin',name:'New Richmond',region:'Wisconsin',lon:-92.535,lat:45.123,marker:'Wisconsin',people:['P06','P15','P16'],text:'Nellie’s census entry records an American birthplace. New Richmond is a specific Wisconsin lead from the community genealogy. Her birth and her parents’ marriage records remain research targets.',review:true},
-    {id:'combourg',name:'Combourg',region:'France',lon:-1.752,lat:48.408,marker:'France',people:['P69','P70','P71','P72'],text:'A researched article traces the Maltais pioneer Jean-Baptiste Malteste to Combourg. The intervening generations connecting Darren’s family to him remain provisional.',review:true},
+    {id:'combourg',name:'Combourg',region:'France',lon:-1.752,lat:48.408,marker:'France',people:['P69','P70','P71','P72'],text:'The original Combourg baptism names Jean-Marie Malteste, born18January and baptized20January1728. Its connection to the Canadian Jean-Baptiste awaits the original1784notarial name-change evidence.',review:true},
     {id:'rochelle',name:'La Rochelle',region:'France',lon:-1.15,lat:46.16,people:['P66'],text:'Fichier Origine identifies Marie Targer’s birth at La Rochelle in 1642. Her connecting Royer generations remain provisional.',review:true},
     {id:'cosme',name:'Saint-Cosme-en-Vairais',region:'France',lon:.46,lat:48.273,people:['P65'],text:'Fichier Origine records Jean Royer’s 1634 baptism here. Each intervening Royer generation still needs its parish-record check.',review:true}
   ];

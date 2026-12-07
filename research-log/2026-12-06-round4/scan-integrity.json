@@ -1,0 +1,45 @@
+[
+  {
+    "file": "Combourg-Jean-Marie-Malteste-Baptism-1728-Candidate.png",
+    "bytes": 4042472,
+    "sha256": "e0405796d5e64f076ef1b59fee2bd98b5e3eeb41f2a77dcd6a80d5442057dc74",
+    "source_id": "S322",
+    "acquisition": "Lossless full-resolution assembly of56official public Zoomify tiles; no retouching/cropping/resizing",
+    "source_url": "https://archives-en-ligne.ille-et-vilaine.fr/LOT8A/Etat_civil/085-COMBOURG/COMBOURG_1728_BMS_COMMUNE/FRAD35_80_10NUM_35085_00137_0003.html",
+    "credit": "Archives départementales d’Ille-et-Vilaine,FRAD35_80_10NUM_35085_00137_0003",
+    "reuse_url": "https://archives.ille-et-vilaine.fr/vos-recherches-dans-les-archives/consultation-en-salle-de-lecture/reutiliser-des-documents"
+  },
+  {
+    "file": "Poitiers-Francois-Malteste-Marie-Francoise-Rolland-Marriage-1720-Candidate.jpg",
+    "bytes": 1046474,
+    "sha256": "a0a0c07c014151574d65aabfb12cd9b7939fa1aa5f0aff881fdbdd589093033a",
+    "source_id": "S323",
+    "acquisition": "Unchanged supplied archive original-download JPEG",
+    "source_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta1681b98ca142b65d/daogrp/0/49?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta1681b98ca142b65d%2Fcanvas%2F0%2F49",
+    "original_sha256": "a0a0c07c014151574d65aabfb12cd9b7939fa1aa5f0aff881fdbdd589093033a",
+    "credit": "Archives départementales de la Vienne,Poitiers,Saint-Etienne,collection communale3226,vue49/141,FRAD086_5MI_01060_1181.JPG",
+    "rights": "Etalab2.0; displayed notice personally checked"
+  },
+  {
+    "file": "Tanguay-Malteste-Family-p479.png",
+    "bytes": 238381,
+    "sha256": "7db81b1143ff7298b8989a3a1fbf81d26663f2c246bcd9fce53b0687f3c51492",
+    "source_id": "S325",
+    "acquisition": "Whole printed page rendered with pdftoppm at150dpi; not an original register",
+    "pdf_page": 93,
+    "printed_page": 479,
+    "source_url": "https://bowergenealogy.ca/resources/DGFC/Vol%205%20-%20387-498%20Letpheneens-Marcheterre.pdf",
+    "source_pdf_sha256": "39552d4daf249c6d2c1dc2e6e9333fea6eb0ad4a7e5c19c135b88b9f128b4207"
+  },
+  {
+    "file": "Tanguay-Malteste-Family-p480.png",
+    "bytes": 185588,
+    "sha256": "8f4bae32ef69f90397dff8973a32db683ed2dbca9032f6d70e0c007bfdbc555d",
+    "source_id": "S325",
+    "acquisition": "Whole printed page rendered with pdftoppm at150dpi; not an original register",
+    "pdf_page": 94,
+    "printed_page": 480,
+    "source_url": "https://bowergenealogy.ca/resources/DGFC/Vol%205%20-%20387-498%20Letpheneens-Marcheterre.pdf",
+    "source_pdf_sha256": "39552d4daf249c6d2c1dc2e6e9333fea6eb0ad4a7e5c19c135b88b9f128b4207"
+  }
+]
