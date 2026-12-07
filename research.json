@@ -1,6 +1,6 @@
 {
   "project": "Maltais, St. Jacques, Royer and Lavigne family research",
-  "version": "2026-12-05-maltais-marriages",
+  "version": "2026-12-05-maltais-1753",
   "as_of": "2026-12-05",
   "scope": "Family archive with direct ancestors, captioned wider-family photographs, and five extended father-to-father lines. Compiled connections remain provisional.",
   "root_person_ids": [
@@ -1144,10 +1144,10 @@
       "id": "P67",
       "name": "Jean-Marie Maltais",
       "branch": "Maltais",
-      "birth_display": "10 May 1756, community",
+      "birth_display": "10 May 1756, disputed baptism attribution",
       "death_display": "11 November 1837, community",
       "aliases": "Jean-Marie Malteste",
-      "notes": "Named as François’s father Jean Marie Malteste in the original 1814 marriage S317. His own 7 July 1783 original marriage S316 records Jean Marie Maltais, son of Jean Baptiste Maltais and Marie Joseph[e] Gagnon, marrying Marie Charlotte Dallaire. The adult marriage and matching spouse link him to the parent named in 1814. No exact birth date or age is supplied: circa 1754 and reported 10 May 1756 birth / 11 May baptism remain competing leads. S314 reports death 9 November and burial 11 November 1837; neither event is independently reviewed.",
+      "notes": "Named as François’s father Jean Marie Malteste in the original 1814 marriage S317. His own 7 July 1783 original marriage S316 records Jean Marie Maltais, son of Jean Baptiste Maltais and Marie Joseph[e] Gagnon, marrying Marie Charlotte Dallaire. The adult marriage and matching spouse link him to the parent named in 1814. No exact birth date or age is supplied: circa 1754 and reported 10 May 1756 birth / 11 May baptism remain competing leads. S314 reports death 9 November and burial 11 November 1837; neither event is independently reviewed. The retrieved 11 May 1756 original S319 names the correct parent couple and says born the previous day, but the child’s given name is damaged. Later parish index S320 gives Malteste Jos., not a legible Jean-Marie. Retain the former 10 May 1756 date as disputed attribution, not a newly verified birth. The circa-1754 lead is not settled. A clear duplicate or independent name bridge is required.",
       "source_ids": [
         "S26",
         "S27",
@@ -1155,7 +1155,9 @@
         "S313",
         "S314",
         "S316",
-        "S317"
+        "S317",
+        "S319",
+        "S320"
       ]
     },
     {
@@ -1183,12 +1185,15 @@
       "birth_display": "18 January 1728, research article",
       "death_display": "19 May 1801, compiled",
       "aliases": "Jean-Marie Malteste",
-      "notes": "Jean Baptiste Maltais is explicitly named as Jean Marie’s father in the original 7 July 1783 marriage S316 and is named among the witnesses; a Jean Baptiste maltais signature is present. This verifies the parent link, but not his own French birth, migration or 1753 wedding. The Combourg origin and earlier French chain remain separately article/compiled evidence.",
+      "notes": "Jean Baptiste Maltais is named as Jean Marie’s father in original1783marriageS316. His own original13November1753marriageS318 records Jean Baptiste Malteste, son of François Nicolas Malteste and Marie Anne Roland, of Saint-Hilaire, Poitiers. This verifies the existing French parent pair, with Daniel remaining an article-supplied additional name for the father. Saint-Hilaire is parish affiliation, not an explicit birth place; the reported18January1728Combourg birth still needs its original. His signature also appears as a witness at the same-day Martel/Gagnon weddingS321. The1756child baptismS319 names him and Marie Joseph Gagnon, but the child’s identity with Jean-Marie is unresolved. Exact French birth, migration and later death remain separately unverified.",
       "source_ids": [
         "S26",
         "S27",
         "S35",
-        "S316"
+        "S316",
+        "S318",
+        "S319",
+        "S321"
       ]
     },
     {
@@ -1198,12 +1203,14 @@
       "birth_display": "2 October 1718, compiled",
       "death_display": "19 February 1806, compiled",
       "aliases": "Marie-Josèphe Gagnon",
-      "notes": "Marie Joseph[e] Gagnon is explicitly named as Jean Marie’s mother in his original 7 July 1783 marriage S316. Her own exact vital dates and identification with the widow of Jean Gonthier still require their separate records.",
+      "notes": "Named as Jean Marie’s mother in original 1783 marriage S316. Her own original 13 November 1753 marriage S318 records Marie Joseph Gagnon, widow of Jean Gautier, daughter of Joseph Gagnon and Marie Magdeleine Tremblay. Keep the record’s Gautier form separate from the compiled Gonthier wording pending the earlier marriage/burial. Her exact birth and death dates remain compiled. S319 names the couple as parents of the 1756 child whose identity is unresolved.",
       "source_ids": [
         "S26",
         "S27",
         "S35",
-        "S316"
+        "S316",
+        "S318",
+        "S319"
       ]
     },
     {
@@ -1213,9 +1220,10 @@
       "birth_display": "4 March 1701, research article",
       "death_display": "11 April 1738, research article",
       "aliases": "François Nicholas Daniel Malteste",
-      "notes": "Research article identifies father of Jean-Baptiste. French records pending. Article lists both death and burial on11April 1738; reported age38 does not exactly match its1701 birth date. Original act not inspected.",
+      "notes": "Named François Nicolas Malteste as Jean-Baptiste’s father in the original 13 November 1753 Les Éboulements marriage S318, with Marie Anne Roland as mother and Saint-Hilaire, Poitiers, as their parish. This supports the existing parent pair. Daniel is an additional name supplied by article S35, not written in this marriage. His own 1701 birth and 1738 death/burial, including the reported age conflict, and his earlier parents remain article leads.",
       "source_ids": [
-        "S35"
+        "S35",
+        "S318"
       ],
       "birth_place": "Saint-Porchaire, Poitiers, France",
       "death_place": "Saint-Gervais-et-Saint-Protais, Béruges, Vienne, France"
@@ -1227,9 +1235,10 @@
       "birth_display": "12 December 1700, research article",
       "death_display": "6 August 1783, research article",
       "aliases": "",
-      "notes": "Research article identifies mother of Jean-Baptiste. French records pending. The article reports parentsNicolasRolland/MarieAnneVérignault; that maternal line is outside this expansion.",
+      "notes": "Named Marie Anne Roland as Jean-Baptiste’s mother in his original 13 November 1753 marriage S318, paired with François Nicolas Malteste of Saint-Hilaire, Poitiers. The existing Rolland display spelling is retained. Her exact birth/death dates and proposed Nicolas Rolland/Marie-Anne Vérignault parentage remain article leads.",
       "source_ids": [
-        "S35"
+        "S35",
+        "S318"
       ],
       "birth_place": "Notre-Dame-de-la-Petite, Poitiers, France",
       "death_place": "Saint-Cybard, Poitiers, France"
@@ -8196,6 +8205,30 @@
       "external_ids": [
         "NosOrigines:942382"
       ]
+    },
+    {
+      "id": "P526",
+      "name": "Joseph Gagnon",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "",
+      "notes": "Explicitly named as Marie Joseph Gagnon’s father in her original 13 November 1753 marriage S318; he is also named among the witnesses. Spouse Marie Magdeleine Tremblay. No exact dates or earlier ancestry assigned. Kept separate from Joseph Gagnon P337, born 1714 in a different compiled family.",
+      "source_ids": [
+        "S318"
+      ]
+    },
+    {
+      "id": "P527",
+      "name": "Marie-Madeleine Tremblay",
+      "branch": "Maltais",
+      "birth_display": "",
+      "death_display": "",
+      "aliases": "Marie Magdeleine Tremblay (1753 marriage)",
+      "notes": "Explicitly named as Marie Joseph Gagnon’s mother, spouse Joseph Gagnon, in original 13 November 1753 marriage S318. No exact dates or earlier ancestry assigned. Kept separate from the younger Madeleine Tremblay P186 in the Harvey family.",
+      "source_ids": [
+        "S318"
+      ]
     }
   ],
   "relationships": [
@@ -9061,11 +9094,12 @@
       "parent_id": "P71",
       "relationship": "father",
       "source_ids": [
-        "S35"
+        "S35",
+        "S318"
       ],
-      "evidence_status": "Research article lead",
-      "locator": "",
-      "caveat": "Original French acts pending. Connecting Maltais chain remains provisional."
+      "evidence_status": "Original parish record reviewed",
+      "locator": "Notre-Dame-de-l’Assomption-des-Éboulements, 13 November 1753; Baptêmes, mariages, sépultures 1736–1810, FamilySearch collection 1321742, image 22 of 487, right-hand page, manuscript p.24. Complete marriage, including signatures, on this spread; no act number assigned.",
+      "caveat": "Both parents explicitly named in the 1753 original. Saint-Hilaire, Poitiers is a parish affiliation; exact French birth and the father’s additional Daniel name remain separately article-supported."
     },
     {
       "id": "R068",
@@ -9073,11 +9107,12 @@
       "parent_id": "P72",
       "relationship": "mother",
       "source_ids": [
-        "S35"
+        "S35",
+        "S318"
       ],
-      "evidence_status": "Research article lead",
-      "locator": "",
-      "caveat": "Original French acts pending. Connecting Maltais chain remains provisional."
+      "evidence_status": "Original parish record reviewed",
+      "locator": "Notre-Dame-de-l’Assomption-des-Éboulements, 13 November 1753; Baptêmes, mariages, sépultures 1736–1810, FamilySearch collection 1321742, image 22 of 487, right-hand page, manuscript p.24. Complete marriage, including signatures, on this spread; no act number assigned.",
+      "caveat": "Both parents explicitly named in the 1753 original. Saint-Hilaire, Poitiers is a parish affiliation; exact French birth and the father’s additional Daniel name remain separately article-supported."
     },
     {
       "id": "R069",
@@ -13791,7 +13826,7 @@
       ],
       "evidence_status": "Research article lead",
       "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
-      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+      "caveat": "Reported by genealogical research citing French parish archives; these earlier French acts have not been independently inspected. The Canadian connecting marriages through Jean-Baptiste’s1753wedding are now reviewed originals. The earlier French parent link remains provisional."
     },
     {
       "id": "R458",
@@ -13803,7 +13838,7 @@
       ],
       "evidence_status": "Research article lead",
       "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
-      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+      "caveat": "Reported by genealogical research citing French parish archives; these earlier French acts have not been independently inspected. The Canadian connecting marriages through Jean-Baptiste’s1753wedding are now reviewed originals. The earlier French parent link remains provisional."
     },
     {
       "id": "R459",
@@ -13815,7 +13850,7 @@
       ],
       "evidence_status": "Research article lead",
       "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
-      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+      "caveat": "Reported by genealogical research citing French parish archives; these earlier French acts have not been independently inspected. The Canadian connecting marriages through Jean-Baptiste’s1753wedding are now reviewed originals. The earlier French parent link remains provisional."
     },
     {
       "id": "R460",
@@ -13827,7 +13862,7 @@
       ],
       "evidence_status": "Research article lead",
       "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
-      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+      "caveat": "Reported by genealogical research citing French parish archives; these earlier French acts have not been independently inspected. The Canadian connecting marriages through Jean-Baptiste’s1753wedding are now reviewed originals. The earlier French parent link remains provisional."
     },
     {
       "id": "R461",
@@ -13839,7 +13874,7 @@
       ],
       "evidence_status": "Research article lead",
       "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
-      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+      "caveat": "Reported by genealogical research citing French parish archives; these earlier French acts have not been independently inspected. The Canadian connecting marriages through Jean-Baptiste’s1753wedding are now reviewed originals. The earlier French parent link remains provisional."
     },
     {
       "id": "R462",
@@ -13851,7 +13886,7 @@
       ],
       "evidence_status": "Research article lead",
       "locator": "L’Ancêtre, vol.44, no.321 (winter2018), printed p.134 / PDFp.46, four-item paternal ancestry list; digitally extracted and visually read.",
-      "caveat": "Reported by an identified genealogical researcher citing Vienne parish archives. None of the underlying French parish acts was inspected in this pass. The route from Darren to these ancestors retains the earlier provisional links. This extension does not prove the unresolved Joseph Maltais/Luce Larouche or Uldoric Lavigne/Rivard connecting identities."
+      "caveat": "Reported by genealogical research citing French parish archives; these earlier French acts have not been independently inspected. The Canadian connecting marriages through Jean-Baptiste’s1753wedding are now reviewed originals. The earlier French parent link remains provisional."
     },
     {
       "id": "R463",
@@ -14810,6 +14845,30 @@
       "evidence_status": "Original record reviewed",
       "locator": "Saint-Pierre-et-Saint-Paul-de-Baie-Saint-Paul, 14 January 1777, lower right page, margin M de Jn Otis et de Thérèse Grenon; 1763–1802 volume, FamilySearch collection 1321742, image 107 of 624. No act number assigned here.",
       "caveat": "Parent explicitly named in child’s own marriage. This verifies the recorded parent link, not the parent’s exact vital dates or every earlier generation."
+    },
+    {
+      "id": "R541",
+      "child_id": "P70",
+      "parent_id": "P526",
+      "relationship": "father",
+      "source_ids": [
+        "S318"
+      ],
+      "evidence_status": "Original parish record reviewed",
+      "locator": "Notre-Dame-de-l’Assomption-des-Éboulements, 13 November 1753; Baptêmes, mariages, sépultures 1736–1810, FamilySearch collection 1321742, image 22 of 487, right-hand page, manuscript p.24. Complete marriage, including signatures, on this spread; no act number assigned.",
+      "caveat": "Explicit named parent in the 1753 marriage. No exact vital dates or earlier ancestry assigned."
+    },
+    {
+      "id": "R542",
+      "child_id": "P70",
+      "parent_id": "P527",
+      "relationship": "mother",
+      "source_ids": [
+        "S318"
+      ],
+      "evidence_status": "Original parish record reviewed",
+      "locator": "Notre-Dame-de-l’Assomption-des-Éboulements, 13 November 1753; Baptêmes, mariages, sépultures 1736–1810, FamilySearch collection 1321742, image 22 of 487, right-hand page, manuscript p.24. Complete marriage, including signatures, on this spread; no act number assigned.",
+      "caveat": "Explicit named parent in the 1753 marriage. No exact vital dates or earlier ancestry assigned."
     }
   ],
   "claims": [
@@ -16196,7 +16255,7 @@
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=52623",
       "locator": "NosOrigines person 52623",
       "local_files": "",
-      "evaluation": "Reports Jean-Marie as son of Jean-Baptiste Maltais and Marie-Josephte Gagnon. Lists François Maltais, born 1791, among children.",
+      "evaluation": "Reports Jean-Marie as son of Jean-Baptiste Maltais and Marie-Josephte Gagnon. Lists François Maltais, born 1791, among children. The1756original is now candidate S319; its damaged given name and index S320 (Jos.) prevent treating the compiled exact birth as settled. Original1783marriageS316 independently verifies the parent pair.",
       "accessed": "2026-12-01"
     },
     {
@@ -16206,7 +16265,7 @@
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=52522",
       "locator": "NosOrigines person 52522",
       "local_files": "",
-      "evaluation": "Community trail to immigrant. Names and French origins require comparison with the later researched article.",
+      "evaluation": "Community trail to immigrant. Names and French origins require comparison with the later researched article. The1753original is now saved as S318; its French parish affiliation and exact parent names supersede the older pending wedding status.",
       "accessed": "2026-12-01"
     },
     {
@@ -16286,7 +16345,7 @@
       "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V44-N321.pdf#page=47",
       "locator": "L’Ancêtre, volume 44, numéro 321, hiver 2018, printed pp.133–136, PDF pp.45–48. Société de généalogie de Québec.",
       "local_files": "",
-      "evaluation": "Discusses birth 18 January 1728 at Combourg, parents François Nicolas Daniel Malteste/Marie-Anne Rolland, and marriage 13 November 1753. Original French records are a follow-up.",
+      "evaluation": "Discusses birth 18 January 1728 at Combourg, parents François Nicolas Daniel Malteste/Marie-Anne Rolland, and marriage 13 November 1753. Original French records are a follow-up. Subsequent original S318 independently supports the 1753 wedding and parent pair, writing François Nicolas / Marie Anne Roland and Saint-Hilaire, Poitiers affiliation. It does not independently verify the Combourg birth or earlier French acts.",
       "accessed": "2026-12-01"
     },
     {
@@ -19078,7 +19137,7 @@
       "type": "Compiled genealogy with contributor references; original not reviewed",
       "url": "https://www.genealogie.quebec/stemma4web/info/136897",
       "locator": "François Marchi compilation, profile 136897; contributor notes citing PRDH family 31671 and individual 216751, not PRDH records independently read.",
-      "evaluation": "Page independently read after the handoff. Reports 7 July 1783 Isle-aux-Coudres marriage to Marie-Charles Allaire, with a note identifying her as Marie-Charlotte Dallaire and giving 20 May 1756, folio 46, for her birth. These conflict with existing 1766 leads. Jean-Marie is estimated circa 1754, with reported death9 November/burial11 November 1837, not independently verified. A listed child predating the marriage cautions against importing the whole family. Use the original marriage to resolve identity; no dates or parent links upgraded. Subsequent original review S316 verifies 7 July 1783, Marie Charlotte Dallaire and both parent pairs. Exact birth/death conflicts remain unresolved; compilation is retained as provenance.",
+      "evaluation": "Page independently read after the handoff. Reports 7 July 1783 Isle-aux-Coudres marriage to Marie-Charles Allaire, with a note identifying her as Marie-Charlotte Dallaire and giving 20 May 1756, folio 46, for her birth. These conflict with existing 1766 leads. Jean-Marie is estimated circa 1754, with reported death9 November/burial11 November 1837, not independently verified. A listed child predating the marriage cautions against importing the whole family. Use the original marriage to resolve identity; no dates or parent links upgraded. Subsequent original review S316 verifies 7 July 1783, Marie Charlotte Dallaire and both parent pairs. Exact birth/death conflicts remain unresolved; compilation is retained as provenance. New1756candidateS319 and parish indexS320 do not settle Jean-Marie’s exact birth; the index abbreviates the child Jos.",
       "accessed": "2026-12-05"
     },
     {
@@ -19108,6 +19167,46 @@
       "locator": "Saint-Étienne-de-La-Malbaie, 8 February 1814; Index 1774–1789, 1801–1877 / Baptêmes, mariages, sépultures 1744–1816; FamilySearch collection 1321742, images 570–571 of 623. Opening at lower right of 570; parentage and conclusion at upper left of 571. One marriage in two spreads; no act/folio number assigned.",
       "local_files": "assets/Francois-Maltais-Marguerite-Harvey-Marriage-1814.jpg; assets/Francois-Maltais-Marguerite-Harvey-Marriage-1814-Continuation.jpg",
       "evaluation": "The act opens on image 570, lower right: 8 February 1814. The continuation on image 571 names François Malteste, laboureur and adult son of Jean Marie Malteste and Charlotte Dalaire, and Marguerite Hervey, minor daughter of Jean Michel Hervey and Magdeleine Côté, of this parish. This confirms the François-to-Jean-Marie/Charlotte link and supports the existing Michel Harvey/Madeleine Côté parent pair. The record states a dispensation for third-to-fourth-degree kinship; no specific shared-ancestor reconstruction is inferred. The groom’s father Jean Marie is named among the witnesses; other witnesses are not merged into profiles. All parties other than the priest are said not to sign. Opening and continuation are two complete unchanged scans of one event; BAnQ via FamilySearch. Exact birth/death dates remain separately qualified. Continuation URL: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-3JXW?wc=HCGB-829%3A15004701%2C15004702%2C18508603%26cc%3D1321742&cc=1321742&lang=en&i=570&groupId=1321742",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "S318",
+      "title": "Jean-Baptiste Malteste and Marie-Joseph Gagnon — original marriage, 1753",
+      "type": "Original parish register",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-S2RH?wc=HCCZ-YWL%3A15412101%2C15412102%2C15412103%26cc%3D1321742&cc=1321742&lang=en&i=21&groupId=1321742",
+      "locator": "Notre-Dame-de-l’Assomption-des-Éboulements, 13 November 1753; Baptêmes, mariages, sépultures 1736–1810, FamilySearch collection 1321742, image 22 of 487, right-hand page, manuscript p.24. Complete marriage, including signatures, on this spread; no act number assigned.",
+      "local_files": "assets/Jean-Baptiste-Malteste-Marie-Josephe-Gagnon-Marriage-1753.jpg",
+      "evaluation": "The original dates the wedding 13 November 1753 and records Jean Baptiste Malteste, son of François Nicolas Malteste and Marie Anne Roland, of Saint-Hilaire, Poitiers. Bride Marie Joseph Gagnon is the widow of Jean Gautier and daughter of Joseph Gagnon and Marie Magdeleine Tremblay, of Les Éboulements. The matching parent couple and spouse support identification with P69/P70, named together in their son’s 1783 marriage S316. Jean-Baptiste signs the wedding. The record supplies a French parish affiliation, not an explicit baptism place or birth date; the reported Combourg birth remains a separate retrieval lead. The father is François Nicolas in this act; Daniel remains an article-supplied additional name. The former husband’s literal Gautier spelling is retained beside the compiled Gonthier form without inventing an alias proof. Complete unchanged FamilySearch download, BAnQ provenance.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "S319",
+      "title": "Malteste child — original baptism, 1756; Jean-Marie attribution unresolved",
+      "type": "Original parish register; candidate subject identity",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-SKYB?wc=HCCZ-YWL%3A15412101%2C15412102%2C15412103%26cc%3D1321742&cc=1321742&lang=en&i=26&groupId=1321742",
+      "locator": "Notre-Dame-de-l’Assomption-des-Éboulements, 11 May 1756; Baptêmes, mariages, sépultures 1736–1810, FamilySearch collection 1321742, image 27 of 487, left-hand page, third entry, manuscript p.43. Child’s given name damaged; no act number assigned.",
+      "local_files": "assets/Malteste-Child-Baptism-1756-Candidate.jpg",
+      "evaluation": "The original is dated 11 May 1756 and says the Malteste child was born the previous day, establishing 10 May for the child in this entry. Parents are Jean Baptiste Malteste and Marie Joseph Gagnon. The child’s given name is damaged in both the body and margin. The later parish index S320 lists the 1756 Malteste child as “Jos.” (B, 6, V); it does not independently confirm Jean-Marie. This is a candidate for P67, whose earlier compiled birth date was 10 May 1756, and must not receive a verified own-birth checkmark. A better duplicate or another linking record is needed. The parents are named-parent appearances; other godparent names are not mapped to profiles. Complete unchanged scan; no continuation identified.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "S320",
+      "title": "Les Éboulements annual parish index — 1756 Malteste Jos. entry",
+      "type": "Later parish index; finding aid",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-SKJK?wc=HZS5-929%3A15412101%2C15412102%2C19316703%26cc%3D1321742&cc=1321742&lang=en&i=7&groupId=1321742",
+      "locator": "Notre-Dame-de-l’Assomption-des-Éboulements, Index 1736–1877, FamilySearch collection 1321742, image 8 of 198; 1756 entries on the lower right. The Malteste entry is written “Jos.”, B, 6, V. The 1753 entries are on the left. Later finding aid, not another baptism.",
+      "local_files": "assets/Les-Eboulements-Index-1753-1756.jpg",
+      "evaluation": "The annual 1756 index lists “Malteste Jos.”, with baptism marker B and locator 6 V. This is a later parish finding aid and no exact day is supplied in that row. The given-name abbreviation introduces a conflict with the compiled Jean-Marie attribution, while S319’s original given name is damaged. Do not silently expand Jos. to Jean-Marie or treat this index as a separate original baptism. The 1753 index also includes the Malteste marriage; the actual wedding is separately saved as S318.",
+      "accessed": "2026-12-05"
+    },
+    {
+      "id": "S321",
+      "title": "Jean-Baptiste Malteste signs as a witness, 13 November 1753",
+      "type": "Original parish register; named witness",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-SKTQ?wc=HCCZ-YWL%3A15412101%2C15412102%2C15412103%26cc%3D1321742&cc=1321742&lang=en&i=19&groupId=1321742",
+      "locator": "Notre-Dame-de-l’Assomption-des-Éboulements, Jean Martel / Marie-Rosalie Gagnon marriage, 13 November 1753; Baptêmes, mariages, sépultures 1736–1810, FamilySearch collection 1321742, image 20 of 487, lower right. Complete act on this spread.",
+      "local_files": "assets/Malteste-Witness-Martel-Gagnon-Marriage-1753.jpg",
+      "evaluation": "Jean Baptiste Malteste is named among the witnesses and signs the Jean Martel / Marie-Rosalie Gagnon marriage on 13 November 1753, the same day as his own wedding S318. This corroborates his presence and recorded surname at Les Éboulements. He is a witness, not the groom; this is not a second marriage for him. No specific kinship is inferred from the general parents-and-friends wording. The spouses and other witness-only names are not added as profiles. Complete unchanged original, BAnQ via FamilySearch.",
       "accessed": "2026-12-05"
     }
   ],
@@ -19429,8 +19528,8 @@
         "P70"
       ],
       "record": "Earlier Maltais connecting marriages",
-      "target": "Les Éboulements reported 11 May 1756 Jean-Marie baptism (widen 1754–1756 if needed); 13 November 1753 Jean-Baptiste Maltais/Marie-Josephte Gagnon wedding. Distinguish 12 November convention and 27 May 1754 deposit. Do not repeat the saved 1814 and 1783 marriages.",
-      "current_status": "The 1814 François/Harvey marriage S317 and 1783 Jean-Marie/Charlotte marriage S316 are now reviewed originals and support the connecting parent links. Remaining tasks: Jean-Marie’s baptism, immigrant couple’s 1753 wedding, and independent review of the French ancestry. Exact 1754/1756 and Charlotte 1756/1766 birth-date conflicts remain open.",
+      "target": "Find a clear duplicate or independent identification for the 11 May 1756 Malteste child; compare the Jos. index and circa-1754 lead. Retrieve Jean-Baptiste’s reported 18 January 1728 Combourg baptism and earlier French parent records. Do not repeat the saved marriages.",
+      "current_status": "The 1814 S317, 1783 S316 and 1753 S318 marriages are reviewed originals. The 1753 act supports Jean-Baptiste’s French parent pair. The 1756 child baptism S319 is read, but damaged given name and index S320 (Jos.) leave identification with Jean-Marie unresolved. Earlier French acts remain to retrieve.",
       "purpose": "Check each link from Joseph born 1821 to Jean-Baptiste born 1728.",
       "handoff_tasks": [
         "R3-04/R3-05"
@@ -19438,7 +19537,10 @@
       "source_ids": [
         "S313",
         "S316",
-        "S317"
+        "S317",
+        "S318",
+        "S319",
+        "S320"
       ]
     },
     {
@@ -19475,8 +19577,11 @@
       ],
       "record": "French original records for migrant candidates",
       "target": "Sarthe, Charente-Maritime, Ille-et-Vilaine and Vienne departmental archives.",
-      "current_status": "Specialist references located.",
-      "purpose": "Capture French originals after checking the intervening generations."
+      "current_status": "The 1753 original S318 now verifies the named François Nicolas Malteste / Marie Anne Roland parent pair, with Saint-Hilaire, Poitiers parish affiliation. His reported 1728 Combourg birth and earlier French links still need originals.",
+      "purpose": "Capture French originals after checking the intervening generations.",
+      "source_ids": [
+        "S318"
+      ]
     },
     {
       "id": "Q24",
@@ -19837,8 +19942,11 @@
       ],
       "record": "Jean-Baptiste Malteste immigration and marriage contract",
       "target": "12November1753, deposited27May1754, Gilbert Boucault de Godefus; compare Combourg and Poitiers origin accounts. R2-04 reports catalogue notice 372907, item P157, a convention received by Père Coqart/Coquart at Les Éboulements on 12 November 1753, deposited with Boucault on 27 May 1754, plus a separate registration order.",
-      "current_status": "Precise compiled retrieval lead; no named ship or birthplace conflict resolved. Catalogue search-extract lead only; no BAnQ route was probed, no contract or court order read, no property fraction newly asserted. Distinguish reception, deposit, judicial registration and parish wedding dates.",
-      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim."
+      "current_status": "Precise compiled retrieval lead; no named ship or birthplace conflict resolved. Catalogue search-extract lead only; no BAnQ route was probed, no contract or court order read, no property fraction newly asserted. Distinguish reception, deposit, judicial registration and parish wedding dates. The parish wedding is now read separately as S318, dated 13 November 1753, and names the French parent pair. This does not read or date the contract itself.",
+      "purpose": "Continue the documented handoff; inspect the actual record before making a genealogical or narrative claim.",
+      "source_ids": [
+        "S318"
+      ]
     },
     {
       "id": "Q-NEWS-ALBERTA",
@@ -20003,12 +20111,63 @@
       "source_ids": [
         "S313"
       ]
+    },
+    {
+      "id": "Q-MAL1753",
+      "priority": "Completed",
+      "person_ids": [
+        "P69",
+        "P70",
+        "P71",
+        "P72",
+        "P526",
+        "P527"
+      ],
+      "record": "Jean-Baptiste Malteste / Marie-Joseph Gagnon marriage",
+      "target": "Notre-Dame-de-l’Assomption-des-Éboulements, 13 November 1753; Baptêmes, mariages, sépultures 1736–1810, FamilySearch collection 1321742, image 22 of 487, right-hand page, manuscript p.24. Complete marriage, including signatures, on this spread; no act number assigned.",
+      "current_status": "Completed — complete original S318 names both parent pairs, the groom’s Saint-Hilaire, Poitiers parish and bride’s widowhood. Signature saved.",
+      "completed": "2026-12-05",
+      "source_ids": [
+        "S318"
+      ]
+    },
+    {
+      "id": "Q-MAL1756",
+      "priority": "High",
+      "person_ids": [
+        "P67",
+        "P69",
+        "P70"
+      ],
+      "record": "Identify the child in the 11 May 1756 Malteste baptism",
+      "target": "Original Les Éboulements image27/487; later annual index image8/198 lists Malteste Jos., B6V. Seek a clear duplicate and compare other children; do not silently equate Jos. with Jean-Marie.",
+      "current_status": "Original read as S319, candidate identity. Birth10May/baptism11May1756 established for the recorded child, whose given name is damaged. No own-birth checkmark for P67.",
+      "source_ids": [
+        "S319",
+        "S320"
+      ]
+    },
+    {
+      "id": "Q-MAL-FR1728",
+      "priority": "High",
+      "person_ids": [
+        "P69",
+        "P71",
+        "P72"
+      ],
+      "record": "Jean-Baptiste Malteste — original French baptism",
+      "target": "Reported18January1728Combourg, Ille-et-Vilaine. Compare parents François Nicolas Malteste / Marie Anne Roland and the Saint-Hilaire, Poitiers parish affiliation in the original1753Canadian marriage. Read the complete act and its year context.",
+      "current_status": "Article lead S35 only for the exact birth. The1753original now provides independent parent names and parish affiliation. No French original read in this pass.",
+      "source_ids": [
+        "S35",
+        "S318"
+      ]
     }
   ],
   "patrilineal_lines": [
     {
       "root_person_id": "P03",
-      "stop_note": "The Maltais line reaches Charles Malleteste in Poitiers through three newly added father generations. The French extension is reported in a researched article; the cited parish originals still need checking."
+      "stop_note": "Reviewed originals now connect Thomas through Jean-Baptiste to the named French parent pair François Nicolas Malteste/Marie Anne Roland in the1753marriage. The proposed earlier French line through François Daniel, André and Charles Malleteste remains article-supported until its own original acts are reviewed."
     },
     {
       "root_person_id": "P10",

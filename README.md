@@ -4,10 +4,10 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 5 December 2026
 
-- 525 people, 540 parent relationships and 317 cited sources.
+- 527 people, 542 parent relationships and 321 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 110 document images, including 71 original-record images (some are details or reproductions, not independent records).
+- 114 document images, including 74 original-record images (some are details or reproductions, not independent records).
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -111,3 +111,9 @@ Reconciled all eight returned research tasks and preserved the full report. Inde
 Added the complete original marriages of Jean-Marie Maltais/Marie-Charlotte Dallaire (7 July 1783, S316) and François Malteste/Marguerite Hervey (8 February 1814, S317, two spreads). Both acts name all four parents. Eight existing parent links now have original support, continuing the documented Joseph → François → Jean-Marie → Jean-Baptiste line. No person or parent edge is added. The separate birth-date conflicts remain unresolved. The document reader, source checklist and offline manifest include all three unchanged JPEGs.
 
 FamilySearch access was available in this session. The earlier sign-in status is historical. The 1783 target is image 145 of 651; the 1814 opening and continuation are images 570–571 of 623. The 1783 navigation anchor 147 is a different spread, and the 1813 Pierre Malteste/Marie Boul[e]y marriage at image 556 is excluded. See `research-log/2026-12-05-maltais-marriages/review.md`.
+
+## The immigrant’s 1753 marriage and the 1756 identity question
+
+S318 preserves the complete13November1753Malteste/Gagnon marriage. It names François Nicolas Malteste and Marie Anne Roland, of Saint-Hilaire, Poitiers, as the groom’s parents, and Joseph Gagnon/Marie Magdeleine Tremblay as the bride’s parents. Two existing French parent links now have original support; two newly documented Gagnon parents add P526/P527 and R541/R542, with no invented vital dates. Saint-Hilaire is parish affiliation, not independently established birthplace.
+
+The11May1756baptism S319 names the right parent couple and birth the previous day, but the child’s given name is damaged. The later index S320 writes Malteste Jos. Identification with adult Jean-Marie therefore remains unresolved; P67 receives no verified own-birth checkmark. S321 separately preserves Jean-Baptiste’s same-day witness signature at the Martel/Gagnon wedding. See `research-log/2026-12-05-maltais-1753/review.md`.

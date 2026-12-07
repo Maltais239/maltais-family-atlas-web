@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "S318",
+    "file": "Jean-Baptiste-Malteste-Marie-Josephe-Gagnon-Marriage-1753.jpg",
+    "sha256": "2e1840b2c98a8d1bc25fccc5d812685ab2e2b2e33a9106244c79f86e8597560e",
+    "size_bytes": 1458992,
+    "source_url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-S2RH?wc=HCCZ-YWL%3A15412101%2C15412102%2C15412103%26cc%3D1321742&cc=1321742&lang=en&i=21&groupId=1321742",
+    "viewer_image": 22,
+    "acquisition": "FamilySearch enabled Download button; complete unchanged JPEG"
+  },
+  {
+    "source_id": "S319",
+    "file": "Malteste-Child-Baptism-1756-Candidate.jpg",
+    "sha256": "dc802c60030696a84f14660cd01278c30c923353dd9f18ec4080248e33131009",
+    "size_bytes": 1693470,
+    "source_url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-SKYB?wc=HCCZ-YWL%3A15412101%2C15412102%2C15412103%26cc%3D1321742&cc=1321742&lang=en&i=26&groupId=1321742",
+    "viewer_image": 27,
+    "acquisition": "FamilySearch enabled Download button; complete unchanged JPEG"
+  },
+  {
+    "source_id": "S320",
+    "file": "Les-Eboulements-Index-1753-1756.jpg",
+    "sha256": "e65aa00c785e9cf1a8a8ca8320e20dd9a9289b35342a0111f5cc46af2039fe93",
+    "size_bytes": 1088592,
+    "source_url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-SKJK?wc=HZS5-929%3A15412101%2C15412102%2C19316703%26cc%3D1321742&cc=1321742&lang=en&i=7&groupId=1321742",
+    "viewer_image": 8,
+    "acquisition": "FamilySearch enabled Download button; complete unchanged JPEG"
+  },
+  {
+    "source_id": "S321",
+    "file": "Malteste-Witness-Martel-Gagnon-Marriage-1753.jpg",
+    "sha256": "0b3b4788a8f2403f5d1e3cf980de470de0c07330bf8737ab24254c09bdd6deaa",
+    "size_bytes": 1781205,
+    "source_url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-SKTQ?wc=HCCZ-YWL%3A15412101%2C15412102%2C15412103%26cc%3D1321742&cc=1321742&lang=en&i=19&groupId=1321742",
+    "viewer_image": 20,
+    "acquisition": "FamilySearch enabled Download button; complete unchanged JPEG"
+  }
+]

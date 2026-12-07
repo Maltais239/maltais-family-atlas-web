@@ -1,0 +1,28 @@
+{
+  "version": "2026-12-05-maltais-1753",
+  "people": 527,
+  "parent_links": 542,
+  "sources": 321,
+  "document_images": 114,
+  "original_record_images": 74,
+  "checklist_events": 58,
+  "people_with_original": 82,
+  "own_event_counts": {
+    "birth": 13,
+    "marriage": 28,
+    "death": 2,
+    "census": 22
+  },
+  "new_people": [
+    "P526",
+    "P527"
+  ],
+  "new_parent_links": [
+    "R541",
+    "R542"
+  ],
+  "candidate_birth_not_promoted": true,
+  "witness_not_counted_as_own_marriage": true,
+  "preserved_baseline_people_edges_and_other_vital_dates": true,
+  "all_checks_passed": true
+}
