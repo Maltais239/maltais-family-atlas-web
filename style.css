@@ -60,3 +60,24 @@ body:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opac
 
 /* Historical stories use document reproductions, clearly distinguished from portraits. */
 .story-tile.document img{object-fit:contain;background:var(--white);filter:none}.story-tile .story-image-note{font-size:.75rem;margin-top:10px}.story-evidence{margin-top:14px}.story-source-links{font-size:.875rem;line-height:1.7;margin:12px 0}
+
+.record-transcription {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+}
+.record-context .record-text {
+  color: var(--ink);
+  white-space: pre-wrap;
+}
+.record-translation {
+  margin-top: 12px;
+}
+.record-translation summary {
+  cursor: pointer;
+  color: var(--ink);
+  font-weight: 650;
+}
+.record-translation[open] .record-text {
+  margin-top: 10px;
+}
