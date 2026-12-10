@@ -1,0 +1,26 @@
+[
+  {
+    "file": "1805-Royer-Pepin-Marriage.jpg",
+    "source_id": "S330",
+    "bytes": 1376387,
+    "sha256": "c4d681a8b47552fdd12395c9b8ead7a0135f4e7d15a2bf82250d69024e8bbeaf"
+  },
+  {
+    "file": "1779-Rivard-Lavigne-Genest-Marriage.jpg",
+    "source_id": "S331",
+    "bytes": 1241440,
+    "sha256": "5f2af53041b0ee6046cb6047c33dcd18101d1ef1e96a37e9016e933d5ea57998"
+  },
+  {
+    "file": "1878-St-Jacques-Louise-Cordelia-Baptism.jpg",
+    "source_id": "S332",
+    "bytes": 373907,
+    "sha256": "cd7ad1da04db35226ac9df9cdd6119382bf52eff184caa12fe2f773c43ed6e36"
+  },
+  {
+    "file": "1883-St-Jacques-Joseph-Jeremie-Emile-Baptism.jpg",
+    "source_id": "S333",
+    "bytes": 343627,
+    "sha256": "cc5f5451eb6b1bf6a0fb8807bf73bc7d944b52d538b1ff198c0a100328905c22"
+  }
+]

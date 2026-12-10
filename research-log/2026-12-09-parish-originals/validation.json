@@ -1,0 +1,16 @@
+{
+  "people": 527,
+  "parent_links": 542,
+  "sources": 336,
+  "document_images": 125,
+  "new_original_scans": 4,
+  "new_bilingual_records": 4,
+  "new_external_census_citations": 3,
+  "joseph_own_birth_verified": true,
+  "joseph_parent_links_verified": true,
+  "collateral_baptism_not_counted_as_parents_birth": true,
+  "older_candidates_preserved": true,
+  "unchanged_scan_hashes_verified": true,
+  "unrelated_profiles_unchanged": true,
+  "all_checks_passed": true
+}
