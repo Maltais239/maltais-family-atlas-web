@@ -18,7 +18,7 @@ The Beaumont book is a family-provided history published in 1985; its photograph
 
 The app is static HTML, CSS and JavaScript with no external runtime services. Fonts and images are bundled locally. Google Maps and original-source links open externally. Personal notes are saved in the visitor’s browser and can be exported.
 
-The deployed project lives at the repository root. `research.json` and `data.js` are the synchronized base snapshot. The current app then applies `poitiers-sources.js`, `parish-updates.js`, `round6-originals.js` `record-status.js` and `round7-work.js`; exports include those supplements. `build.py` belongs to the earlier `dist` layout; adapt it before using it here. The app’s Save HTML control includes the current offline manifest.
+The deployed project lives at the repository root. `research.json` and `data.js` are the synchronized base snapshot. The current app then applies `poitiers-sources.js`, `parish-updates.js`, `round6-originals.js`, `record-status.js` and `round7-work.js`; exports include those supplements. `build.py` belongs to the earlier `dist` layout; adapt it before using it here. The app’s Save HTML control includes the current offline manifest.
 
 Research audits for this pass are in `research-log/2026-12-02-family-lines/`. The standalone HTML and full editable backup are supplied in the matching GitHub release.
 

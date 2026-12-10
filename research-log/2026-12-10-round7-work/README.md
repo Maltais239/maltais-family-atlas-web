@@ -54,12 +54,12 @@ The OCR was searched case-insensitively for Royer, Lessard and Beaumont. Royer i
 
 ## FamilySearch and remaining Work actions
 
-The public collection page opened to a human-verification checkpoint before the separate Saint-Calixte-de-Plessisville **Index 1840–1876** could be browsed. Permission to complete that check was requested; no challenge attempt has been made. No statement about the contents of this separate index is made. The earlier September 1869 search in the different BMS 1856–1876 volume is not repeated or treated as an exhaustive search.
+Darren approved the human-verification checks, and both the public collection and sign-in checks were completed successfully. Work navigated Plessisville → Saint-Calixte-de-Plessisville and verified the separate volume label **Index 1840–1876 Baptêmes, mariages, sépultures 1840–1856**. Opening it now requires a fresh FamilySearch sign-in; its images have not yet been read. The resulting viewer identifier is **3QSQ-G99Q-3LZC** (collection 1321742; waypoint HCS9-K68, components 17368101, 17368102, 18758601). No statement about the index contents is made. The earlier September 1869 search in the different BMS 1856–1876 volume is not repeated or treated as exhaustive.
 
 Priority remains:
 
 1. Retrieve Alphonse’s precisely dated obituary and/or Marie-Louise’s full registration, looking for an explicit connection to Anna Marie. No purchase or archive email has been sent.
-2. Browse Albert’s separate Plessisville index once the verification checkpoint is cleared, then retrieve any identified full baptism.
+2. Browse Albert’s separate Plessisville index after the fresh FamilySearch sign-in, then retrieve any identified full baptism.
 3. Continue the unresolved marriage/name bridge, Amanda’s maternity and Nellie Vallée’s mother. The latter two were deferred in the first Round 7 return; they are not completed.
 
 The school-record requests and private packets retain their previous status. No new personal pupil file has arrived, and no private school/census copies are included in the public atlas update.
@@ -67,3 +67,5 @@ The school-record requests and private packets retain their previous status. No 
 ## Atlas integration
 
 Added qualified source S344 and a complete scanned index page to Marie-Louise’s profile; added S345 as Alphonse’s obituary retrieval locator. Both remain candidate/finding-aid entries. No vital date, alias, parent-child edge or evidence status is upgraded. The research queue now records the exact new locators and the bounded searches above.
+
+Publication verified: GitHub Pages deployment for edbce58c24e306a5c15b4f08f439f5c352c34a6d succeeded. The live atlas displays the S344 complete index image and its candidate qualification; no broken image was observed.
