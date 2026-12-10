@@ -1,0 +1,19 @@
+{
+  "people": 527,
+  "parent_links": 542,
+  "sources": 347,
+  "document_images": 132,
+  "bilingual_records": 15,
+  "changed_parent_links": [
+    "R021",
+    "R022"
+  ],
+  "supported_map_links": 18,
+  "unresolved_map_links": 6,
+  "original_files_preserved_unchanged": true,
+  "exact_birth_date_confirmed": true,
+  "index_not_counted_as_second_birth": true,
+  "other_parent_links_unchanged": true,
+  "other_open_questions_preserved": true,
+  "all_checks_passed": true
+}
