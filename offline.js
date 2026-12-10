@@ -13,9 +13,9 @@
     try{
       link.textContent='Preparing copy…';
       const manifest=await (await read('offline-manifest.json?v=20261208-poitiers-baptisms')).json();
-      const additions=await (await read('parish-assets.json?v=20261209-parish-originals')).json();
+      const additions=await (await read('parish-assets.json?v=20261209-round6-originals')).json();
       manifest.assets=[...new Set([...manifest.assets,...additions.assets])];
-      const original=await (await read('index.html?v=20261209-parish-originals')).text();
+      const original=await (await read('index.html?v=20261209-round6-originals')).text();
       const doc=new DOMParser().parseFromString(original,'text/html');
       const assets={};let cursor=0,completed=0;
       async function worker(){while(cursor<manifest.assets.length){const name=manifest.assets[cursor++];const blob=await (await read('assets/'+name)).blob();assets[name]=await dataURI(blob);completed++;link.textContent='Saving '+completed+' / '+manifest.assets.length;}}
