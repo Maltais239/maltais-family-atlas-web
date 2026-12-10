@@ -1,0 +1,17 @@
+{
+  "baseline_commit": "87416c02267241a347789a9a0c91262f341a100f",
+  "people": 527,
+  "parent_links": 542,
+  "sources": 343,
+  "document_images": 129,
+  "bilingual_records": 14,
+  "stale_completed_tasks_reconciled": 12,
+  "paused_grandparent_registration_searches_preserved": 2,
+  "anna_candidate_census_references": 2,
+  "anna_verified_census_image_coverage": 0,
+  "all_existing_parent_edges_unchanged": true,
+  "no_private_scans_bundled": true,
+  "unresolved_parentage_and_aliases_preserved": true,
+  "sources_and_document_assets_resolve": true,
+  "all_checks_passed": true
+}

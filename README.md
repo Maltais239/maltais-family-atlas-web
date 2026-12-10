@@ -2,12 +2,12 @@
 
 Family history for Darren Maltais, built around Raymond St. Jacques and Anna Marie Royer, Thomas Maltais and Amanda Lavigne, and their extended families.
 
-## Current edition — 6 December 2026
+## Current edition — 10 December 2026
 
-- 527 people, 542 parent relationships and 326 cited sources.
+- 527 people, 542 parent relationships and 343 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 118 document images, including 76 original-record images (some are details or reproductions, not independent records).
+- 129 document images. Some are details, indexes or reproductions, not independent original events. Fourteen records have French readings and English translations.
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -18,7 +18,7 @@ The Beaumont book is a family-provided history published in 1985; its photograph
 
 The app is static HTML, CSS and JavaScript with no external runtime services. Fonts and images are bundled locally. Google Maps and original-source links open externally. Personal notes are saved in the visitor’s browser and can be exported.
 
-The deployed project lives at the repository root. `research.json` and `data.js` must stay synchronized. `build.py` belongs to the earlier `dist` layout; adapt it before using it here. The app’s Save HTML control includes the current offline manifest.
+The deployed project lives at the repository root. `research.json` and `data.js` are the synchronized base snapshot. The current app then applies `poitiers-sources.js`, `parish-updates.js`, `round6-originals.js` and `record-status.js`; exports include those supplements. `build.py` belongs to the earlier `dist` layout; adapt it before using it here. The app’s Save HTML control includes the current offline manifest.
 
 Research audits for this pass are in `research-log/2026-12-02-family-lines/`. The standalone HTML and full editable backup are supplied in the matching GitHub release.
 
@@ -125,3 +125,12 @@ Two French originals are now preserved as candidate associations: Jean Marie Mal
 The1756given name is described as blank or illegible, with omission versus deterioration unresolved. A four-event comparison connects the later6Vindex group to manuscriptp.43 without identifying the physical copy. Two complete Tanguay pages preserve an older derivative Jean-Marie attribution. The SGQ exchange listing and official Panet collection CN301,S205 are recorded as finding aids; the29May and2June1784original minutes remain unread.
 
 The atlas has527people,542parent links,326sources and118document images. Own-event coverage remains unchanged. The French record readings, source-image hashes, provenance and validation are in `research-log/2026-12-06-round4/` and `research-log/2026-12-06-combourg-1728/`.
+
+
+## Record-status reconciliation — 10 December 2026
+
+Reconciled twelve already-reviewed tasks whose queue entries still appeared unfinished. The checklist no longer asks for Joseph and Luce’s already-saved 1845 marriage as a new older-generation target. Its audit date follows the current data. No existing person or parent link is added or promoted by this pass.
+
+Anna Marie’s own account of Youville attendance, relayed by Darren, is recorded as family testimony (S341), with approximately 1923–1932 explicitly tentative. External LAC citations S342/S343 identify the reviewed 1931 Anna and 1926 Mary census rows. Both remain identity candidates; the 1926 age and parental-birthplace conflicts remain visible. They do not create saved-image or direct-parentage coverage. No private census copy, school packet, request form, email address or archive correspondence is published. Her direct parentage record and personal pupil/admission file remain outstanding.
+
+The main Round 6 originals S337–S340 are already integrated and not reassigned. The remaining nearer-family priorities are Anna Marie’s direct parent connection, Albert’s connecting birth/household, and the Albert–Hélène/Nellie marriage/name bridge. See `research-log/2026-12-10-record-status/`.
