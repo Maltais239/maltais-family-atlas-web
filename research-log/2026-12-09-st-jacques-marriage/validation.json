@@ -1,0 +1,19 @@
+{
+  "people": 527,
+  "parent_links": 542,
+  "sources": 340,
+  "document_images": 129,
+  "bilingual_document_images": 14,
+  "new_original_marriages": 1,
+  "new_index_images": 1,
+  "parent_links_upgraded": [
+    "R025",
+    "R026",
+    "R027",
+    "R028"
+  ],
+  "people_relationship_topology_and_vital_dates_preserved": true,
+  "previous_bilingual_texts_preserved": true,
+  "checklist_roles_and_offline_assets_verified": true,
+  "passed": true
+}

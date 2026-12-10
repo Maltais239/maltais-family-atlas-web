@@ -128,3 +128,126 @@
   royerTask.current_status+=' Original first marriage 24 October 1786 now retrieved as S338, explicitly naming Clément’s parents Joseph Royer / deceased Geneviève Therrien. Remarriage S330 already reviewed. His 1764 baptism, earlier Royer links and Isabelle/Élisabeth identity remain open.';
   data.version='2026-12-09-round6-originals';
 })();
+
+// Saint-Benoît M12, 1873: the indexed original, including its complete continuation.
+(() => {
+  const data=window.FAMILY_RESEARCH;
+  const sources=[
+  {
+    "id": "S339",
+    "title": "Michel St-Jacques and Marie Célina Labrosse marry, 1873",
+    "type": "Original parish register reviewed",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-MWNY?wc=HCGB-K68%3A16144001%2C17487201%2C13625703%26cc%3D1321742&cc=1321742&lang=en&i=292&groupId=1321742",
+    "locator": "Saint-Benoît, Deux-Montagnes (Mirabel), BMS 1860–1876, 8 September 1873, M12. Entry begins at the foot of the left page and continues on the right page headed Quatre vingtième feuillet (80); annual index refers to 79. FamilySearch collection 1321742, image 293 of 383. Complete act and signatures on one spread.",
+    "local_files": "assets/1873-Michel-St-Jacques-Celina-Labrosse-Marriage.jpg",
+    "evaluation": "On 8 September 1873, Michel St-Jacques, an adult farmer of Saint-Augustin, son of Joseph St-Jacques, farmer, and deceased Victoire Charbonneau, marries Marie Célina Labrosse dite Raymond, an adult of Saint-Benoît, daughter of Abraham Labrosse dit Raymond, farmer, and deceased Adélaïde Sabourin. This original supports all four proposed parent links. It records a dispensation from two marriage banns dated 5 September and publication of the third bann in both parishes; no kinship dispensation is stated. Jérémie St-Jacques and Basile Labrosse dit Raymond are named witnesses; the act does not state their relationship to the couple. Both spouses sign. Their ages and birth dates are not supplied. Exact parent vital dates and older ancestry remain separately qualified. Complete unchanged register spread downloaded using FamilySearch’s normal Download control.",
+    "accessed": "2026-12-09"
+  },
+  {
+    "id": "S340",
+    "title": "Saint-Benoît annual marriage index, Michel St-Jacques and Célina Labrosse, 1873",
+    "type": "Parish index reviewed; finding aid",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-X9ZS?wc=HCLG-2NL%3A16144001%2C17487201%2C19845801%26cc%3D1321742&cc=1321742&lang=en&i=504&groupId=1321742",
+    "locator": "Saint-Benoît, Index 1799–1876 / BMS 1799–1805, 1873 annual marriage table, M12, Michel St-Jacques / Marie Célina Labrosse (Raymond), reference 79. FamilySearch collection 1321742, image 505 of 707, left page.",
+    "local_files": "assets/1873-St-Benoit-Marriage-Index-St-Jacques-Labrosse.jpg",
+    "evaluation": "The 1873 table lists marriage M12, Michel St-Jacques and Marie Célina Labrosse (Raymond), reference 79. This index led to the original S339; it is not a second marriage or independent proof of the parents. Complete unchanged index spread downloaded through FamilySearch.",
+    "accessed": "2026-12-09"
+  }
+];
+  data.sources.push(...sources);
+  window.ATLAS_EXTENSION.records.push(...[
+  {
+    "title": "Michel St-Jacques and Marie Célina Labrosse marry, 1873",
+    "people": [
+      "P13",
+      "P14",
+      "P29",
+      "P30",
+      "P31",
+      "P32"
+    ],
+    "source": "S339",
+    "file": "1873-Michel-St-Jacques-Celina-Labrosse-Marriage.jpg",
+    "type": "Original parish record",
+    "date": "8 September 1873 · Saint-Benoît",
+    "reading": "On 8 September 1873, Michel St-Jacques, an adult farmer of Saint-Augustin, son of Joseph St-Jacques, farmer, and deceased Victoire Charbonneau, marries Marie Célina Labrosse dite Raymond, an adult of Saint-Benoît, daughter of Abraham Labrosse dit Raymond, farmer, and deceased Adélaïde Sabourin. This original supports all four proposed parent links. It records a dispensation from two marriage banns dated 5 September and publication of the third bann in both parishes; no kinship dispensation is stated. Jérémie St-Jacques and Basile Labrosse dit Raymond are named witnesses; the act does not state their relationship to the couple. Both spouses sign. Their ages and birth dates are not supplied. Exact parent vital dates and older ancestry remain separately qualified.",
+    "citation": "Saint-Benoît, Deux-Montagnes (Mirabel), BMS 1860–1876, 8 September 1873, M12. Entry begins at the foot of the left page and continues on the right page headed Quatre vingtième feuillet (80); annual index refers to 79. FamilySearch collection 1321742, image 293 of 383. Complete act and signatures on one spread."
+  },
+  {
+    "title": "Saint-Benoît annual marriage index, Michel St-Jacques and Célina Labrosse, 1873",
+    "people": [
+      "P13",
+      "P14"
+    ],
+    "source": "S340",
+    "file": "1873-St-Benoit-Marriage-Index-St-Jacques-Labrosse.jpg",
+    "type": "Parish index",
+    "date": "1873 · Saint-Benoît",
+    "reading": "The 1873 table lists marriage M12, Michel St-Jacques and Marie Célina Labrosse (Raymond), reference 79. This index led to the original S339; it is not a second marriage or independent proof of the parents. Complete unchanged index spread downloaded through FamilySearch.",
+    "citation": "Saint-Benoît, Index 1799–1876 / BMS 1799–1805, 1873 annual marriage table, M12, Michel St-Jacques / Marie Célina Labrosse (Raymond), reference 79. FamilySearch collection 1321742, image 505 of 707, left page."
+  }
+]);
+  window.ATLAS_RECORD_AUDIT.events.push(...[
+  {
+    "event_id": "marriage-1873-michel-celina-st-jacques",
+    "kind": "marriage",
+    "event_subjects": [
+      "P13",
+      "P14"
+    ],
+    "named_parents": [
+      "P29",
+      "P30",
+      "P31",
+      "P32"
+    ],
+    "named_other": [],
+    "candidate_people": [],
+    "files": [
+      "1873-Michel-St-Jacques-Celina-Labrosse-Marriage.jpg"
+    ],
+    "note": "On 8 September 1873, Michel St-Jacques, an adult farmer of Saint-Augustin, son of Joseph St-Jacques, farmer, and deceased Victoire Charbonneau, marries Marie Célina Labrosse dite Raymond, an adult of Saint-Benoît, daughter of Abraham Labrosse dit Raymond, farmer, and deceased Adélaïde Sabourin. This original supports all four proposed parent links. It records a dispensation from two marriage banns dated 5 September and publication of the third bann in both parishes; no kinship dispensation is stated. Jérémie St-Jacques and Basile Labrosse dit Raymond are named witnesses; the act does not state their relationship to the couple. Both spouses sign. Their ages and birth dates are not supplied. Exact parent vital dates and older ancestry remain separately qualified.",
+    "source": "S339",
+    "title": "Michel St-Jacques and Marie Célina Labrosse marry, 1873"
+  },
+  {
+    "event_id": "index-1873-michel-celina-st-jacques",
+    "kind": "marriage_index",
+    "event_subjects": [
+      "P13",
+      "P14"
+    ],
+    "named_parents": [],
+    "named_other": [],
+    "candidate_people": [],
+    "files": [
+      "1873-St-Benoit-Marriage-Index-St-Jacques-Labrosse.jpg"
+    ],
+    "note": "Annual index finding aid for the single marriage documented by S339; no additional original-event checkmark.",
+    "source": "S340",
+    "title": "Saint-Benoît annual marriage index, Michel St-Jacques and Célina Labrosse, 1873"
+  }
+]);
+  const person=id=>data.people.find(p=>p.id===id);
+  for(const id of ['P13','P14','P29','P30','P31','P32']) person(id).source_ids.push('S339');
+  for(const id of ['P13','P14']) person(id).source_ids.push('S340');
+  person('P13').notes=person('P13').notes.replace('His own birth and the 1873 marriage remain unverified.', 'His own marriage is verified by S339, Saint-Benoît M12, 8 September 1873. An adult farmer of Saint-Augustin, he is explicitly son of Joseph St-Jacques and deceased Victoire Charbonneau. He signs the act. His own birth remains unverified.');
+  person('P14').notes=person('P14').notes.replace('Her own birth, marriage and reported Raymond dit name remain separate questions.', 'Own original marriage S339, Saint-Benoît M12, 8 September 1873, names her Marie Célina Labrosse dite Raymond, adult daughter of Abraham Labrosse dit Raymond and deceased Adélaïde Sabourin, of this parish. She signs Célina Labrosse. Her exact birth date remains unverified.');
+  person('P14').aliases+='; Marie Célina Labrosse dite Raymond (1873 marriage)';
+  person('P29').notes='Named father Joseph St-Jacques, farmer of Saint-Augustin, in Michel’s original 8 September 1873 marriage S339. His own exact dates and earlier parent links retain their separate qualifications.';
+  person('P30').notes='Named deceased mother Victoire Charbonneau in Michel’s original 8 September 1873 marriage S339. Death before that date is established; the exact community-sourced death date and her earlier ancestry remain separately qualified.';
+  person('P31').notes='Named father Abraham Labrosse dit Raymond, farmer of Saint-Benoît, in Marie Célina’s original 8 September 1873 marriage S339. His own exact dates and earlier parent links remain separately qualified.';
+  person('P31').aliases='Abraham Labrosse dit Raymond (1873 marriage)';
+  person('P32').notes='Named deceased mother Adélaïde Sabourin in Marie Célina’s original 8 September 1873 marriage S339. Death before that date is established; her exact community-sourced dates and earlier ancestry remain separately qualified.';
+  for(const [child,parent] of [['P13','P29'],['P13','P30'],['P14','P31'],['P14','P32']]) {
+    const link=data.relationships.find(r=>r.child_id===child&&r.parent_id===parent);
+    link.source_ids.push('S339');
+    link.evidence_status='Original marriage reviewed';
+    link.locator=sources[0].locator;
+    link.caveat='The parent is explicitly named in the child’s 1873 marriage. The mothers are stated deceased. Exact parent vital dates and older generations are not established by this act.';
+  }
+  data.claims.push({id:'C079',person_ids:['P13','P14','P29','P30','P31','P32'],field:'marriage and both spouses’ parents',value:'8 September 1873, Saint-Benoît, M12; Michel St-Jacques and Marie Célina Labrosse dite Raymond',source_ids:['S339','S340'],status:'Original marriage reviewed',locator:sources[0].locator,notes:'All four parents explicitly named, both mothers deceased. Both spouses adults, no exact ages. Dispensation is from two marriage banns, not a stated kinship dispensation. Witnesses Jérémie and Basile are not automatically mapped to family profiles.'});
+  Object.assign(data.research_queue.find(q=>q.id==='Q-STJ1873'), {priority:'Completed',completed:'2026-12-09',target:'Saint-Benoît, 8 September 1873, M12, FamilySearch image 293/383; annual index image 505/707.',current_status:'Original S339 and index S340 retrieved and reviewed. All four proposed parent links supported; Labrosse dit Raymond is explicitly recorded. Complete entry and signatures are on the saved spread. The earlier image 324 remains unrelated and excluded. Exact births and earlier ancestry require separate records.',source_ids:['S313','S339','S340']});
+  data.research_queue.find(q=>q.id==='Q19').current_status='Clément’s original first marriage S338 (24 October 1786) explicitly names Joseph Royer and deceased Geneviève Therrien; remarriage S330 (30 July 1805) is also reviewed. The reported 12 February 1764 birth/baptism remains unresolved after inspecting the 9–17 February entries on manuscript p.193, image 107/160 of the 1749–1773 Saint-Charles volume. This is a bounded search, not proof of absence. Check a duplicate register or the date/parish attribution next. Earlier Royer links and the Isabelle/Élisabeth Pépin question remain open.';
+  data.version='2026-12-09-st-jacques-marriage';
+})();
