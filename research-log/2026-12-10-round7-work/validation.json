@@ -1,0 +1,16 @@
+{
+  "people": 527,
+  "parent_links": 542,
+  "sources": 345,
+  "document_images": 130,
+  "new_finding_aids": [
+    "S344",
+    "S345"
+  ],
+  "all_parent_edges_and_statuses_unchanged": true,
+  "no_vital_dates_or_aliases_changed": true,
+  "finding_aids_do_not_create_verified_events": true,
+  "all_document_assets_and_sources_resolve": true,
+  "private_school_scans_not_added": true,
+  "all_checks_passed": true
+}

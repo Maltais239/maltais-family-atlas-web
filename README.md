@@ -18,7 +18,7 @@ The Beaumont book is a family-provided history published in 1985; its photograph
 
 The app is static HTML, CSS and JavaScript with no external runtime services. Fonts and images are bundled locally. Google Maps and original-source links open externally. Personal notes are saved in the visitor’s browser and can be exported.
 
-The deployed project lives at the repository root. `research.json` and `data.js` are the synchronized base snapshot. The current app then applies `poitiers-sources.js`, `parish-updates.js`, `round6-originals.js` and `record-status.js`; exports include those supplements. `build.py` belongs to the earlier `dist` layout; adapt it before using it here. The app’s Save HTML control includes the current offline manifest.
+The deployed project lives at the repository root. `research.json` and `data.js` are the synchronized base snapshot. The current app then applies `poitiers-sources.js`, `parish-updates.js`, `round6-originals.js` `record-status.js` and `round7-work.js`; exports include those supplements. `build.py` belongs to the earlier `dist` layout; adapt it before using it here. The app’s Save HTML control includes the current offline manifest.
 
 Research audits for this pass are in `research-log/2026-12-02-family-lines/`. The standalone HTML and full editable backup are supplied in the matching GitHub release.
 
@@ -134,3 +134,5 @@ Reconciled twelve already-reviewed tasks whose queue entries still appeared unfi
 Anna Marie’s own account of Youville attendance, relayed by Darren, is recorded as family testimony (S341), with approximately 1923–1932 explicitly tentative. External LAC citations S342/S343 identify the reviewed 1931 Anna and 1926 Mary census rows. Both remain identity candidates; the 1926 age and parental-birthplace conflicts remain visible. They do not create saved-image or direct-parentage coverage. No private census copy, school packet, request form, email address or archive correspondence is published. Her direct parentage record and personal pupil/admission file remain outstanding.
 
 The main Round 6 originals S337–S340 are already integrated and not reassigned. The remaining nearer-family priorities are Anna Marie’s direct parent connection, Albert’s connecting birth/household, and the Albert–Hélène/Nellie marriage/name bridge. See `research-log/2026-12-10-record-status/`.
+
+Round 7 Work retrieved Mary Louise Royer’s 1923 Beaumont death-index candidate (registration 2646, S344) and the 21 March 1955 EPL obituary-index locator for David Alphonse Royer (S345). Neither proves Anna Marie’s parentage. The new complete index page is preserved, and no parent edge is upgraded. See `research-log/2026-12-10-round7-work/`.
