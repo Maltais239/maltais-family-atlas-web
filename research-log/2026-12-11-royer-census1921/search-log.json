@@ -1,0 +1,26 @@
+{
+  "reviewed": "2026-12-11",
+  "source": "S357",
+  "public_record_url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=census&IdNumber=62926100&ST=SCTB",
+  "image": "e002864836",
+  "district": "11 Strathcona",
+  "subdistrict": "22",
+  "page": 13,
+  "household": 125,
+  "original_rows_visually_read": [21, 22, 23],
+  "reel": "T-25761",
+  "queries": [
+    {"year":1921,"first_name":"Alphonse","surname":"Royer","province_filter":null,"index_results":11,"note":"Two Alberta results, ages4 and49; the adult age49 original was inspected. The initial Alberta checkbox did not persist in the submitted query; the result set was national."},
+    {"year":1921,"first_name":"Ann*","surname":"Royer","province_filter":"Alberta","index_results":0,"note":"No index match, not proof of absence from the census."},
+    {"year":1921,"first_name":null,"surname":"Royer","province_filter":"Alberta","index_results":54,"index_results_reviewed":54,"original_pages_reviewed_for_this_query":0,"note":"All54 index entries displayed at100 per page. No Anna/Marie child identified; the only indexed age2 children were Beatrice and Donald, not assigned to Anna Marie. This was not a visual review of all associated original pages."}
+  ],
+  "original_age_readings": {"Alphonse":49,"Marie_Louise":40,"Zoe_Brochu":88},
+  "index_discrepancy": {"item":"62926102","indexed_name":"Zoe Broche","indexed_age":38,"original_reading":"Zoé Brochu, mother,88"},
+  "anna_in_household125": false,
+  "mother_maiden_name_printed": false,
+  "original_downloaded": false,
+  "image_republished": false,
+  "download_notice": "The download dialog requested agreement to research/private-study use. It was cancelled without accepting or downloading.",
+  "relationship_changes": [],
+  "map": {"supported":20,"unresolved":4}
+}

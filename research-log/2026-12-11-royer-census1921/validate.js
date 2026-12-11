@@ -1,0 +1,28 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const c={window:{}};vm.createContext(c);
+const scripts=['data.js','archive-extra.js','census.js','extension.js','checklist.js','poitiers-sources.js','parish-updates.js','round6-originals.js','record-status.js','round7-work.js','albert-baptism.js','royer-newspapers.js','round8-work.js','leblanc-minnesota.js','helene-obituary.js'];
+for(const f of scripts)vm.runInContext(fs.readFileSync(f,'utf8'),c,{filename:f});
+const clone=x=>JSON.parse(JSON.stringify(x)),before=clone(c.window.FAMILY_RESEARCH);
+const auditBefore=clone(c.window.ATLAS_RECORD_AUDIT.events);
+const m=fs.readFileSync('app.js','utf8').match(/const RECORDS = (\[[\s\S]*?\n  \]);/);
+const records=[...vm.runInNewContext('('+m[1]+')'),...c.window.ATLAS_ADDITIONS.records,...c.window.ATLAS_CENSUS.records,...c.window.ATLAS_EXTENSION.records];
+const coverageBefore=c.window.AtlasChecklist.create(c.window.FAMILY_RESEARCH,records,[]);
+vm.runInContext(fs.readFileSync('royer-census1921.js','utf8'),c,{filename:'royer-census1921.js'});const d=c.window.FAMILY_RESEARCH;
+assert.deepStrictEqual(clone(d.relationships),before.relationships);
+for(const p of d.people){const b=before.people.find(x=>x.id===p.id);for(const k of ['name','display_name','aliases','birth_display','death_display'])assert.deepStrictEqual(p[k],b[k],p.id+':'+k);}
+assert.equal(d.people.length,527);assert.equal(d.relationships.length,542);assert.equal(d.sources.length,357);assert.equal(records.length,134);
+for(const k of ['people','sources','relationships','claims'])assert.equal(new Set(d[k].map(x=>x.id)).size,d[k].length);
+const sourceIDs=new Set(d.sources.map(s=>s.id));for(const k of ['people','relationships','claims','research_queue'])for(const x of d[k])for(const id of x.source_ids||[])assert(sourceIDs.has(id),x.id+':'+id);
+const s=d.sources.find(s=>s.id==='S357');assert.equal(s.local_files,'');assert(s.evaluation.includes('Anna Marie is not listed'));assert(s.evaluation.includes('maiden surname Lessard is not printed'));
+assert(!d.people.find(p=>p.id==='P02').source_ids.includes('S357'));
+assert.equal(c.window.ATLAS_RECORD_AUDIT.events.length,auditBefore.length+1);const event=c.window.ATLAS_RECORD_AUDIT.events.find(e=>e.source==='S357');assert.deepStrictEqual(clone(event.event_subjects),['P07','P08','P18']);assert.equal(event.files.length,0);assert.equal(event.candidate_people.length,0);
+const coverageAfter=c.window.AtlasChecklist.create(d,records,[]);assert.equal(coverageAfter.byPerson.get('P02').found.census.length,coverageBefore.byPerson.get('P02').found.census.length);assert(!coverageAfter.byPerson.get('P02').found.census.some(e=>e.source==='S357'));
+for(const id of ['P07','P08','P18'])assert.equal(coverageAfter.byPerson.get(id).found.census.length,coverageBefore.byPerson.get(id).found.census.length,id+': external reference must not claim a saved image');
+assert.equal(d.sources.find(s=>s.id==='S356').local_files,'');assert.equal(c.window.ATLAS_RECORD_AUDIT.events.find(e=>e.source==='S356').files.length,0);
+for(const id of ['Q01','Q02'])assert(d.research_queue.find(q=>q.id===id).paused);
+const map=JSON.parse(fs.readFileSync('research-log/2026-12-11-helene-obituary/fan-record-data.json'));assert.equal(map.flat().filter(x=>x.status==='record').length,20);assert.deepStrictEqual(map.flat().filter(x=>x.status==='need').map(x=>x.id).sort(),['P08','P16','P27','P28']);
+const html=fs.readFileSync('index.html','utf8');assert(html.indexOf('helene-obituary.js')<html.indexOf('royer-census1921.js'));assert(html.indexOf('royer-census1921.js')<html.indexOf('document-texts.js'));
+for(const f of ['royer-census1921.js','offline.js'])new vm.Script(fs.readFileSync(f,'utf8'),{filename:f});
+const report={people:527,parent_links:542,sources:357,document_images:134,supported_map_links:20,unresolved_map_links:4,all_relationships_unchanged:true,all_names_dates_and_aliases_unchanged:true,anna_not_assigned_to_household:true,no_new_record_image_or_saved_image_checkbox:true,private_obituary_images_still_private:true,paused_searches_preserved:true,all_checks_passed:true};
+fs.writeFileSync('research-log/2026-12-11-royer-census1921/validation.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
