@@ -1,0 +1,33 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const c={window:{}};vm.createContext(c);
+const scripts=['data.js','archive-extra.js','census.js','extension.js','checklist.js','poitiers-sources.js','parish-updates.js','round6-originals.js','record-status.js','round7-work.js','albert-baptism.js','royer-newspapers.js'];
+for(const f of scripts)vm.runInContext(fs.readFileSync(f,'utf8'),c,{filename:f});
+const clone=x=>JSON.parse(JSON.stringify(x)),before=clone(c.window.FAMILY_RESEARCH);
+vm.runInContext(fs.readFileSync('round8-work.js','utf8'),c,{filename:'round8-work.js'});
+const d=c.window.FAMILY_RESEARCH;
+assert.deepStrictEqual(clone(d.relationships),before.relationships,'No parent link upgrades without new proof');
+assert.equal(d.people.length,527);assert.equal(d.relationships.length,542);assert.equal(d.sources.length,354);
+for(const key of ['people','sources','relationships','claims'])assert.equal(new Set(d[key].map(x=>x.id)).size,d[key].length,key);
+for(const p of d.people){const b=before.people.find(b=>b.id===p.id);for(const key of ['birth_display','death_display','display_name','aliases'])assert.deepStrictEqual(p[key],b[key],p.id+':'+key);}
+for(const id of ['Q01','Q02'])assert(d.research_queue.find(q=>q.id===id).paused);
+for(const id of ['Q-NELLIE-DEATH-1952','Q-HELENE-OBIT-1979','Q-AMANDA-BIRTH-1906'])assert.equal(d.research_queue.filter(q=>q.id===id).length,1);
+const sourceIds=new Set(d.sources.map(s=>s.id));
+for(const key of ['people','relationships','claims','research_queue'])for(const obj of d[key])for(const id of obj.source_ids||[])assert(sourceIds.has(id),obj.id+':'+id);
+const builtIn=fs.readFileSync('app.js','utf8').match(/const RECORDS = (\[[\s\S]*?\n  \]);/);
+const records=[...vm.runInNewContext('('+builtIn[1]+')'),...c.window.ATLAS_ADDITIONS.records,...c.window.ATLAS_CENSUS.records,...c.window.ATLAS_EXTENSION.records];
+assert.equal(records.length,133);
+for(const r of records){assert(sourceIds.has(r.source),r.source);if(r.source==='S351')assert(fs.existsSync('assets/'+r.file));}
+const ck=c.window.AtlasChecklist.create(d,records,[]),n=ck.byPerson.get('P06').found;
+assert(n.indexes.some(e=>e.source==='S351'));assert(n.candidates.some(e=>e.source==='S354'));
+assert(!n.birth.some(e=>e.source==='S354'));assert(!n.death.some(e=>e.source==='S351'));
+assert.equal(ck.byPerson.get('P02').found.census.length,0);assert.equal(ck.byPerson.get('P02').found.candidates.length,2);
+assert(ck.byPerson.get('P12').found.candidates.some(e=>e.source==='S352'));
+for(const e of c.window.ATLAS_RECORD_AUDIT.events.filter(e=>['S350','S351','S352','S354'].includes(e.source)))assert.equal(e.named_parents.length,0);
+const map=JSON.parse(fs.readFileSync('research-log/2026-12-10-royer-newspapers/fan-record-data.json'));
+assert.equal(map.flat().filter(p=>p.status==='record').length,19);assert.equal(map.flat().filter(p=>p.status==='need').length,5);
+const html=fs.readFileSync('index.html','utf8');assert(html.indexOf('royer-newspapers.js')<html.indexOf('round8-work.js'));assert(html.indexOf('round8-work.js')<html.indexOf('document-texts.js'));
+for(const f of [...scripts,'round8-work.js','document-texts.js','offline.js'])new vm.Script(fs.readFileSync(f,'utf8'),{filename:f});
+assert(JSON.parse(fs.readFileSync('parish-assets.json')).assets.includes('Nellie-St-Jacques-1952-Death-Index.jpg'));
+const report={people:527,parent_links:542,sources:354,document_images:133,changed_parent_links:[],supported_map_links:19,unresolved_map_links:5,canonical_dates_and_aliases_unchanged:true,full_registration_checkboxes_not_awarded_to_indexes:true,community_birth_attachment_qualified_as_candidate:true,paused_registration_searches_preserved:true,census_candidate_qualifications_preserved:true,all_checks_passed:true};
+fs.writeFileSync('research-log/2026-12-10-round8-work/validation.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));

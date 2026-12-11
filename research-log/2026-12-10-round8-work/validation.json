@@ -1,0 +1,15 @@
+{
+  "people": 527,
+  "parent_links": 542,
+  "sources": 354,
+  "document_images": 133,
+  "changed_parent_links": [],
+  "supported_map_links": 19,
+  "unresolved_map_links": 5,
+  "canonical_dates_and_aliases_unchanged": true,
+  "full_registration_checkboxes_not_awarded_to_indexes": true,
+  "community_birth_attachment_qualified_as_candidate": true,
+  "paused_registration_searches_preserved": true,
+  "census_candidate_qualifications_preserved": true,
+  "all_checks_passed": true
+}
