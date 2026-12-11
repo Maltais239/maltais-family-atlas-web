@@ -1,0 +1,33 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const c={window:{}};vm.createContext(c);
+const scripts=['data.js','archive-extra.js','census.js','extension.js','checklist.js','poitiers-sources.js','parish-updates.js','round6-originals.js','record-status.js','round7-work.js','albert-baptism.js'];
+for(const f of scripts)vm.runInContext(fs.readFileSync(f,'utf8'),c,{filename:f});
+const clone=x=>JSON.parse(JSON.stringify(x)),before=clone(c.window.FAMILY_RESEARCH);
+vm.runInContext(fs.readFileSync('royer-newspapers.js','utf8'),c,{filename:'royer-newspapers.js'});
+const d=c.window.FAMILY_RESEARCH;
+const changed=d.relationships.filter(r=>JSON.stringify(r)!==JSON.stringify(before.relationships.find(b=>b.id===r.id)));
+assert.deepStrictEqual(clone(changed.map(r=>r.id)),['R003']);
+assert.equal(changed[0].child_id,'P02');assert.equal(changed[0].parent_id,'P07');assert(changed[0].source_ids.includes('S348'));
+assert.equal(d.people.length,527);assert.equal(d.relationships.length,542);assert.equal(d.sources.length,349);
+for(const key of ['people','sources','relationships','claims'])assert.equal(new Set(d[key].map(x=>x.id)).size,d[key].length,key);
+for(const p of d.people){const b=before.people.find(b=>b.id===p.id);for(const key of ['birth_display','death_display','display_name'])assert.deepStrictEqual(p[key],b[key],p.id+':'+key);}
+for(const id of ['Q01','Q02'])assert(d.research_queue.find(q=>q.id===id).paused);
+assert(!d.research_queue.find(q=>q.id==='Q-ANNA-PARENTS').completed);assert(d.research_queue.find(q=>q.id==='Q-ANNA-FATHER').completed);
+const sourceIds=new Set(d.sources.map(s=>s.id));for(const p of d.people)for(const id of p.source_ids||[])assert(sourceIds.has(id),id);
+for(const claim of d.claims)for(const id of claim.source_ids||[])assert(sourceIds.has(id),id);
+const events=c.window.ATLAS_RECORD_AUDIT.events.filter(e=>['S348','S349'].includes(e.source));
+assert.equal(events.length,2);for(const e of events){assert.equal(e.kind,'newspaper');assert.equal(e.event_subjects.length,0);assert.equal(e.files.length,0);}
+const app=fs.readFileSync('app.js','utf8'),builtIn=app.match(/const RECORDS = (\[[\s\S]*?\n  \]);/);
+const records=[...vm.runInNewContext('('+builtIn[1]+')'),...c.window.ATLAS_ADDITIONS.records,...c.window.ATLAS_CENSUS.records,...c.window.ATLAS_EXTENSION.records];
+assert.equal(records.length,132);
+const ck=c.window.AtlasChecklist.create(d,records,[]);
+assert.equal(ck.byPerson.get('P02').found.census.length,0);assert.equal(ck.byPerson.get('P02').found.candidates.length,2);
+for(const e of ck.byPerson.get('P02').found.marriage)assert(!['S348','S349'].includes(e.source));
+const map=JSON.parse(fs.readFileSync('research-log/2026-12-10-royer-newspapers/fan-record-data.json'));
+assert.equal(map.flat().filter(p=>p.status==='record').length,19);
+assert.deepStrictEqual(map.flat().filter(p=>p.status==='need').map(p=>p.id).sort(),['P08','P12','P16','P27','P28']);
+const html=fs.readFileSync('index.html','utf8');assert(html.indexOf('albert-baptism.js')<html.indexOf('royer-newspapers.js'));assert(html.indexOf('royer-newspapers.js')<html.indexOf('document-texts.js'));
+for(const f of [...scripts,'royer-newspapers.js','document-texts.js'])new vm.Script(fs.readFileSync(f,'utf8'),{filename:f});
+const report={people:527,parent_links:542,sources:349,document_images:132,changed_parent_links:['R003'],supported_map_links:19,unresolved_map_links:5,maternal_link_unchanged:true,existing_birth_and_death_dates_unchanged:true,no_new_marriage_act_checkbox:true,paused_registration_searches_preserved:true,census_candidate_qualifications_preserved:true,all_checks_passed:true};
+fs.writeFileSync('research-log/2026-12-10-royer-newspapers/validation.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));

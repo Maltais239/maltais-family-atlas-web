@@ -4,10 +4,10 @@ Family history for Darren Maltais, built around Raymond St. Jacques and Anna Mar
 
 ## Current edition — 10 December 2026
 
-- 527 people, 542 parent relationships and 343 cited sources.
+- 527 people, 542 parent relationships and 349 cited sources.
 - A fan with up to twelve ancestor generations (thirteen including Darren), pedigree, timeline, and a new Paternal lines view following the Maltais, Gobeil, St. Jacques dit Cheval, Royer and Lavigne dit Rivard lines farther back.
 - 44 preserved album images: 34 Beaumont photographs and 10 PAA reference copies, including some alternate copies of book photographs.
-- 129 document images. Some are details, indexes or reproductions, not independent original events. Fourteen records have French readings and English translations.
+- 132 document images. Some are details, indexes or reproductions, not independent original events. Fifteen records have French readings and English translations. Two further contemporary newspaper reports are linked to their external original PDFs.
 - Full book pages, citations, source limits, and 77 Google Maps place searches.
 
 Compiled ancestry remains provisional. Reading an early ancestor’s record does not prove every connecting generation. Dit/dite names are kept per person and source. Cousins can be found in the album and search, and do not occupy positions in Darren’s ancestor chart. Dates are qualified as baptism, burial, reported or disputed where appropriate.
@@ -18,7 +18,9 @@ The Beaumont book is a family-provided history published in 1985; its photograph
 
 The app is static HTML, CSS and JavaScript with no external runtime services. Fonts and images are bundled locally. Google Maps and original-source links open externally. Personal notes are saved in the visitor’s browser and can be exported.
 
-The deployed project lives at the repository root. `research.json` and `data.js` are the synchronized base snapshot. The current app then applies `poitiers-sources.js`, `parish-updates.js`, `round6-originals.js`, `record-status.js` `round7-work.js` and `albert-baptism.js`; exports include those supplements. `build.py` belongs to the earlier `dist` layout; adapt it before using it here. The app’s Save HTML control includes the current offline manifest.
+The deployed project lives at the repository root. `research.json` and `data.js` are the synchronized base snapshot. The current app then applies `poitiers-sources.js`, `parish-updates.js`, `round6-originals.js`, `record-status.js`, `round7-work.js`, `albert-baptism.js` and `royer-newspapers.js`; exports include those supplements. `build.py` belongs to the earlier `dist` layout; adapt it before using it here. The app’s Save HTML control includes the current offline manifest.
+
+Anna Marie’s father link is now supported by the original 23 June 1937 La Survivance wedding report (S348), which explicitly names Anna-Marie Royer, Raymond Saint-Jacques and their fathers. The report gives 7 June 1937 at Beaumont. S349, the 30 March 1955 funeral report, corroborates Alphonse’s St-Jacques daughter. Neither report names Anna Marie’s mother. The four-generation evidence map now has **19 supported links and 5 unresolved links**. See `research-log/2026-12-10-royer-newspapers/` for the exact readings and limits. The newspapers remain linked external scans; they do not check the full marriage-act box.
 
 Research audits for this pass are in `research-log/2026-12-02-family-lines/`. The standalone HTML and full editable backup are supplied in the matching GitHub release.
 
