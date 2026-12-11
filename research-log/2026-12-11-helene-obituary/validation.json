@@ -1,0 +1,22 @@
+{
+  "people": 527,
+  "parent_links": 542,
+  "sources": 356,
+  "document_images": 134,
+  "changed_parent_links": [
+    "R008"
+  ],
+  "supported_map_links": 20,
+  "unresolved_map_links": 4,
+  "death_date_updated_for": [
+    "P12"
+  ],
+  "birth_dates_and_childhood_aliases_unchanged": true,
+  "clipped_surname_completion_explicitly_from_book": true,
+  "own_parents_not_in_visible_excerpts": true,
+  "full_notice_not_claimed": true,
+  "no_new_vital_act_checkbox": true,
+  "minnesota_and_anna_census_candidates_preserved": true,
+  "paused_searches_preserved": true,
+  "all_checks_passed": true
+}

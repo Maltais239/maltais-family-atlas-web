@@ -1,0 +1,309 @@
+[
+  [
+    {
+      "id": "ROOT",
+      "name": "Darren Maltais",
+      "status": "family"
+    }
+  ],
+  [
+    {
+      "id": "MOTHER",
+      "name": "Mother",
+      "status": "family"
+    },
+    {
+      "id": "FATHER",
+      "name": "Father",
+      "status": "family"
+    }
+  ],
+  [
+    {
+      "id": "P01",
+      "name": "Raymond St. Jacques",
+      "status": "family"
+    },
+    {
+      "id": "P02",
+      "name": "Anna Marie Royer",
+      "status": "family"
+    },
+    {
+      "id": "P03",
+      "name": "Thomas Edmond Maltais",
+      "status": "family"
+    },
+    {
+      "id": "P04",
+      "name": "Amanda Lavigne",
+      "status": "family"
+    }
+  ],
+  [
+    {
+      "id": "P05",
+      "name": "Joseph St. Jacques",
+      "child": "Raymond St. Jacques",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S13",
+        "S122"
+      ]
+    },
+    {
+      "id": "P06",
+      "name": "Nellie Vallée",
+      "child": "Raymond St. Jacques",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S13",
+        "S122"
+      ]
+    },
+    {
+      "id": "P07",
+      "name": "Alphonse Royer",
+      "child": "Anna Marie Royer",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S14",
+        "S348",
+        "S349",
+        "S08",
+        "S09"
+      ]
+    },
+    {
+      "id": "P08",
+      "name": "Marie-Louise Lessard",
+      "child": "Anna Marie Royer",
+      "status": "need",
+      "source_ids": [
+        "S01",
+        "S14"
+      ]
+    },
+    {
+      "id": "P09",
+      "name": "Adélard Maltais",
+      "child": "Thomas Edmond Maltais",
+      "status": "record",
+      "source_ids": [
+        "S03",
+        "S01"
+      ]
+    },
+    {
+      "id": "P10",
+      "name": "Alice Gobeil",
+      "child": "Thomas Edmond Maltais",
+      "status": "record",
+      "source_ids": [
+        "S03",
+        "S01"
+      ]
+    },
+    {
+      "id": "P11",
+      "name": "Albert Lavigne",
+      "child": "Amanda Lavigne",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S21",
+        "S124"
+      ]
+    },
+    {
+      "id": "P12",
+      "name": "Hélène LeBlanc",
+      "child": "Amanda Lavigne",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S356"
+      ],
+      "note": "Original obituary excerpts correlated with the Beaumont book; daughter surname partly clipped."
+    }
+  ],
+  [
+    {
+      "id": "P13",
+      "name": "Michel St. Jacques",
+      "child": "Joseph St. Jacques",
+      "status": "record",
+      "source_ids": [
+        "S02",
+        "S13",
+        "S333"
+      ]
+    },
+    {
+      "id": "P14",
+      "name": "Célina Labrosse",
+      "child": "Joseph St. Jacques",
+      "status": "record",
+      "source_ids": [
+        "S02",
+        "S13",
+        "S333"
+      ]
+    },
+    {
+      "id": "P15",
+      "name": "Edmond Vallée",
+      "child": "Nellie Vallée",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S10",
+        "S02"
+      ]
+    },
+    {
+      "id": "P16",
+      "name": "Évangéline Picard",
+      "child": "Nellie Vallée",
+      "status": "need",
+      "source_ids": [
+        "S01",
+        "S10",
+        "S02"
+      ]
+    },
+    {
+      "id": "P17",
+      "name": "Jean-Baptiste Royer",
+      "child": "Alphonse Royer",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S11",
+        "S14",
+        "S17",
+        "S297"
+      ]
+    },
+    {
+      "id": "P18",
+      "name": "Zoria Brochu",
+      "child": "Alphonse Royer",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S11",
+        "S14",
+        "S17",
+        "S297"
+      ]
+    },
+    {
+      "id": "P19",
+      "name": "David Lessard",
+      "child": "Marie-Louise Lessard",
+      "status": "record",
+      "source_ids": [
+        "S05",
+        "S18"
+      ]
+    },
+    {
+      "id": "P20",
+      "name": "Marie-Henriette Paré",
+      "child": "Marie-Louise Lessard",
+      "status": "record",
+      "source_ids": [
+        "S05",
+        "S18"
+      ]
+    },
+    {
+      "id": "P21",
+      "name": "Joseph Maltais",
+      "child": "Adélard Maltais",
+      "status": "record",
+      "source_ids": [
+        "S04",
+        "S284"
+      ]
+    },
+    {
+      "id": "P22",
+      "name": "Luce Larouche",
+      "child": "Adélard Maltais",
+      "status": "record",
+      "source_ids": [
+        "S04",
+        "S284"
+      ]
+    },
+    {
+      "id": "P23",
+      "name": "Alexandre Gobeil",
+      "child": "Alice Gobeil",
+      "status": "record",
+      "source_ids": [
+        "S04",
+        "S31"
+      ]
+    },
+    {
+      "id": "P24",
+      "name": "Mathilde Lachance",
+      "child": "Alice Gobeil",
+      "status": "record",
+      "source_ids": [
+        "S04",
+        "S31"
+      ]
+    },
+    {
+      "id": "P25",
+      "name": "Uldoric Lavigne",
+      "child": "Albert Lavigne",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S21",
+        "S346"
+      ]
+    },
+    {
+      "id": "P26",
+      "name": "Marguerite Dubois",
+      "child": "Albert Lavigne",
+      "status": "record",
+      "source_ids": [
+        "S01",
+        "S21",
+        "S346"
+      ]
+    },
+    {
+      "id": "P27",
+      "name": "Frédéric LeBlanc",
+      "child": "Hélène LeBlanc",
+      "status": "need",
+      "source_ids": [
+        "S01",
+        "S21",
+        "S23"
+      ]
+    },
+    {
+      "id": "P28",
+      "name": "Amanda Gagnon",
+      "child": "Hélène LeBlanc",
+      "status": "need",
+      "source_ids": [
+        "S01",
+        "S21",
+        "S23"
+      ]
+    }
+  ]
+]
