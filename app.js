@@ -868,7 +868,7 @@
   }
   function linkedDocumentCard(record) {
     const source=sources.get(record.source);
-    return `<article class="document-card linked-document-card"><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><p class="linked-document-summary">${escape(record.summary)}</p><a class="document-open" href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">${escape(record.linkLabel || 'Read the original notice')}</a></div></article>`;
+    return `<article class="document-card linked-document-card"><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><p class="linked-document-summary">${escape(record.summary)}</p><a class="document-open" href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">${escape(record.linkLabel || 'Read the original notice')}</a>${record.additionalUrl?` <a class="document-open" href="${escape(record.additionalUrl)}" target="_blank" rel="noopener noreferrer">Open the additional archive image</a>`:''}</div></article>`;
   }
   function renderDocuments() {
     const originals=RECORDS.filter(record=>/Original/.test(record.type)).length;
