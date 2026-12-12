@@ -26,10 +26,10 @@
   parentLinks.set('FATHER',{father:familyLink('P03'),mother:familyLink('P04')});
 
   const BRANCHES = {
-    'St. Jacques':{fill:'#dfae97',swatch:'jacques',label:'St. Jacques dit Cheval'},
+    'St. Jacques':{fill:'#dfae97',swatch:'jacques',label:'St. Jacques / Cheval'},
     'Royer':{fill:'#a9b28f',swatch:'royer'},
     'Maltais':{fill:'#e3c58f',swatch:'maltais'},
-    'Lavigne':{fill:'#a6b3c5',swatch:'lavigne',label:'Lavigne dit Rivard'}
+    'Lavigne':{fill:'#a6b3c5',swatch:'lavigne',label:'Lavigne / Rivard'}
   };
   const SHORT_NAMES = {P03:'Thomas Maltais',P20:'Henriette Paré',P24:'Mathilde Lachance',P40:'Marie-Angèle Baucher',P51:'Alexis Rivard',P62:'Angélique Pépin',P69:'Jean-Baptiste Maltais',P71:'François Nicolas Malteste'};
   const PHOTOS = {
@@ -77,6 +77,7 @@
   RECORDS.push(...(window.ATLAS_CENSUS?.records || []));
   const ALBUM=window.ATLAS_ALBUM || [];
   RECORDS.push(...(window.ATLAS_EXTENSION?.records || []));
+  const LINKED_DOCUMENTS = window.ATLAS_EXTENSION?.linkedDocuments || [];
   Object.assign(PHOTOS, window.ATLAS_EXTENSION?.photos || {});
   Object.assign(STORIES, window.ATLAS_EXTENSION?.stories || {});
   const pageGroups=[
@@ -560,8 +561,9 @@
     }
     if(state.detail==='records') {
       const records=RECORDS.filter(record=>record.people.includes(person.id));
+      const linked=LINKED_DOCUMENTS.filter(record=>record.people.includes(person.id));
       const related=(person.source_ids || []).map(id=>sources.get(id)).filter(Boolean);
-      target.innerHTML=`${records.map(record=>`<button class="record-card" data-record="${RECORDS.indexOf(record)}"><img loading="lazy" src="${asset(record.file)}" alt="Preview of ${escape(record.title)}"><span><strong>${escape(record.title)}</strong><small>${escape(record.date)}</small><span class="record-type">${escape(record.type)}</span></span></button>`).join('')}${records.length?'':'<p class="small-note">Original images for this person are a research target. The linked references below show the current evidence.</p>'}${related.length?'<p class="section-label">Linked references</p><div class="source-list-compact">'+related.map(source=>`<button data-source-id="${source.id}">${escape(source.title)}<small>${source.id} · ${escape(source.type)}</small></button>`).join('')+'</div>':''}`;
+      target.innerHTML=`${linked.map(linkedDocumentCard).join('')}${records.map(record=>`<button class="record-card" data-record="${RECORDS.indexOf(record)}"><img loading="lazy" src="${asset(record.file)}" alt="Preview of ${escape(record.title)}"><span><strong>${escape(record.title)}</strong><small>${escape(record.date)}</small><span class="record-type">${escape(record.type)}</span></span></button>`).join('')}${records.length||linked.length?'':'<p class="small-note">Original images for this person are a research target. The linked references below show the current evidence.</p>'}${related.length?'<p class="section-label">Linked references</p><div class="source-list-compact">'+related.map(source=>`<button data-source-id="${source.id}">${escape(source.title)}<small>${source.id} · ${escape(source.type)}</small></button>`).join('')+'</div>':''}`;
       bindRecordButtons(target);bindSourceButtons(target);return;
     }
     const story=STORIES[person.id];
@@ -838,6 +840,7 @@
   }
 
   function documentCategory(record) {
+    if(/newspaper/i.test(record.type))return 'newspaper';
     if(/census/i.test(record.type))return 'census';
     if(/history/i.test(record.type))return 'book';
     if(/chart/i.test(record.type))return 'chart';
@@ -853,15 +856,20 @@
   function filteredDocuments() {
     const query=normalize(state.documentQuery);
     const branchIds=state.documentBranch==='all'?null:ancestorsOf(state.documentBranch);
-    return RECORDS.map((record,index)=>({record,index})).filter(({record})=>{
-      const text=[record.title,record.date,record.type,...record.people.map(id=>people.get(id)?.name || '')].join(' ');
+    const entries=[...LINKED_DOCUMENTS.map(record=>({record,index:null})),...RECORDS.map((record,index)=>({record,index}))];
+    return entries.filter(({record})=>{
+      const text=[record.title,record.date,record.type,record.summary,...record.people.map(id=>people.get(id)?.name || '')].join(' ');
       return (state.documentYear==='all'||censusYear(record)===state.documentYear)&&(!query||normalize(text).includes(query))&&(state.documentType==='all'||documentCategory(record)===state.documentType)&&(!branchIds||record.people.some(id=>branchIds.has(id)||people.get(id)?.branch===people.get(state.documentBranch)?.branch));
     });
+  }
+  function linkedDocumentCard(record) {
+    const source=sources.get(record.source);
+    return `<article class="document-card linked-document-card"><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><p class="linked-document-summary">${escape(record.summary)}</p><a class="document-open" href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">Read the original notice</a></div></article>`;
   }
   function renderDocuments() {
     const originals=RECORDS.filter(record=>/Original/.test(record.type)).length;
     const censusYears=[...new Set(RECORDS.map(censusYear).filter(Boolean))].sort((a,b)=>parseInt(a)-parseInt(b));
-    $('#content-view').innerHTML=`<div class="document-hero"><p class="page-intro">Open the actual pages behind the family story. Read a baptism, compare a census household, or return to a Beaumont family account. Each document keeps its citation and research limits.</p><div class="document-stats"><span><strong>${RECORDS.length}</strong> document images</span><span><strong>${originals}</strong> original record images</span><span>4 family branches</span></div></div><div class="document-filters census-doc-filters"><label class="sr-only" for="document-search">Search documents</label><input id="document-search" type="search" placeholder="Search a person, place or document" value="${escape(state.documentQuery)}"><label class="sr-only" for="document-type">Document type</label><select id="document-type"><option value="all">All documents</option><option value="baptism">Birth & baptism</option><option value="marriage">Marriage & indexes</option><option value="burial">Death & burial</option><option value="census">Census pages</option><option value="book">Beaumont book</option><option value="chart">Family chart</option><option value="notarial">Migration & notarial</option><option value="research">Research & dossiers</option></select><label class="sr-only" for="document-branch">Family branch</label><select id="document-branch"><option value="all">All families</option><option value="P01">St. Jacques</option><option value="P02">Royer</option><option value="P03">Maltais</option><option value="P04">Lavigne</option></select><label class="sr-only" for="document-year">Census year</label><select id="document-year"><option value="all">All census years</option>${censusYears.map(year=>`<option value="${escape(year)}">${escape(year)} census</option>`).join('')}</select></div><p id="document-count" class="document-count" aria-live="polite"></p><div id="document-grid" class="document-grid"></div><p class="story-research-note">The expanded family lines include research leads and selected archival images. Each document explains what it supports; the remaining connecting generations still need original-record checks. Book pages are family recollections; an index entry is a finding aid to a full registration.</p>`;
+    $('#content-view').innerHTML=`<div class="document-hero"><p class="page-intro">Open the actual pages behind the family story. Read a baptism, compare a census household, or return to a Beaumont family account. Each document keeps its citation and research limits.</p><div class="document-stats"><span><strong>${RECORDS.length}</strong> document images</span><span><strong>${originals}</strong> original record images</span><span>4 family branches</span></div></div><div class="document-filters census-doc-filters"><label class="sr-only" for="document-search">Search documents</label><input id="document-search" type="search" placeholder="Search a person, place or document" value="${escape(state.documentQuery)}"><label class="sr-only" for="document-type">Document type</label><select id="document-type"><option value="all">All documents</option><option value="baptism">Birth & baptism</option><option value="marriage">Marriage & indexes</option><option value="newspaper">Newspapers</option><option value="burial">Death & burial</option><option value="census">Census pages</option><option value="book">Beaumont book</option><option value="chart">Family chart</option><option value="notarial">Migration & notarial</option><option value="research">Research & dossiers</option></select><label class="sr-only" for="document-branch">Family branch</label><select id="document-branch"><option value="all">All families</option><option value="P01">St. Jacques</option><option value="P02">Royer</option><option value="P03">Maltais</option><option value="P04">Lavigne</option></select><label class="sr-only" for="document-year">Census year</label><select id="document-year"><option value="all">All census years</option>${censusYears.map(year=>`<option value="${escape(year)}">${escape(year)} census</option>`).join('')}</select></div><p id="document-count" class="document-count" aria-live="polite"></p><div id="document-grid" class="document-grid"></div><p class="story-research-note">The expanded family lines include research leads and selected archival images. Each document explains what it supports; the remaining connecting generations still need original-record checks. Book pages are family recollections; an index entry is a finding aid to a full registration.</p>`;
     $('#document-type').value=state.documentType;$('#document-branch').value=state.documentBranch;$('#document-year').value=state.documentYear;
     $('#document-search').oninput=event=>{state.documentQuery=event.target.value;renderDocumentCards();};
     $('#document-type').onchange=event=>{state.documentType=event.target.value;renderDocumentCards();};
@@ -872,8 +880,8 @@
   function renderDocumentCards() {
     const docs=filteredDocuments();
     $('#document-count').textContent=`${docs.length} ${docs.length===1?'document':'documents'} in this selection`;
-    $('#document-grid').innerHTML=docs.map(({record,index})=>`<article class="document-card"><button class="document-preview" data-record="${index}" aria-label="Read ${escape(record.title)}"><img loading="lazy" src="${asset(record.file)}" alt="${escape(record.title)} — archival page"></button><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><div class="document-person-list">${record.people.slice(0,3).map(id=>`<button data-document-person="${id}">${escape(shortName(people.get(id)))}</button>`).join('')}</div><button class="document-open" data-record="${index}">Read document</button></div></article>`).join('') || '<p class="no-documents">No documents match these filters. Choose another family or document type.</p>';
-    const sequence=docs.map(({index})=>index);
+    $('#document-grid').innerHTML=docs.map(({record,index})=>index===null?linkedDocumentCard(record):`<article class="document-card"><button class="document-preview" data-record="${index}" aria-label="Read ${escape(record.title)}"><img loading="lazy" src="${asset(record.file)}" alt="${escape(record.title)} — archival page"></button><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><div class="document-person-list">${record.people.slice(0,3).map(id=>`<button data-document-person="${id}">${escape(shortName(people.get(id)))}</button>`).join('')}</div><button class="document-open" data-record="${index}">Read document</button></div></article>`).join('') || '<p class="no-documents">No documents match these filters. Choose another family or document type.</p>';
+    const sequence=docs.map(({index})=>index).filter(index=>index!==null);
     $$('[data-record]',$('#document-grid')).forEach(button=>button.onclick=()=>showRecord(Number(button.dataset.record),sequence));
     $$('[data-document-person]',$('#document-grid')).forEach(button=>button.onclick=()=>{state.detail='records';selectPerson(button.dataset.documentPerson);});
     linkPlaces($('#document-grid'));

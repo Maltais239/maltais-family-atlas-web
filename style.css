@@ -81,3 +81,9 @@ body:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opac
 .record-translation[open] .record-text {
   margin-top: 10px;
 }
+
+.linked-document-card{border-top:3px solid var(--brick);background:var(--soft-brick)}
+.linked-document-card .document-card-body{padding:16px 12px}
+.linked-document-summary{font-size:.94rem;margin:10px 0 6px;max-width:36ch}
+.linked-document-card .document-open{display:inline-block;padding:10px 0 4px}
+.detail-content>.linked-document-card{margin-bottom:14px}

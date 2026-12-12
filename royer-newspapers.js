@@ -10,6 +10,16 @@
     {id:'S348', title:'Anna-Marie Royer and Raymond Saint-Jacques: original wedding report, 1937', type:'Original contemporary newspaper page reviewed', url:'https://archive.org/download/LSV_1937062301/LSV_1937062301.pdf#page=5', locator:weddingLocator, local_files:'', evaluation:weddingReading, accessed:'2026-12-10'},
     {id:'S349', title:'Alphonse Royer’s funeral and his St-Jacques daughter, 1955', type:'Original contemporary newspaper page reviewed', url:'https://archive.org/download/LSV_1955033001/LSV_1955033001.pdf#page=8', locator:funeralLocator, local_files:'', evaluation:funeralReading, accessed:'2026-12-10'}
   );
+  window.ATLAS_EXTENSION.linkedDocuments = [
+    {
+      people: ['P01', 'P02'],
+      source: 'S348',
+      title: 'Anna Marie and Raymond’s wedding announcement',
+      date: 'La Survivance · 23 June 1937 · page 5',
+      type: 'Newspaper notice',
+      summary: 'For their 7 June wedding in Beaumont, Joseph stood as witness for his son Raymond and Alphonse accompanied his daughter Anna Marie. After raising a glass at both fathers’ homes, the newlyweds went to Viking to visit the Merciers.'
+    }
+  ];
   const person = id => data.people.find(p=>p.id===id);
   for(const id of ['P01','P02','P07']) person(id).source_ids.push('S348','S349');
   person('P05').source_ids.push('S348');
