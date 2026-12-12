@@ -725,7 +725,7 @@
     $('#content-view').insertAdjacentHTML('beforeend',`<details class="place-index"><summary>All places in the research (${MAP_PLACES.length})</summary><div>${MAP_PLACES.map(p=>`<a href="${googleMapURL(p.query)}" target="_blank" rel="noopener noreferrer" title="${escape(p.context_note || p.query)}">${escape(p.label)}</a>`).join('')}</div></details><p class="small-note">Maps show present-day place searches. Historical parishes, institutions and farms may not have an exact modern address.</p>`);
     linkPlaces($('#content-view'));
   }
-  function sourceCategory(source){if(/Original.*reviewed/i.test(source.type))return 'original';if(/history|chart|family information/i.test(source.type))return 'family';return 'leads';}
+  function sourceCategory(source){if(/(?:Original|Contemporary).*reviewed/i.test(source.type))return 'original';if(/history|chart|family information/i.test(source.type))return 'family';return 'leads';}
   function openChecklist(personId=null) {
     state.page='sources';state.sourceMode='checklist';state.sourceFocus=null;
     if(personId){state.checklist={...state.checklist,scope:'all',query:people.get(personId)?.name || '',person:personId,page:0,status:'all',branch:'all'};}
@@ -868,7 +868,7 @@
   }
   function linkedDocumentCard(record) {
     const source=sources.get(record.source);
-    return `<article class="document-card linked-document-card"><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><p class="linked-document-summary">${escape(record.summary)}</p><a class="document-open" href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">Read the original notice</a></div></article>`;
+    return `<article class="document-card linked-document-card"><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><p class="linked-document-summary">${escape(record.summary)}</p><a class="document-open" href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">${escape(record.linkLabel || 'Read the original notice')}</a></div></article>`;
   }
   function renderDocuments() {
     const originals=RECORDS.filter(record=>/Original/.test(record.type)).length;
