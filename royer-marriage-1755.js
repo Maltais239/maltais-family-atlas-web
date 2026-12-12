@@ -11,7 +11,7 @@
       id: 'S365',
       title,
       type: 'Original parish register reviewed',
-      url: 'https://www.familysearch.org/ark:/61903/3:1:3QSQ-G999-39Y5',
+      url: '',
       locator,
       local_files: '',
       evaluation: reading,
@@ -21,7 +21,7 @@
       id: 'S366',
       title: `${title}, continued`,
       type: 'Original parish register reviewed',
-      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-8999-39K6',
+      url: '',
       locator,
       local_files: '',
       evaluation: 'The top left of image 178 completes Angélique’s name with dite Lachance and names the bride Geneviève Terrien and her parents, Pierre Terrien and Marie-Madeleine Audet. It records the marriage ceremony and witnesses.',
@@ -42,7 +42,7 @@
   const people = Object.keys(notes);
   for (const person of data.people.filter(person => people.includes(person.id))) {
     person.source_ids.push(...sourceIds);
-    person.notes = `${notes[person.id]} See the two original register images, S365 and S366.`;
+    person.notes = `${notes[person.id]} The register citation is listed under S365 and S366.`;
   }
 
   const parentLinks = ['R057', 'R058', 'R125', 'R126'];
@@ -52,16 +52,6 @@
     link.locator = locator;
     link.caveat = 'The marriage names both sets of parents and places both families in Saint-Jean parish on the marriage date.';
   }
-
-  const extension = window.ATLAS_EXTENSION;
-  extension.linkedDocuments.push(...sources.map(source => ({
-    people,
-    source: source.id,
-    title: source.title,
-    date,
-    type: 'Original parish marriage record',
-    summary: source.evaluation
-  })));
 
   const audit = window.ATLAS_RECORD_AUDIT;
   audit.events.push({
@@ -93,6 +83,6 @@
   task.source_ids.push(...sourceIds);
   task.current_status += ' Joseph and Geneviève’s original 1755 marriage (S365–S366) documents both sets of parents. The continuous Royer father line now reaches Augustin Royer. His links to Jean Royer and Catherine Dumont are the next earlier links to verify.';
   task.target = 'Seek Augustin Royer’s July 1703 baptism, his 1732 marriage with Angélique Pépin or the 1730 deed from Jean Royer and Catherine Dumont. Check the reported 1764 Clément baptism in a duplicate register when available.';
-  data.version = '2026-12-12-royer-marriage';
+  data.version = '2026-12-12-royer-marriage-citation';
   data.as_of = '2026-12-12';
 })();
