@@ -8,6 +8,8 @@
   const parish = 'Original parish register reviewed';
   const notarial = 'Original notarial contract reviewed';
   const familySearch = 'https://www.familysearch.org/ark:/61903/3:1:';
+  const banq = 'https://numerique.banq.qc.ca/patrimoine/details/52327/';
+  const banqCredit = 'Bibliothèque et Archives nationales du Québec';
   const vienne = 'https://archives-deux-sevres-vienne.fr/ark:/28387/';
   const vienneCredit = 'Archives départementales de la Vienne, Licence Ouverte Etalab 2.0.';
   const records = [
@@ -75,6 +77,10 @@
       date: '26 February 1712 · Batiscan', type: parish,
       url: familySearch + '3QS7-L9MB-P7GG',
       locator: 'Saint-François-Xavier de Batiscan, register 1680–1789, image 253 of 915. BAnQ, via FamilySearch.',
+      scan: {
+        url: banq + '4429412', files: ['04T_CE401S02_1712-1721_02.jpg'],
+        locator: 'Saint-François-Xavier, Batiscan, P. Boy, priest, 04T,CE401,S2enf1712172101, viewer image 1, upper right.'
+      },
       evaluation: 'François Rivard of Batiscan is explicitly called the son of Pierre Rivard and Catherine Trottier. His father attended. Marie-Madeleine Turcot is named as the daughter of the late Jacques Turcot and Anne Desfossez.',
       subjects: ['P385', 'P386'], parents: ['P454', 'P455']
     }, {
@@ -84,6 +90,10 @@
       url: familySearch + '3QS7-L99M-5ZCT',
       additionalUrl: familySearch + '3QSQ-G99Q-C46G',
       locator: 'Champlain parish register, manuscript p. 316, act B2, image 329 of 1063. Alternate filming of the same page, image 290 of 555. BAnQ, via FamilySearch.',
+      scan: {
+        url: banq + '4430944', files: ['04T_CE401S07_1724_1.jpg'],
+        locator: 'Notre-Dame-de-la-Visitation, Champlain, André Jorian, priest, 04T,CE401,S7enf1724, viewer image 1, middle left.'
+      },
       evaluation: 'The parish act names Joseph Jaque Lavigne as the son of François Lavigne and Marie Magdelaine Turcot. The baptism month appears overwritten or annotated and the birth line reads the 30th of January. Exact birth and baptism dates need reconciliation with the previously listed 30 December 1723 birth. The parent names are legible in both filmings.',
       subjects: ['P205'], parents: ['P385', 'P386'], links: ['R389', 'R390'], supporting: ['S384', 'S386', 'S387']
     }, {
@@ -92,6 +102,12 @@
       date: '14 October 1752 · Trois-Rivières', type: notarial,
       url: familySearch + '3Q9M-CSTW-WS3R-D',
       locator: 'Jean Leproust, royal notary, BAnQ Trois-Rivières, CN401,S59, FamilySearch DGS 008327039, images 2267–2270 of 2590.',
+      scan: {
+        url: banq + '4077255',
+        files: ['04T_CN401S59P_2589.jpg', '04T_CN401S59P_2590.jpg', '04T_CN401S59P_2591.jpg', '04T_CN401S59P_2592.jpg'],
+        labels: ['Opening', 'Continuation', 'Signed closing', 'Docket'],
+        locator: 'Jean Leproust, royal notary, Trois-Rivières, 04T,CN401,S59enf032, viewer images 2247–2250.'
+      },
       evaluation: 'Joseph Rivard dit Lavigne, an adult living in Gentilly, contracts to marry Marie-Josèphe Pré Richard, daughter of Jacques Pré dit Richard and Louise Potier. The first page calls François Rivard Lavigne his brother and François Poisson his brother-in-law. Joseph’s parents are named separately in his 1724 baptism.',
       subjects: ['P205', 'P206']
     }, {
@@ -100,6 +116,10 @@
       date: '24 July 1741 · Champlain', type: parish,
       url: familySearch + '3QSQ-G99M-5CR7',
       locator: 'Notre-Dame-de-la-Visitation, Champlain, manuscript p. 531, image 544 of 1063. BAnQ, via FamilySearch.',
+      scan: {
+        url: banq + '4430948', files: ['04T_CE401S07_1730-1744_photocopies_141.jpg'],
+        locator: 'Notre-Dame-de-la-Visitation, Champlain, Levasseur, priest, 04T,CE401,S7enf17301744, viewer image 146, page 531, entry M.2.'
+      },
       evaluation: 'François Poisson, seigneur of Gentilly, married Marguerite Rivard dit Lavigne. The act names her parents as the late François Lavigne and the late Marie-Madeleine Turcot. Joseph’s 1752 contract independently calls François Poisson his brother-in-law.',
       subjects: [], parents: ['P385', 'P386']
     }
@@ -108,25 +128,42 @@
   const peopleById = new Map(data.people.map(person => [person.id, person]));
   const linksById = new Map(data.relationships.map(link => [link.id, link]));
   for (const record of records) {
-    const {id, event_id, kind, title, date, type, url, additionalUrl, locator, evaluation, subjects, parents = [], links = [], supporting = []} = record;
+    const {id, event_id, kind, title, date, type, url, additionalUrl, locator, evaluation, subjects, parents = [], links = [], supporting = [], scan} = record;
     const credit = url.startsWith(vienne) ? ' ' + vienneCredit : '';
     const people = [...subjects, ...parents];
-    data.sources.push({id, title, type, url, locator, evaluation: evaluation + credit, accessed: '2026-12-12', local_files: ''});
-    linkedDocuments.push({
-      people, date, source: id, title, type, additionalUrl, summary: evaluation + ' ' + locator + credit,
-      linkLabel: record.linkLabel || (credit ? 'Open the scan at the Vienne archives' : 'Open the scan at FamilySearch')
+    const files = scan?.files || [];
+    const citation = scan ? `${banqCredit}. ${scan.locator}` : locator;
+    data.sources.push({
+      id, title, type, url: scan?.url || url, locator: scan ? `${citation} Alternate source: ${locator}` : locator,
+      alternate_urls: scan ? [url, additionalUrl].filter(Boolean) : undefined,
+      evaluation: evaluation + credit, accessed: '2026-12-12', local_files: files.map(file => `assets/${file}`).join(' · ')
     });
+    if (scan) {
+      for (const [index, file] of files.entries()) {
+        const label = scan.labels?.[index];
+        extension.records.push({
+          people, date, source: id, type, file, citation, reading: evaluation,
+          title: label ? `${title} · ${label}` : title,
+          group: files.length > 1 ? event_id : undefined, page: index + 1
+        });
+      }
+    } else {
+      linkedDocuments.push({
+        people, date, source: id, title, type, additionalUrl, summary: evaluation + ' ' + locator + credit,
+        linkLabel: record.linkLabel || (credit ? 'Open the scan at the Vienne archives' : 'Open the scan at FamilySearch')
+      });
+    }
     for (const personId of people) peopleById.get(personId).source_ids.push(id);
     for (const linkId of links) {
       const link = linksById.get(linkId);
       link.source_ids = [...new Set([id, ...supporting, ...link.source_ids])];
       link.evidence_status = type;
-      link.locator = locator;
+      link.locator = citation;
       link.caveat = evaluation;
     }
     audit.events.push({
       event_id, kind, event_subjects: subjects, named_parents: parents, named_other: [],
-      candidate_people: [], files: [], note: evaluation, source: id, title
+      candidate_people: [], files, note: evaluation, source: id, title
     });
   }
 
@@ -154,5 +191,5 @@
   frenchMarriage.current_status = 'The Poitiers baptisms and marriages document three French father links. The 1701 baptism and 1720 marriage name the same parents for Daniel François. The family’s 1723 and 1725 baptisms compare the spouse name variants. The individual 1719 notarial contract remains a retrieval target.';
   frenchMarriage.target = 'Locate the 31 December 1719 marriage contract and compare the signatures and spouse names with the 1720 and 1723–1725 originals.';
   audit.audit_date = '2026-12-12';
-  data.version = '2026-12-12-maltais-lavigne-ten-generations';
+  data.version = '2026-12-12-lavigne-banq-scans';
 })();

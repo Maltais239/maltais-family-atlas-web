@@ -835,7 +835,8 @@
     );
     $('#source-rows').innerHTML=`${state.sourceFocus?'<button id="all-sources" class="quiet-button" style="margin-bottom:14px">Show all sources</button>':''}<p class="source-count">${list.length} ${list.length===1?'source':'sources'}</p>${list.map(source=>{
       const image=RECORDS.find(record=>record.source===source.id);
-      return `<article class="source-row" id="source-${source.id}"><span class="source-ref">${source.id}</span><span class="source-type">${escape(source.type)}</span><h3>${escape(source.title)}</h3><p>${escape(source.locator)}</p><p>${escape(source.evaluation)}</p><div class="source-actions">${image?`<button data-record="${RECORDS.indexOf(image)}">View record image</button>`:''}${source.url?`<a href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">Open source</a>`:''}</div></article>`;
+      const alternateLinks=(source.alternate_urls || []).map((url,index)=>`<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${index ? 'Open the additional archive image' : 'Open the alternate archive image'}</a>`).join('');
+      return `<article class="source-row" id="source-${source.id}"><span class="source-ref">${source.id}</span><span class="source-type">${escape(source.type)}</span><h3>${escape(source.title)}</h3><p>${escape(source.locator)}</p><p>${escape(source.evaluation)}</p><div class="source-actions">${image?`<button data-record="${RECORDS.indexOf(image)}">View record image</button>`:''}${source.url?`<a href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">Open source</a>`:''}${alternateLinks}</div></article>`;
     }).join('')}${list.length?'':'<p class="source-empty">No sources match this search.</p>'}`;
     if($('#all-sources'))$('#all-sources').onclick=()=>{state.sourceFocus=null;renderSourceRows();};
     bindRecordButtons($('#source-rows'));
