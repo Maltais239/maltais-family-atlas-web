@@ -7,6 +7,47 @@
   const people = new Map(data.people.map(person => [person.id, person]));
   const sources = new Map(data.sources.map(source => [source.id, source]));
 
+  const parish = 'Original parish register reviewed';
+  const trottierRecords = [
+    {
+      id: 'S388', eventId: 'contract-1660-trottier-sedilot', kind: 'notarial',
+      title: 'Julien Trottier and Marie Sédilot’s 1660 marriage contract',
+      date: '12 August 1660 · Côte Sainte-Geneviève, Québec',
+      type: 'Original notarial contract reviewed',
+      url: 'https://numerique.banq.qc.ca/patrimoine/details/52327/5045810',
+      locator: 'Guillaume Audouart dit Saint-Germain, Bibliothèque et Archives nationales du Québec, CN301,S6, reel M116, images 1720–1721 of 2136 (03Q_CN301S6P_01720.jpg and 03Q_CN301S6P_01721.jpg).',
+      evaluation: 'The contract names Julien’s parents as Gilles Trottier and Catherine Loiseau, and Marie’s parents as Louis Sédilot and Marie Grimout. The parties met at Louis’s house on the Côte Sainte-Geneviève. Marie signed her name, and Julien declared he could neither write nor sign.',
+      subjects: ['P532', 'P533'], linkLabel: 'Open the contract reel at BAnQ'
+    }, {
+      id: 'S389', eventId: 'marriage-1660-trottier-sedilot', kind: 'marriage',
+      title: 'Julien Trottier and Marie Sédilot’s 1660 parish marriage',
+      date: '16 August 1660 · Notre-Dame-de-Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-F9SW-3?i=163',
+      locator: 'Notre-Dame-de-Québec, Jean Torcapel, priest, folio 134 verso, left page near the top, image 164 of 512. Parish register via FamilySearch.',
+      evaluation: 'The priest names Julien as the son of the late Gilles Trottier and the late Catherine Loyseau, of Igé in Perche. Marie is the daughter of Louis Sédilot and Marie Grimoult of the parish. The witnesses include Julien’s brother Antoine and Marie’s father Louis and brother Adrien.',
+      subjects: ['P532', 'P533'], linkLabel: 'Open the marriage scan at FamilySearch'
+    }, {
+      id: 'S390', eventId: 'baptism-1644-marie-sedilot', kind: 'birth',
+      title: 'Marie Sédilot’s 1644 baptism',
+      date: '21 October 1644 · Notre-Dame-de-Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-L993-F9S4-Y?i=37',
+      locator: 'Notre-Dame-de-Québec, Joseph Poncet, Jesuit, top of the left page, image 38 of 512. Parish register via FamilySearch.',
+      evaluation: 'The Latin baptism entry names Louis Sédilot and Marie Grimault as her parents. Sébastien Le Grand and Marie Crevé, wife of Robert Caron, were her godparents. The entry describes Marie as recently born.',
+      subjects: ['P533'], linkLabel: 'Open the baptism scan at FamilySearch'
+    }
+  ];
+  for (const record of trottierRecords) {
+    const { id, eventId, kind, title, date, type, url, locator, evaluation, subjects, linkLabel } = record;
+    const source = { id, title, type, url, locator, evaluation, accessed: '2026-12-12', local_files: '' };
+    data.sources.push(source);
+    sources.set(id, source);
+    extension.linkedDocuments.push({ people: [...subjects], date, source: id, title, type, summary: evaluation + ' ' + locator, linkLabel });
+    audit.events.push({
+      event_id: eventId, kind, event_subjects: subjects, named_parents: [], named_other: [],
+      candidate_people: [], files: [], note: evaluation, source: id, title
+    });
+  }
+
   const families = [
     {
       child: 'P74', sourceIds: ['S371'], parents: [
@@ -37,6 +78,16 @@
       child: 'P386', sourceIds: ['S384'], parents: [
         { id: 'P534', link: 'R549', name: 'Jacques Turcot', alias: 'Jacques Turcotte', notes: 'The 1712 Batiscan marriage names him as Marie-Madeleine Turcot’s father and describes him as deceased by then.' },
         { id: 'P535', link: 'R550', name: 'Anne Desrosiers', notes: 'Named as Marie-Madeleine Turcot’s mother in both reviewed copies of the 1712 Batiscan marriage.' }
+      ]
+    }, {
+      child: 'P532', sourceIds: ['S389', 'S388'], parents: [
+        { id: 'P536', link: 'R551', name: 'Gilles Trottier', alias: 'Jules Trottier', notes: 'Both 1660 originals name him as Julien Trottier’s father and describe him as deceased. Compiled sources also use the given name Jules.' },
+        { id: 'P537', link: 'R552', name: 'Catherine Loiseau', alias: 'Catherine Loyseau', notes: 'Both 1660 originals name her as Julien Trottier’s mother. The priest spells her surname Loyseau and describes her as deceased.' }
+      ]
+    }, {
+      child: 'P533', sourceIds: ['S390', 'S389', 'S388'], parents: [
+        { id: 'P538', link: 'R553', name: 'Louis Sédilot', notes: 'Marie’s 1644 baptism and both 1660 originals name him as her father. The marriage contract was signed at his house on the Côte Sainte-Geneviève.' },
+        { id: 'P539', link: 'R554', name: 'Marie Grimoult', alias: 'Marie Grimault; Marie Grimout', notes: 'Marie’s 1644 baptism and both 1660 originals name her as her mother. The Latin baptism uses Grimault.' }
       ]
     }
   ];
@@ -87,5 +138,10 @@
       }
     }
   }
-  data.version = '2026-12-12-spouse-parent-records';
+  const julien = people.get('P532');
+  julien.notes += ' His 1660 parish marriage identifies him as the son of Gilles Trottier and Catherine Loyseau of Igé, Perche (S389).';
+  const marie = people.get('P533');
+  marie.birth_display = 'Baptized 21 October 1644';
+  marie.notes += ' Her Québec baptism and both 1660 marriage records name Louis Sédilot and Marie Grimoult as her parents (S388–S390). Her signature survives on her 1660 marriage contract.';
+  data.version = '2026-12-12-trottier-sedilot-records';
 })();
