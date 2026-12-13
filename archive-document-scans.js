@@ -30,7 +30,11 @@
       '06M_CN601S3P_03243.jpg', '06M_CN601S3P_03244.jpg',
       '06M_CN601S3P_03245.jpg', '06M_CN601S3P_03246.jpg'
     ],
-    S388: ['03Q_CN301S6P_01720.jpg', '03Q_CN301S6P_01721.jpg']
+    S388: ['03Q_CN301S6P_01720.jpg', '03Q_CN301S6P_01721.jpg'],
+    S404: [
+      '04T_CN401S55P_428.jpg', '04T_CN401S55P_429.jpg',
+      '04T_CN401S55P_430.jpg', '04T_CN401S55P_431.jpg'
+    ]
   };
   const related = {
     S375: { source: 'S376', label: 'Read the 1725 marriage contract' },
@@ -83,5 +87,5 @@
     }
     return false;
   });
-  data.version = '2026-12-13-archive-document-scans';
+  data.version = '2026-12-13-turcot-desrosiers-contract';
 })();

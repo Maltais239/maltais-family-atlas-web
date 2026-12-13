@@ -8,7 +8,7 @@
   const sources = new Map(data.sources.map(source => [source.id, source]));
 
   const parish = 'Original parish register reviewed';
-  const trottierRecords = [
+  const originalRecords = [
     {
       id: 'S388', eventId: 'contract-1660-trottier-sedilot', kind: 'notarial',
       title: 'Julien Trottier and Marie Sédilot’s 1660 marriage contract',
@@ -34,11 +34,19 @@
       locator: 'Notre-Dame-de-Québec, Joseph Poncet, Jesuit, top of the left page, image 38 of 512. Parish register via FamilySearch.',
       evaluation: 'The Latin baptism entry names Louis Sédilot and Marie Grimault as her parents. Sébastien Le Grand and Marie Crevé, wife of Robert Caron, were her godparents. The entry describes Marie as recently born.',
       subjects: ['P533'], linkLabel: 'Open the baptism scan at FamilySearch'
+    }, {
+      id: 'S404', eventId: 'contract-1674-turcot-desrosiers', kind: 'notarial',
+      title: 'Jacques Turcot and Anne Desrosiers’s 1674 marriage contract',
+      date: '4 April 1674 · Champlain, Québec', type: 'Original notarial contract reviewed',
+      url: 'https://numerique.banq.qc.ca/patrimoine/details/52327/4065129',
+      locator: 'Guillaume de La Rue, notary. Bibliothèque et Archives nationales du Québec, Archives nationales à Trois-Rivières, 04T,CN401,S55, act 96, images 428–431 of 631. Both sets of parents are named on image 428.',
+      evaluation: 'The contract names Jacques Turcot as the son of the late Jean Turcot and Françoise Capelle. It names Anne Desrosiers as the daughter of Antoine Desrosiers and his wife Anne du Hérisson. Both families are described as residing in Batiscan.',
+      subjects: ['P534', 'P535'], linkLabel: 'Open the contract reel at BAnQ', accessed: '2026-12-13'
     }
   ];
-  for (const record of trottierRecords) {
-    const { id, eventId, kind, title, date, type, url, locator, evaluation, subjects, linkLabel } = record;
-    const source = { id, title, type, url, locator, evaluation, accessed: '2026-12-12', local_files: '' };
+  for (const record of originalRecords) {
+    const { id, eventId, kind, title, date, type, url, locator, evaluation, subjects, linkLabel, accessed = '2026-12-12' } = record;
+    const source = { id, title, type, url, locator, evaluation, accessed, local_files: '' };
     data.sources.push(source);
     sources.set(id, source);
     extension.linkedDocuments.push({ people: [...subjects], date, source: id, title, type, summary: evaluation + ' ' + locator, linkLabel });
@@ -88,6 +96,16 @@
       child: 'P533', sourceIds: ['S390', 'S389', 'S388'], parents: [
         { id: 'P538', link: 'R553', name: 'Louis Sédilot', notes: 'Marie’s 1644 baptism and both 1660 originals name him as her father. The marriage contract was signed at his house on the Côte Sainte-Geneviève.' },
         { id: 'P539', link: 'R554', name: 'Marie Grimoult', alias: 'Marie Grimault; Marie Grimout', notes: 'Marie’s 1644 baptism and both 1660 originals name her as her mother. The Latin baptism uses Grimault.' }
+      ]
+    }, {
+      child: 'P534', sourceIds: ['S404'], parents: [
+        { id: 'P540', link: 'R555', name: 'Jean Turcot', notes: 'Jacques’s 1674 marriage contract names Jean as his father and records that he was already deceased.' },
+        { id: 'P541', link: 'R556', name: 'Françoise Capelle', alias: 'Françoise Capel', notes: 'Jacques’s 1674 marriage contract names Françoise Capelle as his mother. She was present.' }
+      ]
+    }, {
+      child: 'P535', sourceIds: ['S404'], parents: [
+        { id: 'P542', link: 'R557', name: 'Antoine Desrosiers', notes: 'Anne’s 1674 marriage contract names Antoine as her father. He was present.' },
+        { id: 'P543', link: 'R558', name: 'Anne du Hérisson', notes: 'Anne Desrosiers’s 1674 marriage contract names Anne du Hérisson as her mother and Antoine Desrosiers’s wife. She was present.' }
       ]
     }
   ];
@@ -143,5 +161,7 @@
   const marie = people.get('P533');
   marie.birth_display = 'Baptized 21 October 1644';
   marie.notes += ' Her Québec baptism and both 1660 marriage records name Louis Sédilot and Marie Grimoult as her parents (S388–S390). Her signature survives on her 1660 marriage contract.';
+  people.get('P534').notes += ' His 1674 marriage contract names Jean Turcot and Françoise Capelle as his parents (S404).';
+  people.get('P535').notes += ' Her 1674 marriage contract names Antoine Desrosiers and Anne du Hérisson as her parents (S404).';
   data.version = '2026-12-12-trottier-sedilot-records';
 })();
