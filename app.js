@@ -61,7 +61,7 @@
     {people:['P01','P02'],source:'S09',title:'Raymond’s marriage index',date:'1937 · Beaumont · No.692',file:'Raymond-Marriage-Index-1937.jpg',type:'Original government index'},
     {people:['P06','P15'],source:'S10',title:'Vallée household',date:'1901 census · Beaumont · page5',file:'Census-1901-Vallee.jpg',type:'Original census page'},
     {people:['P07','P18'],source:'S11',title:'Alphonse and Zoria (Zoé)’s household',date:'1901 census · Beaumont · page7',file:'Census-1901-Royer.jpg',type:'Original census page'},
-    {people:['P12','P27','P28'],source:'S12',title:'LeBlanc household',date:'1901 census · Beaumont · page4',file:'Census-1901-Leblanc.jpg',type:'Original census page · Hélène/Nellie identity pending'},
+    {people:['P12','P27','P482','P483'],source:'S12',title:'LeBlanc household',date:'1901 census · Beaumont · page 4',file:'Census-1901-Leblanc.jpg',type:'Original census page'},
     {people:['P03','P04'],source:'S01',title:'Thomas and Amanda’s family account',date:'Beaumont history · printed p.435',file:'book-439.jpg',type:'Family history'},
     {people:['P01','P02','P05','P06'],source:'S01',title:'Raymond and Anna Marie’s family account',date:'Beaumont history · printed p.485',file:'book-489.jpg',type:'Family history'},
     {people:['P07','P08'],source:'S01',title:'Alphonse and Marie-Louise’s account',date:'Beaumont history · printed p.470',file:'book-474.jpg',type:'Family history'},
