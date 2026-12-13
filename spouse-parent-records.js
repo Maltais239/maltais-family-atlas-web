@@ -44,16 +44,72 @@
       subjects: ['P534', 'P535'], linkLabel: 'Open the contract reel at BAnQ', accessed: '2026-12-13'
     }
   ];
-  for (const record of originalRecords) {
-    const { id, eventId, kind, title, date, type, url, locator, evaluation, subjects, linkLabel, accessed = '2026-12-12' } = record;
+  const solersImage = page => 'https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/@@s_z@solers@5mi@frad077_5mi0533@frad077_5mi0533_' + page + '.jpg/N/T17/90/187145/Y';
+  const saintBenoitCopy = 'Parish register transcript · supporting evidence';
+  const supportingRecords = [
+    {
+      id: 'S405', title: 'Abraham Labrosse and Adélaïde Sabourin’s 1844 marriage transcript',
+      date: '14 October 1844 · Saint-Benoît, Deux-Montagnes', type: saintBenoitCopy,
+      url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c2908/816',
+      locator: 'Library and Archives Canada, MG8-G28, volume 12, C-2908, typescript p. 4310, image 816, second entry.',
+      evaluation: 'The parent clauses name Amable Labrosse dit Raymond and Josephte Fortier for Abraham, and Amable Sabourin and the late Madeleine Sauvé dit Laplante for Adélaïde. The witness list also calls Charles Fortier the bride’s father, which conflicts with the parent clause. Compare the original register and the two baptism transcripts.',
+      subjects: ['P31', 'P32', 'P77', 'P78', 'P79', 'P80'], linkLabel: 'Open the filmed marriage transcript'
+    }, {
+      id: 'S406', title: 'Abraham Labrosse’s 1824 baptism transcript',
+      date: '31 March 1824 · Saint-Benoît, Deux-Montagnes', type: saintBenoitCopy,
+      url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c2907/146',
+      locator: 'Library and Archives Canada, MG8-G28, volume 6, C-2907, typescript p. 2266, image 146.',
+      evaluation: 'The transcript names Amable Labrosse and Josephte Fortier as Abraham’s parents and Josephte Massy as a grandmother. It says Abraham was born the previous day, suggesting 30 March rather than the compiled birth date of 31 March.',
+      subjects: ['P31', 'P77', 'P78'], linkLabel: 'Open the filmed baptism transcript'
+    }, {
+      id: 'S407', title: 'Adélaïde Sabourin’s 1825 baptism transcript',
+      date: '20 February 1825 · Saint-Benoît, Deux-Montagnes', type: saintBenoitCopy,
+      url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c2907/289',
+      locator: 'Library and Archives Canada, MG8-G28, volume 7, C-2907, typescript p. 2404, image 289.',
+      evaluation: 'The transcript states that Adélaïde was born two days earlier. It names Amable Sabourin and Marie Sauvé as her parents and Euphrosine Sabourin as her sister and godmother. In the 1844 marriage transcript, her mother is called Madeleine Sauvé dit Laplante. Compare the original spellings before resolving the name variant.',
+      subjects: ['P32', 'P79', 'P80'], linkLabel: 'Open the filmed baptism transcript'
+    }, {
+      id: 'S408', title: 'Jean Cousineau and Jeanne Besnard’s 1690 marriage transcript',
+      date: '2 January 1690 · Notre-Dame de Montréal', type: 'Parish register transcript · supporting evidence',
+      url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c2901/658',
+      locator: 'Library and Archives Canada, MG8-G19, volume 5, C-2901, handwritten copy p. 229, image 658.',
+      evaluation: 'This later copy names Guy Cousineau and Marie Pepuchon for Jean, and the late Mathurin Besnard and Marguerite Viarde for Jeanne. The 1689 marriage contract and contemporary parish record remain the priority for checking those links.',
+      subjects: ['P530', 'P531'], linkLabel: 'Open the filmed marriage transcript'
+    }, {
+      id: 'S409', title: 'Marguerite Viard’s 1653 baptism in Solers',
+      date: '7 April 1653 · Solers, Seine-et-Marne, France', type: 'Parish manuscript · related research',
+      url: solersImage('032'),
+      locator: 'Archives départementales de Seine-et-Marne, Solers parish register, 5MI533, image 32 of 121, lower right.',
+      evaluation: 'The original baptism names the late Pierre Viard and Crespine Le Conte. The link to Jeanne Besnard’s mother in Québec remains under review.',
+      subjects: ['P531'], linkLabel: 'Open the baptism scan at the archive'
+    }, {
+      id: 'S410', title: 'Pierre Viard and Crespine Le Conte’s 1643 marriage in Solers',
+      date: '23 November 1643 · Solers, Seine-et-Marne, France', type: 'Parish manuscript · related research',
+      url: solersImage('068'),
+      locator: 'Archives départementales de Seine-et-Marne, Solers parish register, 5MI533, image 68 of 121, left page.',
+      evaluation: 'The original marriage names Pierre Viar and Crespine Le Conte, both of the parish. This independently supports the reading of Crespine’s name on the 1653 baptism.',
+      subjects: ['P531'], linkLabel: 'Open the marriage scan at the archive'
+    }, {
+      id: 'S411', title: '1831 burial transcript for Catherine Sauvé, wife of Amable Sabourin',
+      date: '21 September 1831 · Saint-Benoît, Deux-Montagnes', type: saintBenoitCopy,
+      url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c2907/1078',
+      locator: 'Library and Archives Canada, MG8-G28, C-2907, typescript p. 3180, image 1078.',
+      evaluation: 'The buried woman is named Catherine Sauvé, the wife of farmer Amable Sabourin. She died two days earlier, aged 50. The shared spouse, surname and parish support the identification with Madeleine Sauvé. The burial, baptism and marriage transcripts give different first names, and the original records need comparison.',
+      subjects: ['P79', 'P80'], linkLabel: 'Open the filmed burial transcript'
+    }
+  ];
+  for (const record of [...originalRecords, ...supportingRecords]) {
+    const { id, eventId, kind, title, date, type, url, locator, evaluation, subjects, linkLabel, accessed = kind ? '2026-12-12' : '2026-12-13' } = record;
     const source = { id, title, type, url, locator, evaluation, accessed, local_files: '' };
     data.sources.push(source);
     sources.set(id, source);
     extension.linkedDocuments.push({ people: [...subjects], date, source: id, title, type, summary: evaluation + ' ' + locator, linkLabel });
-    audit.events.push({
-      event_id: eventId, kind, event_subjects: subjects, named_parents: [], named_other: [],
-      candidate_people: [], files: [], note: evaluation, source: id, title
-    });
+    if (kind) {
+      audit.events.push({
+        event_id: eventId, kind, event_subjects: subjects, named_parents: [], named_other: [],
+        candidate_people: [], files: [], note: evaluation, source: id, title
+      });
+    }
   }
 
   const families = [
@@ -163,5 +219,21 @@
   marie.notes += ' Her Québec baptism and both 1660 marriage records name Louis Sédilot and Marie Grimoult as her parents (S388–S390). Her signature survives on her 1660 marriage contract.';
   people.get('P534').notes += ' His 1674 marriage contract names Jean Turcot and Françoise Capelle as his parents (S404).';
   people.get('P535').notes += ' Her 1674 marriage contract names Antoine Desrosiers and Anne du Hérisson as her parents (S404).';
-  data.version = '2026-12-12-trottier-sedilot-records';
+  for (const { id, subjects } of supportingRecords) {
+    for (const personId of subjects) people.get(personId).source_ids.push(id);
+  }
+  const transcriptLinks = [
+    { id: 'R073', baptism: 'S406', note: 'Amable Labrosse is named in Abraham’s baptism and marriage transcripts.' },
+    { id: 'R074', baptism: 'S406', note: 'Josephte Fortier is named in Abraham’s baptism and marriage transcripts.' },
+    { id: 'R075', baptism: 'S407', note: 'Amable Sabourin is named in both parent clauses. The 1844 witness list gives a conflicting description of Charles Fortier.' },
+    { id: 'R076', baptism: 'S407', additionalSources: ['S411'], note: 'Adélaïde’s baptism transcript gives Marie Sauvé. Her marriage transcript gives the late Madeleine Sauvé dit Laplante, while a burial transcript names Catherine Sauvé as Amable Sabourin’s wife.' }
+  ];
+  for (const { id, baptism, additionalSources = [], note } of transcriptLinks) {
+    const link = data.relationships.find(relationship => relationship.id === id);
+    link.source_ids.push('S405', baptism, ...additionalSources);
+    link.evidence_status = 'Provisional lead · parish transcripts';
+    link.locator = sources.get('S405').locator;
+    link.caveat = note + ' Verify against the contemporary parish register.';
+  }
+  data.version = '2026-12-13-saint-benoit-solers-records';
 })();
