@@ -174,7 +174,7 @@
   const startingGenerations=initialGenerations();
   const initialView=new URLSearchParams(window.location.search).get('view');
   const startsOnGraveMarkers=initialView==='grave-markers';
-  const state = {page:startsOnGraveMarkers?'documents':initialView==='checklist'?'sources':'generations',view:'fan',root:'ROOT',selected:'P03',generations:startingGenerations,fanGenerations:startingGenerations,pedigreeGenerations:Math.min(startingGenerations,8),detail:'records',zoom:1,panX:0,panY:0,history:[],place:'beaumont',sourceMode:'checklist',checklist:{query:'',scope:'ancestors',branch:'all',status:'all',page:0,person:null},sourceQuery:'',sourceFilter:'all',sourceFocus:null,documentQuery:'',documentType:startsOnGraveMarkers?'grave-marker':'all',documentBranch:'all',documentYear:'all',albumQuery:'',albumBranch:'all',albumKind:'all',albumScope:'all',albumSource:'all',notes:storedNotes()};
+  const state = {page:startsOnGraveMarkers||initialView==='documents'?'documents':initialView==='checklist'?'sources':'generations',view:'fan',root:'ROOT',selected:'P03',generations:startingGenerations,fanGenerations:startingGenerations,pedigreeGenerations:Math.min(startingGenerations,8),detail:'records',zoom:1,panX:0,panY:0,history:[],place:'beaumont',sourceMode:'checklist',checklist:{query:'',scope:'ancestors',branch:'all',status:'all',page:0,person:null},sourceQuery:'',sourceFilter:'all',sourceFocus:null,documentQuery:'',documentType:startsOnGraveMarkers?'grave-marker':'all',documentBranch:'all',documentYear:'all',albumQuery:'',albumBranch:'all',albumKind:'all',albumScope:'all',albumSource:'all',notes:storedNotes()};
   let visibleSlots = [];
   let toastTimer;
   let lastImageFocus;
@@ -869,7 +869,9 @@
   }
   function linkedDocumentCard(record) {
     const source=sources.get(record.source);
-    return `<article class="document-card linked-document-card"><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><p class="linked-document-summary">${escape(record.summary)}</p><a class="document-open" href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">${escape(record.linkLabel || 'Read the original notice')}</a>${record.additionalUrl?` <a class="document-open" href="${escape(record.additionalUrl)}" target="_blank" rel="noopener noreferrer">Open the additional archive image</a>`:''}</div></article>`;
+    const relatedIndex=record.relatedDocument ? RECORDS.findIndex(image=>image.source===record.relatedDocument.source) : -1;
+    const related=relatedIndex>=0 ? `<button class="document-open" data-record="${relatedIndex}">${escape(record.relatedDocument.label)}</button> ` : '';
+    return `<article class="document-card linked-document-card"><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><p class="linked-document-summary">${escape(record.summary)}</p>${related}<a class="document-open" href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">${escape(record.linkLabel || 'Read the original notice')}</a>${record.additionalUrl?` <a class="document-open" href="${escape(record.additionalUrl)}" target="_blank" rel="noopener noreferrer">Open the additional archive image</a>`:''}</div></article>`;
   }
   function renderDocuments() {
     const originals=RECORDS.filter(record=>/Original/.test(record.type)).length;
@@ -887,7 +889,10 @@
     $('#document-count').textContent=`${docs.length} ${docs.length===1?'document':'documents'} in this selection`;
     $('#document-grid').innerHTML=docs.map(({record,index})=>index===null?linkedDocumentCard(record):`<article class="document-card"><button class="document-preview${documentCategory(record)==='grave-marker'?' grave-marker-preview':''}" data-record="${index}" aria-label="Read ${escape(record.title)}"><img loading="lazy" src="${asset(record.file)}" alt="${escape(record.title)}"></button><div class="document-card-body"><p class="document-kind">${escape(record.type)}</p><h3>${escape(record.title)}</h3><p class="document-date">${escape(record.date)}</p><div class="document-person-list">${record.people.slice(0,3).map(id=>`<button data-document-person="${id}">${escape(shortName(people.get(id)))}</button>`).join('')}</div><button class="document-open" data-record="${index}">Read document</button></div></article>`).join('') || '<p class="no-documents">No documents match these filters. Choose another family or document type.</p>';
     const sequence=docs.map(({index})=>index).filter(index=>index!==null);
-    $$('[data-record]',$('#document-grid')).forEach(button=>button.onclick=()=>showRecord(Number(button.dataset.record),sequence));
+    $$('[data-record]',$('#document-grid')).forEach(button=>button.onclick=()=>{
+      const index=Number(button.dataset.record);
+      showRecord(index,sequence.includes(index)?sequence:[index]);
+    });
     $$('[data-document-person]',$('#document-grid')).forEach(button=>button.onclick=()=>{state.detail='records';selectPerson(button.dataset.documentPerson);});
     linkPlaces($('#document-grid'));
   }
