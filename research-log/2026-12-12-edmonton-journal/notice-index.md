@@ -18,3 +18,12 @@ The atlas cites 11 obituaries from 12 newspaper pages. Wilfrid Vital LeBlanc’s
 | S400 | Marie Josephine Kempe | [30 May 1979, p. 38](https://www.proquest.com/hnpedmontonjournal/docview/3184111297?accountid=46593) | 3184111297 |
 
 The full-page images are saved in two personal research ZIPs, `Edmonton-Journal-Six-Family-Notices.zip` and `Edmonton-Journal-LeBlanc-Family-Notices.zip`. Credit for the newspaper pages belongs to the *Edmonton Journal* via ProQuest Historical Newspapers.
+
+## Follow-up notices reviewed 13 December 2026
+
+| Person | Issue and page | What the notice establishes |
+| --- | --- | --- |
+| Arthur Vallée of Legal | [5 June 1961, printed p. 26, ProQuest 3183467113](https://www.proquest.com/hnpedmontonjournal/docview/3183467113?accountid=46593) and [6 June 1961, printed p. 22, ProQuest image 24, document 3183286321](https://www.proquest.com/hnpedmontonjournal/docview/3183286321?accountid=46593) | Died 5 June 1961, age 67. Funeral and burial were at St. Émile in Legal. The two printings name his children and count his surviving siblings. His parents are unnamed. Nellie St. Jacques’s own obituary identifies a brother Arthur Vallée of Legal. |
+| Arthur LeBlanc of Edmonton | [27 October 1980, printed p. E2, ProQuest image 56, document 3184787681](https://www.proquest.com/hnpedmontonjournal/docview/3184787681?accountid=46593) | Died 24 October 1980, age 88. His surviving sisters were Elmire Mailhot, Alice Berube and Lillian Dansereau, all named in Hélène Lavigne’s notice. His funeral was at St. Vital in Beaumont, with burial in the church cemetery. His parents are unnamed. |
+
+Three full-page scans are saved in the personal research ZIP `Edmonton-Journal-Arthur-Vallee-and-Arthur-LeBlanc.zip`.
