@@ -42,6 +42,14 @@
       locator: 'Guillaume de La Rue, notary. Bibliothèque et Archives nationales du Québec, Archives nationales à Trois-Rivières, 04T,CN401,S55, act 96, images 428–431 of 631. Both sets of parents are named on image 428.',
       evaluation: 'The contract names Jacques Turcot as the son of the late Jean Turcot and Françoise Capelle. It names Anne Desrosiers as the daughter of Antoine Desrosiers and his wife Anne du Hérisson. Both families are described as residing in Batiscan.',
       subjects: ['P534', 'P535'], linkLabel: 'Open the contract reel at BAnQ', accessed: '2026-12-13'
+    }, {
+      id: 'S412', eventId: 'marriage-1869-lessard-pare', kind: 'marriage',
+      title: 'David Lessard and Marie-Henriette Paré’s 1869 marriage',
+      date: '27 July 1869 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-SJZ7?i=176',
+      locator: 'Saint-Joachim parish register, 1857–1876, marriage M.3, FamilySearch film 005470759, image 177 of 293, lower right. The entry continues on image 178 (S413).',
+      evaluation: 'David Lessart, an adult farmer of Saint-Joachim, was the son of the late François Lessart and Angélique Filion. Marie-Henriette Paré, also an adult of Saint-Joachim, was the daughter of Joseph Paré and Désaline Poulin. The witnesses included Roger Lessart, the groom’s brother, and Joseph Paré, the bride’s father. The priest records a dispensation for consanguinity in the second to third degree.',
+      subjects: ['P19', 'P20'], linkLabel: 'Open image 177 at FamilySearch', accessed: '2026-12-13'
     }
   ];
   const solersImage = page => 'https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/@@s_z@solers@5mi@frad077_5mi0533@frad077_5mi0533_' + page + '.jpg/N/T17/90/187145/Y';
@@ -96,6 +104,13 @@
       locator: 'Library and Archives Canada, MG8-G28, C-2907, typescript p. 3180, image 1078.',
       evaluation: 'The buried woman is named Catherine Sauvé, the wife of farmer Amable Sabourin. She died two days earlier, aged 50. The shared spouse, surname and parish support the identification with Madeleine Sauvé. The burial, baptism and marriage transcripts give different first names, and the original records need comparison.',
       subjects: ['P79', 'P80'], linkLabel: 'Open the filmed burial transcript'
+    }, {
+      id: 'S413', title: 'David Lessard and Marie-Henriette Paré’s marriage, continued',
+      date: '27 July 1869 · Saint-Joachim, Montmorency, Québec', type: 'Parish register · continuation',
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-SJHS?i=177',
+      locator: 'Saint-Joachim parish register, 1857–1876, marriage M.3, FamilySearch film 005470759, image 178 of 293, top left.',
+      evaluation: 'The continuation finishes the witness and signature clause. Both sets of parents appear on the preceding image (S412).',
+      subjects: ['P19', 'P20'], linkLabel: 'Open image 178 at FamilySearch'
     }
   ];
   for (const record of [...originalRecords, ...supportingRecords]) {
@@ -163,6 +178,16 @@
         { id: 'P542', link: 'R557', name: 'Antoine Desrosiers', notes: 'Anne’s 1674 marriage contract names Antoine as her father. He was present.' },
         { id: 'P543', link: 'R558', name: 'Anne du Hérisson', notes: 'Anne Desrosiers’s 1674 marriage contract names Anne du Hérisson as her mother and Antoine Desrosiers’s wife. She was present.' }
       ]
+    }, {
+      child: 'P19', sourceIds: ['S412'], parents: [
+        { id: 'P41', link: 'R037', notes: 'David’s 1869 Saint-Joachim marriage names his father as the late François Lessart.' },
+        { id: 'P42', link: 'R038', notes: 'David’s 1869 Saint-Joachim marriage names his mother as Angélique Filion.' }
+      ]
+    }, {
+      child: 'P20', sourceIds: ['S412'], parents: [
+        { id: 'P43', link: 'R039', notes: 'Henriette’s 1869 Saint-Joachim marriage names Joseph Paré as her father and lists him as a witness.' },
+        { id: 'P44', link: 'R040', notes: 'Henriette’s 1869 Saint-Joachim marriage names her mother as Désaline Poulin.' }
+      ]
     }
   ];
 
@@ -219,6 +244,8 @@
   marie.notes += ' Her Québec baptism and both 1660 marriage records name Louis Sédilot and Marie Grimoult as her parents (S388–S390). Her signature survives on her 1660 marriage contract.';
   people.get('P534').notes += ' His 1674 marriage contract names Jean Turcot and Françoise Capelle as his parents (S404).';
   people.get('P535').notes += ' Her 1674 marriage contract names Antoine Desrosiers and Anne du Hérisson as her parents (S404).';
+  people.get('P19').notes += ' His 1869 Saint-Joachim marriage names François Lessart and Angélique Filion as his parents (S412).';
+  people.get('P20').notes += ' Her 1869 Saint-Joachim marriage names Joseph Paré and Désaline Poulin as her parents (S412).';
   for (const { id, subjects } of supportingRecords) {
     for (const personId of subjects) people.get(personId).source_ids.push(id);
   }
@@ -235,5 +262,5 @@
     link.locator = sources.get('S405').locator;
     link.caveat = note + ' Verify against the contemporary parish register.';
   }
-  data.version = '2026-12-13-saint-benoit-solers-records';
+  data.version = '2026-12-13-saint-joachim-marriage';
 })();
