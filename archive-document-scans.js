@@ -25,7 +25,7 @@
       note: ' The typescript reads the bride’s mother’s surname as Monet. Compare that reading against the parish manuscript before relying on it.'
     }
   };
-  const contracts = {
+  const scannedRecords = {
     S376: [
       '06M_CN601S3P_03243.jpg', '06M_CN601S3P_03244.jpg',
       '06M_CN601S3P_03245.jpg', '06M_CN601S3P_03246.jpg'
@@ -34,7 +34,9 @@
     S404: [
       '04T_CN401S55P_428.jpg', '04T_CN401S55P_429.jpg',
       '04T_CN401S55P_430.jpg', '04T_CN401S55P_431.jpg'
-    ]
+    ],
+    S409: ['Solers-5MI533-032-Marguerite-Viard-Baptism.jpg'],
+    S410: ['Solers-5MI533-068-Viard-Le-Conte-Marriage.jpg']
   };
   const related = {
     S375: { source: 'S376', label: 'Read the 1725 marriage contract' },
@@ -48,7 +50,7 @@
   extension.linkedDocuments = extension.linkedDocuments.filter(document => {
     const original = sources.get(document.source);
     const transcript = transcripts[document.source];
-    const files = transcript?.files || contracts[document.source];
+    const files = transcript?.files || scannedRecords[document.source];
     if (!files) {
       if (original.url.startsWith('https://www.familysearch.org/')) {
         document.linkLabel = 'Open FamilySearch citation';
@@ -73,7 +75,7 @@
       for (const id of document.people) people.get(id).source_ids.push(source.id);
     } else {
       source.local_files = localFiles;
-      event.files = [...files];
+      if (event) event.files = [...files];
     }
 
     for (const [index, file] of files.entries()) {
@@ -87,5 +89,5 @@
     }
     return false;
   });
-  data.version = '2026-12-13-turcot-desrosiers-contract';
+  data.version = '2026-12-13-solers-scans';
 })();
