@@ -72,7 +72,7 @@
       date: '25 September 1798 · Saint-Joachim, Montmorency, Québec', type: parish,
       url: 'https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-S3RP?i=18',
       locator: 'Saint-Joachim parish register, 1796–1857, FamilySearch film 005470758, image 19 of 610, second entry on the left.',
-      evaluation: 'Pierre Filion was the adult son of Antoine Filion and Victoire Girard. Geneviève Lessart was the adult daughter of Antoine Lessart and a woman the priest names Marie-Josèphe Gagnon. The atlas’s proposed mother has the given name Marie-Angélique Gagnon. Geneviève’s own baptism is needed to resolve that difference.',
+      evaluation: 'Pierre Filion was the adult son of Antoine Filion and Victoire Girard. Geneviève Lessart was the adult daughter of Antoine Lessart and a woman the priest names Marie-Josèphe Gagnon. Geneviève’s 1777 baptism names her mother as Marie-Angélique Gagnon (S427).',
       subjects: ['P97', 'P98'], linkLabel: 'Open the 1798 marriage at FamilySearch', accessed: '2026-12-13'
     }, {
       id: 'S417', eventId: 'baptism-1799-angelique-filion', kind: 'birth',
@@ -130,6 +130,22 @@
       locator: 'Saint-Joachim parish register, 1796–1857, burial S.10, FamilySearch film 005470758, image 572 of 610, right page.',
       evaluation: 'Joseph Paré, husband of Suzanne Simard, died in the parish on 15 June and was buried on 16 June. His reported age was 70.',
       subjects: ['P99'], linkLabel: 'Open Joseph Paré’s burial at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S426', eventId: 'marriage-1812-pare-simard', kind: 'marriage',
+      title: 'Joseph Paré and Marie-Suzanne Simard’s 1812 marriage',
+      date: '26 August 1812 · Sainte-Anne-de-Beaupré, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-STDG?i=299',
+      locator: 'Sainte-Anne-de-Beaupré parish register, 1786–1844, FamilySearch film 005470651, image 300 of 645, lower left.',
+      evaluation: 'Joseph Paré was the adult son of Charles Paré and Monique Gagnon of Saint-Ferréol. Marie-Suzanne Simar was the adult daughter of the late Augustin Simard, a farmer, and Marie-Thérèse Paré of Sainte-Anne-de-Beaupré. The groom’s father and the bride’s uncle Joseph Simard witnessed the marriage. The act records a dispensation for consanguinity in the third to fourth degree.',
+      subjects: ['P99', 'P100'], linkLabel: 'Open the 1812 marriage at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S427', eventId: 'baptism-1777-genevieve-lessard', kind: 'birth',
+      title: 'Marie-Geneviève Lessard’s 1777 baptism',
+      date: '27 October 1777 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-3Z35?i=170',
+      locator: 'Saint-Joachim parish register, 1725–1795, baptism B.17, p. 331, FamilySearch film 005470948, image 171 of 292, lower right. The entry continues on p. 332.',
+      evaluation: 'Marie-Geneviève was born on 26 October and baptized conditionally the following day after an emergency baptism at home. The priest names her parents as Antoine Lessart and Marie-Angélique Gagnon. The 1798 marriage uses Marie-Josèphe Gagnon for her mother (S416).',
+      subjects: ['P98'], linkLabel: 'Open the 1777 baptism at FamilySearch', accessed: '2026-12-13'
     }
   ];
   const solersImage = page => 'https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/@@s_z@solers@5mi@frad077_5mi0533@frad077_5mi0533_' + page + '.jpg/N/T17/90/187145/Y';
@@ -312,6 +328,21 @@
         { id: 'P177', link: 'R173', notes: 'Named as Geneviève Lessart’s father and a witness in the 1798 marriage.' }
       ]
     }, {
+      child: 'P98', sourceIds: ['S427'], parents: [
+        { id: 'P177', link: 'R173', notes: 'Named as Marie-Geneviève’s father in her 1777 baptism and as her father and a witness in her 1798 marriage.' },
+        { id: 'P178', link: 'R174', notes: 'Named as Marie-Angélique Gagnon, Marie-Geneviève Lessard’s mother, in the 1777 baptism.' }
+      ]
+    }, {
+      child: 'P99', sourceIds: ['S426'], parents: [
+        { id: 'P179', link: 'R175', notes: 'Named as Joseph Paré’s father in his 1812 marriage. He attended as a witness.' },
+        { id: 'P180', link: 'R176', notes: 'Named as Joseph Paré’s mother in his 1812 marriage.' }
+      ]
+    }, {
+      child: 'P100', sourceIds: ['S426'], parents: [
+        { id: 'P181', link: 'R177', notes: 'Named as the bride’s father in the 1812 marriage. He was a farmer and died before the marriage.' },
+        { id: 'P182', link: 'R178', alias: 'Marie-Thérèse Paré', notes: 'Named as Marie-Thérèse Paré, the bride’s mother, in the 1812 marriage.' }
+      ]
+    }, {
       child: 'P101', sourceIds: ['S422'], parents: [
         { id: 'P183', link: 'R179', notes: 'Named as the groom’s father in the 1813 marriage. He was present as a witness.' },
         { id: 'P184', link: 'R180', notes: 'Named as Louis Poulin’s mother in his 1813 marriage.' }
@@ -381,7 +412,13 @@
   people.get('P20').notes += ' Her 1869 Saint-Joachim marriage names Joseph Paré and Désaline Poulin as her parents (S412).';
   people.get('P44').aliases = [people.get('P44').aliases, 'Désaline Poulin dite Laflèche'].filter(Boolean).join('; ');
   people.get('P44').notes += ' Désaline signed her 1840 marriage register (S415).';
-  people.get('P98').source_ids.push('S418');
+  const genevieve = people.get('P98');
+  genevieve.birth_display = '26 October 1777';
+  genevieve.aliases = [genevieve.aliases, 'Marie-Geneviève Lessart'].filter(Boolean).join('; ');
+  genevieve.notes += ' Baptized Marie-Geneviève on 27 October 1777, the day after her birth (S427).';
+  genevieve.source_ids.push('S418');
+  const suzanne = people.get('P100');
+  suzanne.aliases = [suzanne.aliases, 'Marie-Suzanne Simard'].filter(Boolean).join('; ');
   for (const [personId, sourceId, death] of [
     ['P175', 'S423', '5 October 1812 · near Cap Tourmente'],
     ['P41', 'S424', '28 April 1856'],
@@ -398,11 +435,8 @@
   people.get('P178').notes += ' The 1809 marriage of Marie-Louise Lessard and the 1810 burial of Antoine Lessard’s wife both use Marie Gagnon. The burial act corrects her death date to 4 February. Antoine’s 1833 burial calls his wife Marie-Anne Gagnon.';
   people.get('P178').source_ids.push('S421');
   const gagnonLink = data.relationships.find(link => link.id === 'R174');
-  gagnonLink.source_ids.unshift('S416');
-  gagnonLink.source_ids.push('S419', 'S420', 'S421');
-  gagnonLink.evidence_status = 'Provisional lead · given-name conflict';
-  gagnonLink.locator = sources.get('S416').locator;
-  gagnonLink.caveat = 'Geneviève’s 1798 marriage names Marie-Josèphe Gagnon. Records for Antoine Lessard’s wife use Marie Gagnon in 1809 and 1810 and Marie-Anne Gagnon in 1833. The proposed mother is Marie-Angélique Gagnon. Compare Geneviève’s original 1777 baptism.';
+  gagnonLink.source_ids = [...new Set([...gagnonLink.source_ids, 'S416', 'S419', 'S420', 'S421'])];
+  gagnonLink.caveat += ' The 1798 marriage uses Marie-Josèphe Gagnon. Records for Antoine Lessard’s wife use Marie Gagnon in 1809 and 1810 and Marie-Anne Gagnon in 1833.';
   for (const { id, subjects } of supportingRecords) {
     for (const personId of subjects) people.get(personId).source_ids.push(id);
   }
@@ -419,5 +453,5 @@
     link.locator = sources.get('S405').locator;
     link.caveat = note + ' Verify against the contemporary parish register.';
   }
-  data.version = '2026-12-13-poulin-lessard-marriage';
+  data.version = '2026-12-13-pare-simard-lessard-baptism';
 })();
