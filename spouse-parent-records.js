@@ -90,6 +90,14 @@
       locator: 'Saint-Joachim parish register, 1796–1857, burial S.8, FamilySearch film 005470758, image 350 of 610, left page.',
       evaluation: 'Marie Lessard, wife of Pierre Filion, died on 6 August and was buried the next day. The priest estimated her age at 56. The 1798 marriage and 1799 baptism of their daughter use Geneviève Lessart, while the daughter’s 1821 marriage and this burial use Marie Lessard.',
       subjects: ['P98'], linkLabel: 'Open the 1839 burial at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S421', eventId: 'burial-1833-antoine-lessard', kind: 'death',
+      title: 'Antoine Lessard’s 1833 burial',
+      date: '14 June 1833 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-S39G?i=264',
+      locator: 'Saint-Joachim parish register, 1796–1857, burial S.9, FamilySearch film 005470758, image 265 of 610, right page.',
+      evaluation: 'Antoine Lessard, a farmer of Saint-Joachim, was buried on 14 June. He died the preceding day and was recorded as 80 years old. The priest calls him the widower of Marie-Anne Gagnon.',
+      subjects: ['P177'], linkLabel: 'Open Antoine’s 1833 burial at FamilySearch', accessed: '2026-12-13'
     }
   ];
   const solersImage = page => 'https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/@@s_z@solers@5mi@frad077_5mi0533@frad077_5mi0533_' + page + '.jpg/N/T17/90/187145/Y';
@@ -151,6 +159,20 @@
       locator: 'Saint-Joachim parish register, 1857–1876, marriage M.3, FamilySearch film 005470759, image 178 of 293, top left.',
       evaluation: 'The continuation finishes the witness and signature clause. Both sets of parents appear on the preceding image (S412).',
       subjects: ['P19', 'P20'], linkLabel: 'Open image 178 at FamilySearch'
+    }, {
+      id: 'S419', title: 'Marie-Louise Lessard’s 1809 marriage names Marie Gagnon',
+      date: '14 November 1809 · Saint-Joachim, Montmorency, Québec', type: 'Parish register · supporting evidence',
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-S3M4?i=83',
+      locator: 'Saint-Joachim parish register, 1796–1857, FamilySearch film 005470758, image 84 of 610, bottom left and top right.',
+      evaluation: 'Marie-Louise Lessart married Jean Bolduc. Her parents are named as Antoine Lessart, a farmer, and Marie Gagnon. Pierre Filion is named as her brother-in-law. This places the Filion and Lessard households together independently of Geneviève’s 1798 marriage.',
+      subjects: ['P97', 'P98', 'P177', 'P178'], linkLabel: 'Open the 1809 marriage at FamilySearch'
+    }, {
+      id: 'S420', title: 'Marie Gagnon, wife of Antoine Lessard, buried in 1810',
+      date: '6 February 1810 · Saint-Joachim, Montmorency, Québec', type: 'Parish register · supporting evidence',
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-S36V?i=84',
+      locator: 'Saint-Joachim parish register, 1796–1857, FamilySearch film 005470758, image 85 of 610, second entry on the left.',
+      evaluation: 'The priest calls her Marie Gagnon, wife of Saint-Joachim farmer Antoine Lessart, and estimates her age at 62. He first says she died the previous day, then explicitly corrects the death date to 4 February. The burial was on 6 February.',
+      subjects: ['P177', 'P178'], linkLabel: 'Open Marie Gagnon’s 1810 burial at FamilySearch'
     }
   ];
   for (const record of [...originalRecords, ...supportingRecords]) {
@@ -318,11 +340,18 @@
   people.get('P44').aliases = [people.get('P44').aliases, 'Désaline Poulin dite Laflèche'].filter(Boolean).join('; ');
   people.get('P44').notes += ' Désaline signed her 1840 marriage register (S415).';
   people.get('P98').source_ids.push('S418');
+  const antoineLessard = people.get('P177');
+  antoineLessard.death_display = '13 June 1833';
+  antoineLessard.notes += ' His burial took place on 14 June 1833 at Saint-Joachim, where the priest called him a widower of Marie-Anne Gagnon (S421).';
+  antoineLessard.source_ids.push('S421');
+  people.get('P178').notes += ' The 1809 marriage of Marie-Louise Lessard and the 1810 burial of Antoine Lessard’s wife both use Marie Gagnon. The burial act corrects her death date to 4 February. Antoine’s 1833 burial calls his wife Marie-Anne Gagnon.';
+  people.get('P178').source_ids.push('S421');
   const gagnonLink = data.relationships.find(link => link.id === 'R174');
   gagnonLink.source_ids.unshift('S416');
+  gagnonLink.source_ids.push('S419', 'S420', 'S421');
   gagnonLink.evidence_status = 'Provisional lead · given-name conflict';
   gagnonLink.locator = sources.get('S416').locator;
-  gagnonLink.caveat = 'Geneviève’s 1798 marriage names Marie-Josèphe Gagnon. The proposed mother in the family tree is Marie-Angélique Gagnon. Compare Geneviève’s original 1777 baptism.';
+  gagnonLink.caveat = 'Geneviève’s 1798 marriage names Marie-Josèphe Gagnon. Records for Antoine Lessard’s wife use Marie Gagnon in 1809 and 1810 and Marie-Anne Gagnon in 1833. The proposed mother is Marie-Angélique Gagnon. Compare Geneviève’s original 1777 baptism.';
   for (const { id, subjects } of supportingRecords) {
     for (const personId of subjects) people.get(personId).source_ids.push(id);
   }
@@ -339,5 +368,5 @@
     link.locator = sources.get('S405').locator;
     link.caveat = note + ' Verify against the contemporary parish register.';
   }
-  data.version = '2026-12-13-saint-joachim-registers';
+  data.version = '2026-12-13-gagnon-lessard-followup';
 })();
