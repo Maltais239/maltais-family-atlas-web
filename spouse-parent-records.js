@@ -50,6 +50,46 @@
       locator: 'Saint-Joachim parish register, 1857–1876, marriage M.3, FamilySearch film 005470759, image 177 of 293, lower right. The entry continues on image 178 (S413).',
       evaluation: 'David Lessart, an adult farmer of Saint-Joachim, was the son of the late François Lessart and Angélique Filion. Marie-Henriette Paré, also an adult of Saint-Joachim, was the daughter of Joseph Paré and Désaline Poulin. The witnesses included Roger Lessart, the groom’s brother, and Joseph Paré, the bride’s father. The priest records a dispensation for consanguinity in the second to third degree.',
       subjects: ['P19', 'P20'], linkLabel: 'Open image 177 at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S414', eventId: 'marriage-1821-lessard-filion', kind: 'marriage',
+      title: 'François Lessard and Marie-Angélique Filion’s 1821 marriage',
+      date: '8 September 1821 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-SSZG?i=135',
+      locator: 'Saint-Joachim parish register, 1796–1857, FamilySearch film 005470758, image 136 of 610, bottom left and top right.',
+      evaluation: 'François Lessar, a farmer, was the adult son of François Lessar and Marie-Josephte Paré. Marie-Angélique Fillion was the adult daughter of Pierre Fillion, a farmer, and Marie Lessar. Both fathers witnessed the marriage. Angélique’s baptism calls her mother Geneviève Lessart (S417), and the burial of Pierre’s wife calls her Marie Lessard (S418).',
+      subjects: ['P41', 'P42'], linkLabel: 'Open the 1821 register spread at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S415', eventId: 'marriage-1840-pare-poulin', kind: 'marriage',
+      title: 'Joseph Paré and Désaline Poulin’s 1840 marriage',
+      date: '17 November 1840 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-SSBS?i=362',
+      locator: 'Saint-Joachim parish register, 1796–1857, marriage M.11, FamilySearch film 005470758, image 363 of 610, left page.',
+      evaluation: 'Joseph Paré was the adult son of Joseph Paré, a day labourer, and Suzanne Simard. Désaline Poulin dite Laflèche was the adult daughter of Louis Poulin dit Laflèche, a militia captain, and Josephte Lessard. Both fathers witnessed the marriage. Désaline’s signature is visible at the foot of the act.',
+      subjects: ['P43', 'P44'], linkLabel: 'Open the signed 1840 marriage at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S416', eventId: 'marriage-1798-filion-lessard', kind: 'marriage',
+      title: 'Pierre Filion and Geneviève Lessard’s 1798 marriage',
+      date: '25 September 1798 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-S3RP?i=18',
+      locator: 'Saint-Joachim parish register, 1796–1857, FamilySearch film 005470758, image 19 of 610, second entry on the left.',
+      evaluation: 'Pierre Filion was the adult son of Antoine Filion and Victoire Girard. Geneviève Lessart was the adult daughter of Antoine Lessart and a woman the priest names Marie-Josèphe Gagnon. The atlas’s proposed mother has the given name Marie-Angélique Gagnon. Geneviève’s own baptism is needed to resolve that difference.',
+      subjects: ['P97', 'P98'], linkLabel: 'Open the 1798 marriage at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S417', eventId: 'baptism-1799-angelique-filion', kind: 'birth',
+      title: 'Marie-Angélique Filion’s 1799 baptism',
+      date: '13 August 1799 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-S3JK?i=23',
+      locator: 'Saint-Joachim parish register, 1796–1857, FamilySearch film 005470758, image 24 of 610, third entry on the right.',
+      evaluation: 'Marie-Angélique was born and baptized on 13 August 1799. The priest names Pierre Filion and Geneviève Lessart as her parents. The godfather, Antoine Filion, was her grandfather. The godmother, Catherine Gagnon, wife of Louis Poulin, was her great-aunt.',
+      subjects: ['P42'], linkLabel: 'Open the 1799 baptism at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S418', eventId: 'burial-1839-marie-genevieve-lessard', kind: 'death',
+      title: 'Marie Lessard, wife of Pierre Filion, buried in 1839',
+      date: '7 August 1839 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-S3SX?i=349',
+      locator: 'Saint-Joachim parish register, 1796–1857, burial S.8, FamilySearch film 005470758, image 350 of 610, left page.',
+      evaluation: 'Marie Lessard, wife of Pierre Filion, died on 6 August and was buried the next day. The priest estimated her age at 56. The 1798 marriage and 1799 baptism of their daughter use Geneviève Lessart, while the daughter’s 1821 marriage and this burial use Marie Lessard.',
+      subjects: ['P98'], linkLabel: 'Open the 1839 burial at FamilySearch', accessed: '2026-12-13'
     }
   ];
   const solersImage = page => 'https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/@@s_z@solers@5mi@frad077_5mi0533@frad077_5mi0533_' + page + '.jpg/N/T17/90/187145/Y';
@@ -188,6 +228,35 @@
         { id: 'P43', link: 'R039', notes: 'Henriette’s 1869 Saint-Joachim marriage names Joseph Paré as her father and lists him as a witness.' },
         { id: 'P44', link: 'R040', notes: 'Henriette’s 1869 Saint-Joachim marriage names her mother as Désaline Poulin.' }
       ]
+    }, {
+      child: 'P41', sourceIds: ['S414'], parents: [
+        { id: 'P95', link: 'R091', alias: 'François Lessard', notes: 'Identified as the groom’s father and a witness in the 1821 marriage. The priest gives his name as François Lessar.' },
+        { id: 'P96', link: 'R092', notes: 'Named as François Lessard’s mother in his 1821 marriage.' }
+      ]
+    }, {
+      child: 'P42', sourceIds: ['S417', 'S414'], parents: [
+        { id: 'P97', link: 'R093', notes: 'Named as Marie-Angélique Filion’s father in her 1799 baptism and 1821 marriage. He witnessed the marriage.' },
+        { id: 'P98', link: 'R094', alias: 'Marie Lessard', notes: 'Named as Geneviève Lessart in her 1798 marriage and Angélique’s 1799 baptism, and as Marie Lessard in Angélique’s 1821 marriage and the 1839 burial of Pierre Filion’s wife.' }
+      ]
+    }, {
+      child: 'P43', sourceIds: ['S415'], parents: [
+        { id: 'P99', link: 'R095', notes: 'Named as Joseph Paré’s father in the 1840 marriage. He was a day labourer and attended as a witness.' },
+        { id: 'P100', link: 'R096', notes: 'Named as Joseph Paré’s mother in his 1840 marriage.' }
+      ]
+    }, {
+      child: 'P44', sourceIds: ['S415'], parents: [
+        { id: 'P101', link: 'R097', alias: 'Louis Poulin dit Laflèche', notes: 'Named as Désaline Poulin’s father in her 1840 marriage. He was a militia captain and attended as a witness.' },
+        { id: 'P102', link: 'R098', notes: 'Named as Josephte Lessard, mother of Désaline Poulin, in the 1840 marriage.' }
+      ]
+    }, {
+      child: 'P97', sourceIds: ['S416'], parents: [
+        { id: 'P175', link: 'R171', notes: 'Named as Pierre Filion’s father in the 1798 marriage and as grandfather in Angélique’s 1799 baptism.' },
+        { id: 'P176', link: 'R172', notes: 'Named as Victoire Girard, Pierre Filion’s mother, in the 1798 marriage.' }
+      ]
+    }, {
+      child: 'P98', sourceIds: ['S416'], parents: [
+        { id: 'P177', link: 'R173', notes: 'Named as Geneviève Lessart’s father and a witness in the 1798 marriage.' }
+      ]
     }
   ];
 
@@ -246,6 +315,14 @@
   people.get('P535').notes += ' Her 1674 marriage contract names Antoine Desrosiers and Anne du Hérisson as her parents (S404).';
   people.get('P19').notes += ' His 1869 Saint-Joachim marriage names François Lessart and Angélique Filion as his parents (S412).';
   people.get('P20').notes += ' Her 1869 Saint-Joachim marriage names Joseph Paré and Désaline Poulin as her parents (S412).';
+  people.get('P44').aliases = [people.get('P44').aliases, 'Désaline Poulin dite Laflèche'].filter(Boolean).join('; ');
+  people.get('P44').notes += ' Désaline signed her 1840 marriage register (S415).';
+  people.get('P98').source_ids.push('S418');
+  const gagnonLink = data.relationships.find(link => link.id === 'R174');
+  gagnonLink.source_ids.unshift('S416');
+  gagnonLink.evidence_status = 'Provisional lead · given-name conflict';
+  gagnonLink.locator = sources.get('S416').locator;
+  gagnonLink.caveat = 'Geneviève’s 1798 marriage names Marie-Josèphe Gagnon. The proposed mother in the family tree is Marie-Angélique Gagnon. Compare Geneviève’s original 1777 baptism.';
   for (const { id, subjects } of supportingRecords) {
     for (const personId of subjects) people.get(personId).source_ids.push(id);
   }
@@ -262,5 +339,5 @@
     link.locator = sources.get('S405').locator;
     link.caveat = note + ' Verify against the contemporary parish register.';
   }
-  data.version = '2026-12-13-saint-joachim-marriage';
+  data.version = '2026-12-13-saint-joachim-registers';
 })();
