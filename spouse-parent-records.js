@@ -48,7 +48,7 @@
       date: '27 July 1869 · Saint-Joachim, Montmorency, Québec', type: parish,
       url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-SJZ7?i=176',
       locator: 'Saint-Joachim parish register, 1857–1876, marriage M.3, FamilySearch film 005470759, image 177 of 293, lower right. The entry continues on image 178 (S413).',
-      evaluation: 'David Lessart, an adult farmer of Saint-Joachim, was the son of the late François Lessart and Angélique Filion. Marie-Henriette Paré, also an adult of Saint-Joachim, was the daughter of Joseph Paré and Désaline Poulin. The witnesses included Roger Lessart, the groom’s brother, and Joseph Paré, the bride’s father. The priest records a dispensation for consanguinity in the second to third degree.',
+      evaluation: 'David Lessart, an adult farmer of Saint-Joachim, was the son of the late François Lessart and Angélique Filion. Marie-Henriette Paré, also an adult of Saint-Joachim, was the daughter of Joseph Paré and Désaline Poulin. The witnesses included Roger Lessart, the groom’s brother, and Joseph Paré, the bride’s father. The priest records a dispensation for consanguinity in the second to third degree. The 1813 and 1821 marriages (S422 and S414) show that David’s father François and Henriette’s maternal grandmother Marie-Josephte Lessard had the same parents. That makes David and Henriette first cousins once removed.',
       subjects: ['P19', 'P20'], linkLabel: 'Open image 177 at FamilySearch', accessed: '2026-12-13'
     }, {
       id: 'S414', eventId: 'marriage-1821-lessard-filion', kind: 'marriage',
@@ -98,6 +98,38 @@
       locator: 'Saint-Joachim parish register, 1796–1857, burial S.9, FamilySearch film 005470758, image 265 of 610, right page.',
       evaluation: 'Antoine Lessard, a farmer of Saint-Joachim, was buried on 14 June. He died the preceding day and was recorded as 80 years old. The priest calls him the widower of Marie-Anne Gagnon.',
       subjects: ['P177'], linkLabel: 'Open Antoine’s 1833 burial at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S422', eventId: 'marriage-1813-poulin-lessard', kind: 'marriage',
+      title: 'Louis Poulin and Marie-Josephte Lessard’s 1813 marriage',
+      date: '16 February 1813 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-S3V5?i=94',
+      locator: 'Saint-Joachim parish register, 1796–1857, FamilySearch film 005470758, image 95 of 610, second entry on the left.',
+      evaluation: 'Louis Poulin, a farmer of Saint-Joachim, was the adult son of Louis Poulin and Catherine Gagnon. Marie-Josephte Lessar was the adult daughter of François Lessar, a farmer, and Marie-Josephte Paré. Both fathers witnessed the marriage. The same parents are named for Marie-Josephte’s brother François in his 1821 marriage (S414).',
+      subjects: ['P101', 'P102'], linkLabel: 'Open the 1813 marriage at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S423', eventId: 'burial-1812-antoine-filion', kind: 'death',
+      title: 'Antoine Filion’s 1812 burial',
+      date: '7 October 1812 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-S36C?i=93',
+      locator: 'Saint-Joachim parish register, 1796–1857, FamilySearch film 005470758, image 94 of 610, left page.',
+      evaluation: 'Antoine Fillion, husband of Victoire Girard, was buried on 7 October. He died two days earlier near Cap Tourmente. The priest estimated his age at 57, which differs from the age implied by his compiled birth date.',
+      subjects: ['P175'], linkLabel: 'Open Antoine Filion’s burial at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S424', eventId: 'burial-1856-francois-lessard', kind: 'death',
+      title: 'François Lessard’s 1856 burial',
+      date: '30 April 1856 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-SSHP?i=570',
+      locator: 'Saint-Joachim parish register, 1796–1857, burial S.6, FamilySearch film 005470758, image 571 of 610, upper left.',
+      evaluation: 'François Lessard, a farmer and Angélique Filion’s husband, was buried on 30 April. The priest says he died two days earlier.',
+      subjects: ['P41'], linkLabel: 'Open François Lessard’s burial at FamilySearch', accessed: '2026-12-13'
+    }, {
+      id: 'S425', eventId: 'burial-1856-joseph-pare', kind: 'death',
+      title: 'Joseph Paré’s 1856 burial',
+      date: '16 June 1856 · Saint-Joachim, Montmorency, Québec', type: parish,
+      url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-SS97?i=571',
+      locator: 'Saint-Joachim parish register, 1796–1857, burial S.10, FamilySearch film 005470758, image 572 of 610, right page.',
+      evaluation: 'Joseph Paré, husband of Suzanne Simard, died in the parish on 15 June and was buried on 16 June. His reported age was 70.',
+      subjects: ['P99'], linkLabel: 'Open Joseph Paré’s burial at FamilySearch', accessed: '2026-12-13'
     }
   ];
   const solersImage = page => 'https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/@@s_z@solers@5mi@frad077_5mi0533@frad077_5mi0533_' + page + '.jpg/N/T17/90/187145/Y';
@@ -279,6 +311,16 @@
       child: 'P98', sourceIds: ['S416'], parents: [
         { id: 'P177', link: 'R173', notes: 'Named as Geneviève Lessart’s father and a witness in the 1798 marriage.' }
       ]
+    }, {
+      child: 'P101', sourceIds: ['S422'], parents: [
+        { id: 'P183', link: 'R179', notes: 'Named as the groom’s father in the 1813 marriage. He was present as a witness.' },
+        { id: 'P184', link: 'R180', notes: 'Named as Louis Poulin’s mother in his 1813 marriage.' }
+      ]
+    }, {
+      child: 'P102', sourceIds: ['S422'], parents: [
+        { id: 'P95', link: 'R181', notes: 'The 1813 and 1821 marriages name François Lessar as the father of both Marie-Josephte Lessard and François Lessard. The atlas retains the compiled François-Xavier name and the register’s François variant.' },
+        { id: 'P96', link: 'R182', notes: 'The 1813 and 1821 marriages name Marie-Josephte Paré as the mother of both Marie-Josephte Lessard and François Lessard.' }
+      ]
     }
   ];
 
@@ -340,6 +382,15 @@
   people.get('P44').aliases = [people.get('P44').aliases, 'Désaline Poulin dite Laflèche'].filter(Boolean).join('; ');
   people.get('P44').notes += ' Désaline signed her 1840 marriage register (S415).';
   people.get('P98').source_ids.push('S418');
+  for (const [personId, sourceId, death] of [
+    ['P175', 'S423', '5 October 1812 · near Cap Tourmente'],
+    ['P41', 'S424', '28 April 1856'],
+    ['P99', 'S425', '15 June 1856']
+  ]) {
+    const person = people.get(personId);
+    person.death_display = death;
+    person.source_ids.push(sourceId);
+  }
   const antoineLessard = people.get('P177');
   antoineLessard.death_display = '13 June 1833';
   antoineLessard.notes += ' His burial took place on 14 June 1833 at Saint-Joachim, where the priest called him a widower of Marie-Anne Gagnon (S421).';
@@ -368,5 +419,5 @@
     link.locator = sources.get('S405').locator;
     link.caveat = note + ' Verify against the contemporary parish register.';
   }
-  data.version = '2026-12-13-gagnon-lessard-followup';
+  data.version = '2026-12-13-poulin-lessard-marriage';
 })();
