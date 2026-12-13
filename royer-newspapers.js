@@ -2,24 +2,27 @@
 // Contemporary wedding and funeral reports connect Anna Marie to her father.
 (() => {
   const data = window.FAMILY_RESEARCH;
-  const weddingLocator = 'La Survivance, 23 June 1937, printed p.5 (PDF page 5/16), Nouvelles de Beaumont, Mariages; Internet Archive / University of Alberta Peel collection, LSV_1937062301.';
+  const extension = window.ATLAS_EXTENSION;
+  const weddingFile = '1937-Royer-St-Jacques-Wedding-La-Survivance.png';
+  const weddingLocator = 'La Survivance, 23 June 1937, printed p.5 (PDF page 5/16), Nouvelles de Beaumont, Mariages. Published by the Association canadienne-française de l’Alberta. University of Alberta Peel collection, via Internet Archive, LSV_1937062301.';
   const funeralLocator = 'La Survivance, 30 March 1955, printed p.8 (PDF page 8/8), Beaumont column, Alphonse Royer funeral report; Internet Archive / University of Alberta Peel collection, LSV_1955033001.';
   const weddingReading = 'The original wedding report names Anna-Marie Royer and Raymond Saint-Jacques, married at Beaumont on Monday 7 June 1937. It explicitly describes Joseph Saint-Jacques as the groom’s father and Alphonse Royer as the bride’s father. It reports visits to the two fathers’ homes and a subsequent trip to Viking. Neither mother is named. This contemporary report directly supports Anna Marie’s father link, corroborating the paired 1937 government indexes S08–S09, registration 692. It is a newspaper report, not the full civil or parish marriage act.';
   const funeralReading = 'The original Beaumont report describes Alphonse Royer’s funeral there on 23 March 1955. It identifies Mrs. St-Jacques as his only daughter and later names Raymond St-Jacques’s family among those thanking supporters. The 1937 wedding report S348 identifies Anna-Marie as Raymond’s wife and Alphonse’s daughter, making the notices mutually consistent. Anna Marie’s given name and her mother are absent from the 1955 notice. Publication, funeral and death dates are separate: this notice does not independently establish the exact death day.';
   data.sources.push(
-    {id:'S348', title:'Anna-Marie Royer and Raymond Saint-Jacques: original wedding report, 1937', type:'Original contemporary newspaper page reviewed', url:'https://archive.org/download/LSV_1937062301/LSV_1937062301.pdf#page=5', locator:weddingLocator, local_files:'', evaluation:weddingReading, accessed:'2026-12-10'},
+    {id:'S348', title:'Anna-Marie Royer and Raymond Saint-Jacques: original wedding report, 1937', type:'Original newspaper clipping', url:'https://archive.org/download/LSV_1937062301/LSV_1937062301.pdf#page=5', locator:weddingLocator, local_files:`assets/${weddingFile}`, evaluation:weddingReading, accessed:'2026-12-10'},
     {id:'S349', title:'Alphonse Royer’s funeral and his St-Jacques daughter, 1955', type:'Original contemporary newspaper page reviewed', url:'https://archive.org/download/LSV_1955033001/LSV_1955033001.pdf#page=8', locator:funeralLocator, local_files:'', evaluation:funeralReading, accessed:'2026-12-10'}
   );
-  window.ATLAS_EXTENSION.linkedDocuments = [
-    {
-      people: ['P01', 'P02'],
-      source: 'S348',
-      title: 'Anna Marie and Raymond’s wedding announcement',
-      date: 'La Survivance · 23 June 1937 · page 5',
-      type: 'Newspaper notice',
-      summary: 'For their 7 June wedding in Beaumont, Joseph stood as witness for his son Raymond and Alphonse accompanied his daughter Anna Marie. After raising a glass at both fathers’ homes, the newlyweds went to Viking to visit the Merciers.'
-    }
-  ];
+  extension.linkedDocuments ??= [];
+  extension.records.push({
+    people: ['P01', 'P02', 'P05', 'P07'],
+    source: 'S348',
+    title: 'Anna Marie and Raymond’s wedding announcement',
+    date: 'La Survivance · 23 June 1937 · page 5',
+    type: 'Original newspaper clipping',
+    file: weddingFile,
+    citation: weddingLocator,
+    reading: 'For their 7 June wedding in Beaumont, Joseph stood as witness for his son Raymond and Alphonse accompanied his daughter Anna Marie. After raising a glass at both fathers’ homes, the newlyweds went to Viking to visit the Merciers.'
+  });
   const person = id => data.people.find(p=>p.id===id);
   for(const id of ['P01','P02','P07']) person(id).source_ids.push('S348','S349');
   person('P05').source_ids.push('S348');
@@ -40,7 +43,7 @@
   data.claims.push({id:'C086',person_ids:['P02','P07'],field:'father-child connection',value:'Anna-Marie Royer explicitly named as Alphonse Royer’s daughter in her 1937 wedding report',source_ids:['S348','S349','S08','S09'],status:'Original contemporary newspaper reviewed',locator:weddingLocator,notes:'Maternal parentage is not stated. The father link is supported by a contemporary original, without representing the newspaper as a marriage registration.'});
   data.claims.push({id:'C087',person_ids:['P01','P02','P05','P07'],field:'marriage date, place and named fathers',value:'Anna-Marie Royer and Raymond Saint-Jacques married 7 June 1937 at Beaumont; fathers Alphonse Royer and Joseph Saint-Jacques',source_ids:['S348','S08','S09'],status:'Contemporary wedding report reviewed',locator:weddingLocator,notes:'Both mothers are absent. Only the existing R003 father link is upgraded; Joseph’s already-supported link remains unchanged.'});
   window.ATLAS_RECORD_AUDIT.events.push(
-    {event_id:'newspaper-wedding-1937-st-jacques-royer',kind:'newspaper',event_subjects:[],named_parents:['P05','P07'],named_other:['P01','P02'],candidate_people:[],files:[],note:weddingReading+' External original PDF linked; no local scan or full marriage-act checkbox.',source:'S348',title:'Anna-Marie Royer and Raymond Saint-Jacques wedding report, 1937'},
+    {event_id:'newspaper-wedding-1937-st-jacques-royer',kind:'newspaper',event_subjects:[],named_parents:['P05','P07'],named_other:['P01','P02'],candidate_people:[],files:[weddingFile],note:weddingReading+' The clipping is cropped from printed page 5.',source:'S348',title:'Anna-Marie Royer and Raymond Saint-Jacques wedding report, 1937'},
     {event_id:'newspaper-funeral-1955-alphonse-royer',kind:'newspaper',event_subjects:[],named_parents:[],named_other:['P07','P01','P02'],candidate_people:[],files:[],note:funeralReading+' External original PDF linked; Mrs. St-Jacques is identified through S348, not through a given name printed here.',source:'S349',title:'Alphonse Royer funeral report and daughter, 1955'}
   );
   const q=data.research_queue.find(q=>q.id==='Q-ANNA-PARENTS');
