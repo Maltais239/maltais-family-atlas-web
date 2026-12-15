@@ -51,6 +51,22 @@
   "french": "Le deux décembre mil huit cent quatre-vingt-trois, nous, prêtre soussigné vicaire, avons baptisé Joseph Jérémie Émile, né ce jour du légitime mariage de Michel St-Jacques, cultivateur, et de Marie Célina Labrosse, de cette paroisse. Parrain Jérémie St-Jacques, cultivateur; marraine Rose de Lima Lefebvre, son épouse; tous ont signé avec nous, lecture faite.\n\n[Signatures] Jérémie St-Jacques. Rose de Lima Lefebvre. Michel St-Jacques. [Signature du prêtre.]",
   "english": "On 2 December 1883, we, the undersigned priest and curate, baptized Joseph Jérémie Émile, born this day of the legitimate marriage of Michel St-Jacques, farmer, and Marie Célina Labrosse, of this parish. The godfather was Jérémie St-Jacques, farmer, and the godmother was Rose de Lima Lefebvre, his wife. All signed with us after the entry was read.\n\n[Signatures] Jérémie St-Jacques. Rose de Lima Lefebvre. Michel St-Jacques. [Priest’s signature.]"
 },
+    'Beruges-1738-Malteste-burial.jpg': {
+      french: `Aujourd’hui onze d’avril mil sept cent trente-huit, a été inhumé dans [rayé : le cimetière] l’église de Béruges M. François Daniel Malteste, époux de dame Marie Anne Rolland, et cela avec toutes les cérémonies ordinaires et en présence des soussignés.
+
+[Signatures relevées] Rolland. Allais. A. [Monneau ?], curé de Béruges.`,
+      english: `On 11 April 1738, Monsieur François Daniel Malteste, husband of Dame Marie Anne Rolland, was buried in the church at Béruges [“the cemetery” was crossed out], with the usual ceremonies and in the presence of those who signed below.
+
+[Signatures read] Rolland. Allais. A. [Monneau?], parish priest of Béruges.`
+    },
+    'Poitiers-1783-Rolland-burial.jpg': {
+      french: `L’an mille sept cent quatre-vingt-trois et le septième jour d’août, le corps de dame Marie Françoise Rolland, veuve de feu M. Daniel Malteste, bourgeois de cette ville, décédée d’hier, munie des sacrements de l’Église, âgée d’environ quatre-vingt-quatre ans, a été inhumé dans le cimetière de cette paroisse, en présence de Mrs Du Châtignier [lecture du nom incertaine], notaire et procureur, ses neveux maternels, qui se sont avec nous soussignés.
+
+[Signatures] Deux témoins et Sabourin, curé de Saint-Cybard.`,
+      english: `On 7 August 1783, Dame Marie Françoise Rolland, widow of the late Monsieur Daniel Malteste, a bourgeois of this city, was buried in the parish cemetery. She had died the day before after receiving the sacraments of the Church. The priest gave her age as about 84. Messieurs Du Châtignier [surname reading uncertain], a notary and a procurator, described as her maternal nephews, were present and signed with the priest.
+
+[Signatures] Two witnesses and Sabourin, parish priest of Saint-Cybard.`
+    },
     '1700-Rolland-Marie-Francoise-Baptism.jpg': {
       french: `Le treize décembre mil sept cent a esté baptisée Marie Françoise, fille de M. Nicolas Rolland et de dame Marie Anne Vergnault, son épouse, née de [douze ?].
 
