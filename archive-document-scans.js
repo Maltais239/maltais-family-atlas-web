@@ -89,5 +89,66 @@
     }
     return false;
   });
-  data.version = '2026-12-13-solers-scans';
+  const saintEustacheTranscripts = [
+    {
+      id: 'S429',
+      title: 'François Daoust and Françoise Lauzon’s 1779 marriage',
+      date: '27 July 1779 · Saint-Eustache, Québec',
+      pages: [111, 112],
+      locator: `${lac}, reel C-2909, vol. 1, images 111–112, typescript pp. 331–332.`,
+      subjects: ['P133', 'P134'],
+      relationshipIds: ['R245', 'R246', 'R247', 'R248'],
+      reading: 'François Daoust is named as the son of François Daoust and the late Marie Jammes dit Carrière of Pointe-Claire. Françoise Lozon is named as the widow of Pierre Labrosse and daughter of François Lozon and Marie Lacombe. Both fathers are also named as witnesses.',
+      caveat: 'The typescript records the groom’s mother as Marie Jammes dit Carrière, where the atlas currently uses Josette Gemme. It records the bride’s mother as Marie Lacombe. Compare these names with the parish manuscript and related acts.'
+    },
+    {
+      id: 'S430',
+      title: 'Michel Charbonneau’s 1792 baptism',
+      date: '6 March 1792 · Saint-Eustache, Québec',
+      pages: [735],
+      locator: `${lac}, reel C-2909, vol. 3, image 735, first complete entry.`,
+      subjects: ['P75'],
+      relationshipIds: ['R131', 'R132'],
+      reading: 'Michel was born and baptized on 6 March 1792. The copy names Joseph Charbonnau and Marie Chartrand as his parents. Michel Cheval is named as godfather.',
+      caveat: 'The 1811 marriage typescript identifies the mother as Marie Louise Chartrand. The baptism supplies an independent event; both records are surviving typescripts in this collection.'
+    },
+    {
+      id: 'S431',
+      title: 'Marie Geneviève Langevin’s 1793 baptism',
+      date: '21 March 1793 · Saint-Eustache, Québec',
+      pages: [803],
+      locator: `${lac}, reel C-2909, vol. 3, image 803, entry above the 22 March burial.`,
+      subjects: ['P76'],
+      relationshipIds: ['R133', 'R134'],
+      reading: 'The baptism says Marie Geneviève was born on 21 March 1793 and names Antoine Langevin and Marie Geneviève Paiement as her parents. The godmother, Susanne Paiement, is identified as the child’s aunt.',
+      caveat: 'The 1811 marriage typescript also names Antoine Langevin and Geneviève Paiment, there using the dit names Lacroix and Larivière. The two archive copies support the same parent links.'
+    }
+  ];
+
+  for (const transcript of saintEustacheTranscripts) {
+    const pageUrls = transcript.pages.map(page => `${heritage}2909/${page}`);
+    const relatedPeople = new Set(transcript.subjects);
+    for (const relationshipId of transcript.relationshipIds) {
+      const relationship = data.relationships.find(item => item.id === relationshipId);
+      relationship.source_ids.unshift(transcript.id);
+      relationship.evidence_status = 'Archival transcript lead';
+      relationship.locator = transcript.locator;
+      relationship.caveat = transcript.caveat;
+      relatedPeople.add(relationship.parent_id);
+    }
+    for (const personId of relatedPeople) people.get(personId).source_ids.push(transcript.id);
+
+    const summary = `${transcript.reading} ${transcript.caveat}`;
+    data.sources.push({
+      id: transcript.id, title: transcript.title, type: 'Scanned archival typescript',
+      url: pageUrls[0], alternate_urls: pageUrls.slice(1), locator: transcript.locator,
+      evaluation: summary, accessed: '2026-12-14', local_files: ''
+    });
+    extension.linkedDocuments.push({
+      people: [...relatedPeople], source: transcript.id, title: transcript.title,
+      type: 'Archival parish transcript', date: transcript.date, summary,
+      linkLabel: 'Open the archive transcript', additionalUrl: pageUrls[1]
+    });
+  }
+  data.version = '2026-12-14-saint-eustache-transcripts';
 })();
